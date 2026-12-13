@@ -1,0 +1,80 @@
+■ First, Please Look Out the Window
+Can you see the orange glow of Tokyo Tower outside the window right now? If you can, the airship is just now turning along the harbor side of its route. In a little while, the white light of Tokyo Skytree will slide into view on your right.
+Through the night, this airship circles slowly along the same path. It is not fast. In car terms, it moves at about the speed of someone cruising through the city streets. Even so, beneath your feet the river of lights on the Shuto Expressway flows on without pause, and the lights of planes bound for Haneda Airport descend at steady intervals.
+When you stop to think about it, though, it is a strange thing. There is a bar here, a lounge, bookcases wrapped around the spiral staircase, and even a roof deck up top. How can something this heavy stay floating in the sky?
+This little text is an attempt to answer that question simply enough that you can read it with a glass in one hand. No difficult equations will appear. If one does, I will put it into plain words at once.
+■ Things That Float in Water, Things That Float in Air
+When people hear the word buoyancy, most of them first picture a bath or the sea. It is the force you feel when you push a ball under water, let go, and watch it shoot back up.
+That force comes from one simple fact. When you put something into water, the water it pushes aside tries to return to where it was, and so it presses up from below. The ball is pushed upward with a force equal to the weight of the water it has displaced. This is known as Archimedes' principle.
+Here is the important part. If the upward push is greater than the ball's own weight, the ball floats. If it is smaller, the ball sinks. In other words, the contest is decided by comparing two things: “the weight of what was pushed aside” and “one's own weight.”
+Now, air is a fluid, just like water. We rarely notice it, but air has weight too. The air in an ordinary room weighs anywhere from several tens of kilograms to nearly a hundred. A six-tatami room, the size of a modest Japanese bedroom, holds roughly the weight of one adult in air.
+So buoyancy works in air as well. Place a large bag in the air, and an upward force arises equal to the weight of the air the bag pushes aside. This airship is, you might say, a very large float sunk in a sea of air.
+■ Light Gas in a Large Bag
+The trouble is that the opponent in this contest is “one's own weight.” However heavy the air the bag pushes aside may be, if the bag and everything in it weigh even more, the ship will not float.
+That is where gases lighter than air come in. The best known are helium and hydrogen.
+Hydrogen is the lightest gas in the universe, weighing only about one fourteenth as much as air. Its lifting power is very large, but it has a drawback: once it catches fire, it burns explosively. Many of the tragic accidents of the old airships came from this property.
+Helium is the next lightest gas after hydrogen. It weighs about one seventh as much as air, and it does not burn. Its lifting power is a little smaller than hydrogen's, but it is safe. Nearly all modern airships use helium.
+Let us think about it with a few numbers. One cubic meter of air weighs about 1.2 kilograms. The same volume of helium weighs about 0.17 kilograms. The difference, roughly one kilogram, is the lift you gain for each cubic meter.
+One kilogram per cubic meter. That sounds like a small number, but things change as the volume grows. A thousand cubic meters gives one ton. Ten thousand cubic meters gives ten tons. A large airship like this one holds tens of thousands of cubic meters of helium. In the end, what a big ship needs in order to float is simply “a very big bag.”
+Airships are not enormous for the sake of appearances. Lift is proportional to volume, so the only way to raise something heavy is to make the volume larger.
+■ A Bag Called a Gas Cell
+Let me say a word here about the ship's skeleton.
+From the outside, an airship looks like one big balloon. Inside, however, its structure comes in several types.
+One type has a stiff framework that holds the ship's shape. It is called a “rigid” airship, and most of the great airships of the past were of this kind. A metal frame forms the streamlined outer shape, and inside it sit a number of bags filled with helium or hydrogen. These bags are the “gas cells.”
+The Japanese word for them, kino, may sound a little unfamiliar even to Japanese ears. It simply means a bag for holding gas. If you made it all one huge bag, a single hole anywhere would let all the gas escape. Divide it into many gas cells, and even if one is damaged, the whole ship will not fall at once.
+Another type has no framework and keeps its shape only by the pressure of the gas inside. This is the “non-rigid” airship. It is the same principle as a toy balloon. By filling it with gas at a slightly higher pressure than the air outside, it keeps its swollen shape. The structure is light and easy to handle, but there is a limit to how large it can be made.
+Then there is the “semi-rigid” type, which lies between the two. A luxurious ship like this one, with its spacious cabins, would really need a rigid frame. With a frame, you can build walls inside, run staircases through, and line up bookcases.
+If, while walking through the high-ceilinged library, you can picture the gas cells waiting overhead, I think that is a rather luxurious thing to imagine.
+■ What Happens as You Climb
+By the way, does an airship keep rising higher and higher forever?
+The answer is no. This is where it differs greatly from a toy balloon.
+Air grows thinner the higher you go. Thinner means that the same volume of air weighs less. So the weight of the air the bag pushes aside also drops, and the lift becomes smaller.
+As a result, when the ship climbs to a certain height, it reaches a point where its weight and its lift are exactly in balance. There the ship neither rises nor sinks, but hangs still in midair. This is what it means for an airship to “float at that height.”
+There is one more interesting thing. As the ship climbs, the air pressure outside falls, so the helium inside tries to expand. Left alone, it would burst the bag. To prevent this, the ship has “pockets of air” inside the envelope, and as the helium expands, an equal amount of air is let out. When the ship descends, it takes air back in.
+These air pockets are called “ballonets.” They are like small lungs in the belly of the ship, quietly breathing in and out.
+■ How Do You Go Up and Down?
+Then how does the ship climb or descend?
+First, there is the method of changing its weight. Old airships carried “ballast,” such as bags of sand. When they wanted to rise, they dumped sand to become lighter. When they wanted to come down, they let out a little helium, or found some other way to add weight.
+But helium is precious and expensive. You cannot just throw it away. So modern ships use water. They adjust their weight by filling or emptying a kind of ballast tank with water.
+The other method is to change the direction of the propellers. The propellers are made so they can tilt, sending their thrust downward or even upward. For a slight climb or descent, the ship can manage with the propellers alone, without touching the helium or the water.
+If you feel the ship gently changing altitude above the night city, it is most likely that someone in the cockpit has quietly tilted the propellers by just a few degrees.
+■ Propellers Are for Going, Not for Floating
+Here I would like to clear up a common misunderstanding.
+An airplane rises because its wings catch the wind. That is why it falls if it loses its forward speed. Its propellers and engines turn in order to keep it aloft.
+An airship is different. The ship floats thanks to the lift of its helium. Even if the engines stop, the ship stays where it is.
+So what are the propellers for? They decide the direction and the speed of travel. Floating and moving are handled by two separate systems. To me, this is the most graceful thing about an airship.
+The propellers of this ship are probably turning somewhere far out beyond the windows, with a low hum. On a quiet night, try listening by the window. You may feel a very low, unhurried sound coming up through the floor.
+It is not the sharp sound of an airplane, but something like a huge electric fan being turned slowly. That sound is the modest proof that the ship is pushing its way through the air.
+■ The Wind as an Opponent
+What makes flying an airship difficult is the wind.
+An airplane flies fast, so the wind affects it relatively little. But an airship flies slowly, and its body is very large. A large body takes the full force of the wind.
+Try to imagine it. When you walk through town with a big umbrella and a gust comes from the side, the hand holding the umbrella is yanked hard. An airship is like that umbrella made far, far larger.
+That is why reading the wind is so crucial in piloting an airship. The weather is checked before departure, and on nights when strong winds are expected, the flight is called off. That is a sign of care, not of timidity.
+Tonight, the air is calm. The flags and smoke outside the window are barely moving. It is on a night like this that we are aboard.
+■ What the Night Lights Mean
+Now let me tell you something particular to a ship at night. You should be able to see several lights outside the window.
+On the outside of the ship there are lights called navigation lights. They follow almost the same rules as those on airplanes and ships at sea.
+Facing the direction of travel, there is a green light at the right-hand edge and a red light at the left-hand edge. And at the back, there is a white light.
+Suppose you were looking at this ship from far away. If you could see only the red light, you would know you were looking at its left side. If green, its right side. If you could see both red and green, the ship would be facing you head-on, or coming toward you.
+There is a saying to help you remember: the left side is where you set the red wine. “Port” means the left side of a ship, and port wine is red. It is enough if you remember this while gazing at the red in your glass at the bar some night.
+Besides these, there is a strong white strobe light that makes the ship easy to spot. It flashes now and then, letting distant aircraft know the ship is there. For the pilots of planes heading into Haneda, it must be one of the faint landmarks scattered among the lights of night Tokyo.
+And as a feature found only on large airships, there are lights that illuminate the hull itself. The hull is so huge that its outline is hard to make out in the dark, so these lights tell everyone around where the ship is and how big it is. When this ship appears bathed in warm gold at night, it is not only for beauty. It is also for safety.
+■ Passing the Lights of the Planes
+Did you see a single light slowly descending outside the window? That is a plane heading for Haneda.
+A plane flies more than ten times as fast as this ship. And yet that light seems to move strangely slowly. That is because it is far away. A train passing close by feels fast, while distant mountains never seem to move at all. It is the same thing.
+Airplanes and airships normally fly at heights well apart from each other. There are set routes, and each stays in contact with air traffic control. The circling route of this ship has been carefully decided with all of that in mind.
+So please, watch the lights of the planes outside the window and tip your glass without worry. The two lights will not cross; each keeps to its own path.
+■ Why the Airship Stays
+If you have read this far, a thought may have occurred to you.
+“Then why aren't airships used today the way airplanes are?”
+There are a number of reasons. First, they are slow. Next, they are vulnerable to wind. Then, because they are so large, the facilities for takeoff and landing become huge undertakings. And helium is expensive.
+Airplanes compete on speed and efficiency. Airships, by contrast, have a different kind of value. They are quiet. They vibrate very little. And because they fly slowly at low altitude, you can take your time looking at the land below.
+In other words, an airship is not a vehicle for reaching a destination quickly, but one for savoring “the journey itself.”
+I believe that is why this ship circles. It is not going anywhere. It is here to look slowly at Tokyo by night.
+■ In Closing: On Floating
+Let us return to the first question. Why does this ship float?
+The answer turned out to be very simple. Because a gas lighter than air has been packed into a large bag. And because the weight of the air that bag pushes aside balances the weight of the whole ship.
+That is all there is to it. And yet that alone holds up a night this quiet, this calm.
+In a glass at the bar, the ice trembles faintly. The ship must have changed its heading ever so slightly. Outside the window, the row of lights on the Rainbow Bridge drifts slowly past at a slant.
+To float is also to be held up by something. Beneath our feet lies an invisible sea of air, and on it this ship rests, lightly.
+Please enjoy the rest of your night at your leisure. The bookcases still hold many books no one has read yet. And outside the window, the lights of Tokyo are waiting for your gaze.
