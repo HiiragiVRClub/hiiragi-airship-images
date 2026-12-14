@@ -1,0 +1,87 @@
+■ One
+Every time the passenger looked up from the telescope, she wrote something in a notebook.
+Four letters, six digits, a small gap, and one more digit. That was as much as I saw. The next time I went up to the roof, no one was at the telescope. On the brass stand lay a black leather notebook, left open.
+On this airship, I am the one who looks after the telescope on the roof deck. I wipe the lenses, oil the mount, and turn it back when it has been knocked out of line. You can usually tell where a passenger was looking from the way the tube is pointing. That is one of the small pleasures of the job.
+That night the tube was pointing southeast. Past the white lights of the Rainbow Bridge, and a little lower to the right. Beyond the reclaimed land stood a row of cranes, each wearing a red light on its head. The container wharves of Aomi.
+On the open page of the notebook, the same string of characters was written out dozens of times.
+KRNU 417062 8
+Every line held the same number. Only the date at the start of each line changed. The oldest date was in January, three years ago. The newest was tonight, and beside it alone, in small letters, she had added the word “Last.”
+■ Two
+I left the notebook open and called over to the deck attendant.
+“Did you see the woman who was here a moment ago? Gray coat, hair tied back.”
+The attendant glanced toward the crescent sofa and shook his head. There was no name that fit in the blanket loan book, either. She was not in the lounge on the first floor, and I could not spot her at once in the library on the second.
+The airship circles slowly above Tokyo on a fixed route. It only touches the ground to take on and let off passengers, so no one simply vanishes. She was somewhere aboard. In that case, it would be quicker to read the notebook first.
+I sat down at the end of the sofa and turned the pages.
+The first thing I noticed was the spacing of the dates. January 12, three years ago. Then March 2. Then April 20. When I counted, each was forty-nine days after the last. Once, partway through, the gap was fifty-six days, and after that it went back to forty-nine.
+Forty-nine is seven times seven, and fifty-six is seven times eight. Both are whole numbers of weeks.
+I once worked in a warehouse near the port. Most of the big container ships that sail to and from other countries run on regular liner services, calling at a fixed list of ports in a fixed order, and usually stopping at the same port once a week. A single ship takes many weeks to go all the way around and come back, so the line puts several ships on the same route, spaced so that one of them reaches the port every week.
+In other words, the box with this number was riding a route that took seven weeks to go around. It traveled somewhere in the world and came back to Tokyo again. The dates in the notebook were the days the box arrived in Tokyo.
+The second thing I noticed was the number itself.
+A container number is made of three letters for the owner, one letter for the type of box, a six-digit serial number, and one last digit. That last digit is a check digit: it comes from the ten characters before it by a fixed calculation. If you copy even one character wrong, the sum no longer works out.
+With the pencil from my breast pocket, and without borrowing the margins of her notebook, I did the calculation on my own palm. Turn the letters into numbers, double the weight for each position, add them up, and look at the remainder after dividing by eleven.
+It worked. Every line ended in 8.
+“Is something wrong with it?”
+The deck attendant had come up beside me without my noticing.
+“She wrote it dozens of times and never made a single copying mistake. And she couldn’t possibly have read it through the telescope.”
+I pointed to the end of the tube. Aomi is several kilometers from here. The wharves are bright at night, but this telescope does not have the power to pick out eleven characters on the side of a container. As the one who maintains it, I know that better than anyone.
+“Then what was she looking at?”
+“She wasn’t looking for the number. She knew the number from the start.”
+■ Three
+The third thing I noticed was the handwriting.
+Across three years of lines, the characters all had the same shape. The letters were angular, and her sevens had a bar across the middle. It was the hand of someone used to keeping ledgers, writing that does not fall apart even in a hurry.
+At a port there is a job called tallying. Tally clerks check and record, one by one, the count and the numbers of every piece of cargo loaded onto a ship and taken off it. Day and night, they stand at the edge of the wharf, reading numbers and writing them down.
+Every forty-nine days the same box comes back to Tokyo. Someone who could note that date for three years without missing once. Someone who never got a character of the number wrong. That kind of person works on the inside of the wharf gates.
+Then why would someone from inside the wharf come all the way up into the sky to look for a number she could not even read?
+In the pages toward the back of the notebook, here and there, she had copied out short phrases that were not numbers. Some were in English, others in the language of some country I did not know, written in katakana, the script Japanese uses for foreign words.
+“Good morning.” “Rain.” “The cat had kittens.” “Your handwriting is beautiful.”
+Beneath them was another row of words, in Japanese. These were in her hand.
+“Good night.” “Snow here.” “Give them names.” “So is yours.”
+Between each phrase and the next lay forty-nine days. Seven weeks from the news that the cat had kittens to the reply asking for names. Another seven weeks for those names to reach the other side. By then the kittens would no longer have been kittens. Even so, the words had kept coming, without a break, for three years.
+It is not unusual for dockworkers to chalk marks on the inside of a container door or on its side. Counts, destinations, warnings. Working scribbles that no one minds losing.
+I pictured a port on the other side of the world. Surely there, too, someone walks between the boxes with a piece of chalk, reading numbers. One day that person happened to write a single word in the corner of a door. Seven weeks later, in Tokyo, she opened the box, found it, and wrote a reply. Seven weeks after that, her reply reached the other side.
+In three years, only a few dozen words had gone back and forth. They had never met. She did not know the sound of the other person’s voice.
+On the last page of the notebook, this was written:
+“This box ends after the next voyage. It is old, so it will be sold. One last time, I will draw on the roof. Look from the sky.”
+That was what “Last,” beside tonight’s date, had meant.
+■ Four
+I went back to the telescope.
+She had pointed the tube southeast and kept at it for dozens of minutes. Then, unable to find it, she had walked away. Why?
+The airship travels in circles. From where we were at this hour, the Aomi wharves were half hidden behind the roofs of the warehouses in front, and the stacks of boxes could only be seen at a slant. It was the wrong angle for spotting something drawn on a roof. She would have to wait for the next lap, for the hour when the ship swung farther to the south.
+But among the thousands of stacked boxes, she could not have known which one she wanted. On a working day, a terminal would tell her at a glance which row and which tier the box was in. Tonight she was off duty, and all she had with her was the notebook.
+In that case, there was only one place she could go.
+I went down the spiral staircase to the second floor.
+At the back of the library, in the dimness inside the curved bookcase, the holographic map floats in the air. The city of Tokyo, turned into a model made of light, revolves slowly. In front of it stood a woman in a gray coat. With her fingertips she was pulling the map toward her, out into the south of the bay, past the reclaimed land, enlarging the area around the Aomi wharves.
+“You left your notebook.”
+At my voice she turned, looked at what I was holding, and let out a short breath.
+“I’m sorry. I got carried away.”
+“Did you find which row?”
+She looked a little surprised. Then she pointed to one spot on the map: the far end of the wharf in the model of light, the area farthest from the line of cranes, where empty boxes are kept.
+“Probably here. Boxes that are being sold get moved to the empty-container yard at the end until they leave. But from here you can’t see down to the roofs.”
+“On the next lap there’s a time when the airship swings south. Then, from the telescope on the roof, you can look at that yard from almost straight above. The magnification isn’t enough for letters, but a drawing you should be able to see.”
+For a while she said nothing. Then she gave a small nod.
+“How did you know?”
+“You never once copied the number wrong. And the bar across your sevens.”
+For the first time, she smiled.
+■ Five
+Until the next lap, she waited at the end of the sofa under a blanket. The deck attendant brought her a cup of hot tea. I wiped the telescope lens once more and tightened the screws on the mount.
+Little by little, she talked.
+She did not know the name of the person at the other port. What came was always a short phrase and, at the end, one small circle. The first word had been “Good morning,” in the inside corner of a door. The box had reached Tokyo at ten at night, nowhere near morning, so without thinking she had written back “Good night.” That was how it began.
+“One line of a letter, every seven weeks. For three years. It’s a strange story, isn’t it?”
+“No,” I said.
+The airship came around to the south. The Rainbow Bridge fell away to the right, and beyond it I could see the two wharves of Aomi and Oi, the container terminals, facing each other across a dark channel. Oi lay on the western shore, and past it the lights of planes coming down into Haneda Airport crossed in a line. The cranes with no ship alongside were resting with their arms raised high.
+I lined up the tube and stepped aside for her.
+She looked for a long time. Then, without taking her eye from the tube, she opened the notebook and wrote something beneath the last line.
+Afterward she let me take a short look.
+At the end of the empty-container yard, on the roof of the top box in a stack two high, a large circle had been drawn in white. The chalk line was thick and faded in places. There was nothing inside the circle. Only that small circle from the ends of the letters, spread across the whole roof of a box.
+■ Six
+Before she left the airship, she tore out a single page of the notebook and handed it to me.
+“I have one more favor to ask.”
+On the torn page was a new number. Four letters and seven digits. I checked the last digit in my head. It was right.
+“The other person wrote it on the last door. ‘Next I’ll write on this box.’ It comes to Tokyo in forty-nine days.”
+“Will you take the night off again then?”
+“I will. But there probably won’t be anything drawn on the roof.”
+“Then why?”
+She put the notebook away in her coat pocket.
+“Because this time it’s my turn to draw. I’ll ask them to set the box at the end of the wharf, where it can be seen best from the sky. The other person won’t be able to see it, though.”
+I slipped the torn page into the very back of the telescope’s maintenance log.
+Forty-nine days from now, if there is a passenger waiting at night with the tube turned southeast, I think I will quietly wipe the lens and say nothing. What will be inside the circle drawn on the roof this time? That I am saving, as a pleasure for the one who looks after the telescope.

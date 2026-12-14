@@ -1,0 +1,146 @@
+■ One
+The model sank on the desk again.
+The Styrofoam hull, hung from a thread, lowered its right end slowly and stopped just above the floor. Tamaki leaned back in her chair and looked at the ceiling. Nine days until the deadline. She was now the only one in her group whose model would not float.
+The science assignment was to "design your own airship using something lighter than air." You drew a plan, built a small model, and wrote on a single sheet of paper why it floats. The teacher had said in class, "I won't look at how finished it is. I'll look at the traces of your thinking."
+Even so, what won't float won't float.
+Tamaki's model was a long, thin cigar shape, forty centimeters long. She had made a bag inside to hold helium, with a frame of bamboo skewers. She had layered kitchen plastic wrap and vinyl and glued them over the bag. But when she put in helium meant for party balloons and tied the mouth shut, the bag swelled and still would not lift. When she let go, it did not even drift up; it sank slowly under its own weight.
+Were the skewers too heavy? Was the hull, painted with glass paint, too heavy? Or was the bag simply too small?
+Outside the window, the sky was the color of the threshold of night. Tamaki's room was on the eighth floor of an eleven-story apartment complex, and low in the western sky a thin red streak of cloud remained. Below it, beyond the rooftops of the buildings, she could see the tip of Tokyo Tower.
+From the complex, Tokyo Tower was the size of a little fingernail, and its red and white stripes could no longer be told apart. She knew it was there by its orange lights, just switched on. In the sky to the right of it was another cluster of slowly moving lights.
+It was not a plane. Planes were faster and blinked. This cluster moved together like a constellation, long from side to side, advancing so slowly it seemed almost still.
+Every child in this complex knew it. At night, one airship circled over Tokyo, a luxurious ship with a long row of Art Deco windows. When she was in elementary school, she used to go out on the balcony and wave. No one ever waved back, but waving had seemed like the rule.
+Tamaki left the model on the desk and watched the real one for a while.
+The real one was floating.
+The obvious suddenly seemed strange. How could something so huge float? Her own model fell at forty centimeters.
+■ Two
+At lunch break the next day, Tamaki caught her teacher in front of the science prep room.
+"Sir, it won't float. Even with helium."
+The teacher was in his forties, a man who always had chalk dust on his sleeves. He took the model Tamaki held out, set it on his palm, and bobbed it lightly up and down.
+"Hmm. Did you weigh it?"
+"No."
+"Then let's weigh it first."
+The balance in the prep room was an old one with two pans. The teacher set the model on one side and placed aluminum one-yen coins on the other pan, one at a time. One coin weighs one gram. At the twelfth coin, the pans balanced.
+"Twelve grams."
+"That's light, isn't it?"
+"It is light. Next, how much can the helium inside lift?"
+The teacher wrote numbers on the blackboard. One liter of helium lifts about one gram. Tamaki's bag, inflated, held four hundred milliliters at most.
+"The lifting force is 0.4 grams."
+"...For a twelve-gram model?"
+"Right."
+Tamaki fell silent. It was not a matter of falling a little short.
+"Then, sir, is the design wrong?"
+"Not wrong so much as not yet calculated."
+The teacher smiled and put down the chalk.
+"If you double the size, what happens to the volume?"
+"It doubles...?"
+"If you double the length, the width and height double too. The volume becomes eight times as large. But the surface skin, the cloth or vinyl, only grows four times."
+Tamaki followed the numbers on the board. The amount of helium that fits grows with the cube of the length. The weight of the skin grows with the square.
+"So bigger is easier to float."
+"Yes. A real airship floats because it's that big."
+The chime ending lunch break rang. Tamaki carried the model back to the classroom. Through the hallway window, she thought of the ship that must be somewhere in the sky.
+■ Three
+That night, Tamaki spread out a new sheet of plan paper.
+The calculation was more troublesome than she had expected. If she made the forty centimeters a meter, how large would the volume be? How many skewers would she need? How much would they weigh?
+Each time she tapped the calculator, the numbers rose or fell. Make the bag bigger, and more helium fits. But the frame gets longer too. A longer frame makes the skewers break more easily. Thicker skewers are heavier.
+She could not find the right point anywhere.
+Outside the window, the lights of Tokyo Tower were where they always were. In the corner of the plan, Tamaki drew a small Tokyo Tower. Three hundred thirty-three meters. Even an iron tower that tall stands by its own weight.
+An iron tower drops its weight down to the ground. An airship entrusts its weight to the air.
+She stopped her hand there.
+Entrusts its weight to the air.
+She gripped her pencil again and added to the memo column: "Buoyancy is the weight of the air pushed aside."
+It was the last thing the teacher had said at noon. An object sunk in water becomes lighter by the weight of the water it pushes aside. The same happens in air. The bigger the bag, the more air it pushes aside, and it is lifted by exactly that much.
+If so, the problem was not what was inside the bag but the amount of air it pushed aside.
+When she went out on the balcony, the ship was still in sight. It had moved a little east since before, and still advanced slowly in the sky to the right of Tokyo Tower.
+Inside that ship there must be a startling amount of helium. And still it carries heavy things. They say it has a bar, a lounge, even a spiral staircase. The weight of people drinking under chandeliers is all lifted by the air.
+Tamaki murmured, "Cheater."
+After she said it, she laughed at herself. It was no cheat. The calculation simply worked.
+■ Four
+The next day after school, Tamaki went to a stationery store. If she was going to make the bag bigger, she needed a thin, light material. Plastic wrap tore easily, and vinyl was heavy. She went around the shelves once and finally stood in the trash bag aisle.
+The translucent bags differed in thickness by maker even at the same area. She chose the thinnest, and then, at a craft shop, bought light foam sticks to use instead of thin bamboo skewers. At the register she peeked into her small wallet and found two hundred yen left.
+At home, her mother was chopping vegetables in the kitchen.
+"Tamaki, dinner in fifteen minutes."
+"Okay."
+In her room, she redrew the plan. Eighty centimeters long. Exactly double the old model. By calculation the volume would be eight times as large. The bag's weight would be only four times. In the end the lifting force should have much more margin than before.
+The problem was where to get the helium. The cylinder for balloons that her father had used at the neighborhood association festival was still in the storage closet on the balcony. It's heavy, she thought as she slid the closet door open.
+The cylinder was there. The needle on the pressure gauge pointed a little below halfway.
+"Will this be enough?"
+Her words vanished into the cold balcony air. In the distance, the lights of Tokyo Tower. In the sky to its right, there was no ship today. It must have already gone around to the other side.
+At the dinner table, Tamaki asked, "Dad, can I use the cylinder?"
+Her father stopped his chopsticks and thought a little.
+"For what?"
+"A school assignment. An airship."
+"Ah..."
+He looked at her face for a while. Then he nodded slowly.
+"Open the valve little by little. If it comes out suddenly, the bag will burst. And keep the room ventilated."
+"Okay."
+"Helium isn't bad for your body, but if you breathe too much you'll have trouble breathing. Don't inhale it for fun."
+"I won't."
+When Tamaki laughed, her mother laughed too. Her father cleared his throat and added one more thing.
+"Shall I watch?"
+"No. I'll do it myself."
+After saying it, she felt a little regret. But just once, she wanted to try it alone.
+■ Five
+That night, Tamaki cleared the changing area by the bath and spread newspaper on the floor. She opened the window a little and connected the cylinder's tube to the mouth of the bag.
+The sound of the gas was smaller than she had expected. With a thin hiss like a breath, the translucent bag swelled, slowly, slowly. When she held it with both hands, the air inside pushed softly back against her palms.
+The eighty-centimeter cigar lay filling the changing area. Tamaki pulled out the tube and tied the mouth twice with a rubber band.
+She let go, gently.
+For a moment the bag stayed in the air just as it was. Then it lifted its head, ever so slightly. The little paper cabin hanging below as a weight swayed away from the floor. Five centimeters. Ten centimeters.
+Tamaki held her breath.
+Slowly, the bag rose nearly to the ceiling.
+"It floated."
+When she said it aloud, her voice trembled pitifully.
+"It floated..."
+But before she could rejoice, the bag was pressed against the ceiling and stopped. The hanging cabin swung lightly.
+Only then did Tamaki realize. Floating was good. But floating too much was no good either. A ship has to stay still at a fixed height in the sky.
+While she was lost in thought, the door of the changing area opened a little.
+"Tamaki, what are you doing?"
+It was her mother. She saw the bag, her eyes went round, and then she laughed out loud.
+"Well. ...It's really flying."
+"It isn't flying yet. It only went up."
+"Even just going up is wonderful."
+Her mother poked the tail of the bag with a finger. The bag tilted and swayed, then returned to its place.
+"Can you make it stop?"
+"I have to think of a way."
+"How?"
+Tamaki thought a little, then answered. "Add weight. Until it balances exactly."
+Her mother repeated the words as if amused. "Until it balances exactly." Then she went back to the kitchen.
+■ Six
+The next morning, Tamaki stood in the changing area holding a little clay. She added it to the cabin beneath the bag pressed against the ceiling, one small lump at a time.
+Five grams. The bag moved slightly away from the ceiling.
+Ten grams. The bag came down to about head height.
+Twelve grams and a little more. Swaying, the bag stopped.
+Touching neither ceiling nor floor, it simply was there, in the air.
+Tamaki knelt and brought her eyes level with the bag. In the slow movement of the air, the bag turned slightly to the right, then to the left. Each time, the shadow of the cabin brushed across the wall.
+"This is it."
+Twelve grams.
+It was the same number as the weight of her model from two days ago. That little model had not floated only because its bag was too small; its weight had not been wrong.
+Tamaki wrote in a new notebook.
+"Length eighty centimeters. Bag volume roughly twelve liters. Lifting force about twelve grams. Weight about twelve grams. Balanced."
+Under it, after thinking a little, she added one more line.
+"Make it bigger, and it floats. Make it heavier, and it sinks. The place where it stops is exactly in the middle."
+Once she had written it, she felt strange. The days she had spent worrying over a model that would not float had been gathered into a single line.
+But getting to that single line had taken a long time.
+That night, Tamaki carried the bag just as it was to her own room. Carefully, trying not to touch anything even by the width of a hair, she passed down the hallway and through the door. On the desk set by the window, she placed the cabin's clay and gently let go.
+The bag stopped in front of the window.
+■ Seven
+Outside the window was the usual Tokyo Tower. In the sky to its right, the real ship came slowly on.
+Tamaki propped her elbows on the desk and looked at them side by side.
+The little-fingernail-sized ship beyond the glass, and the eighty-centimeter model on this side. They differed in size so much that comparing them was ridiculous. But within the window frame, the two had the same shape. A long, thin cigar. A head slightly pointed at the tip.
+Both were there, entrusting their weight to the air.
+Someone passed on a bicycle on the road below the complex. The sound of a bell reached the eighth floor, faint. The lights of the distant Shuto Expressway flowed like a thin river. Above it the ship advanced at the same speed, almost as if standing still.
+Tamaki opened the notebook and wrote the last line of the sheet to hand in.
+"An airship is not a vehicle that floats in the sky, but a house set in the sky at just the right weight."
+After writing it, she wondered if it was a bit too pretentious and picked up the eraser. But she did not erase it. The Tamaki of nine days ago could not have written it.
+When she set down the pencil, outside the window the ship had come exactly beside Tokyo Tower. The orange tower and the lights of the Art Deco windows. In the small scale of the view, the two lights stood side by side.
+Tamaki stood up without thinking and opened the window.
+She waved.
+As she had in elementary school, but with her arm swinging a little bigger.
+Of course, no one waved back. Who inside those windows would find this small window on the eighth floor?
+Still, she did not stop waving.
+Then she heard a faint sound behind her. She turned. The bag of the model, stirred by the wind from the open window, was leaning slowly, slowly toward the window. The clay cabin grazed the edge of the desk.
+The bag did not try to go outside. It only stopped at the window frame and pointed its nose toward the night sky, toward the ship beyond.
+Tamaki watched it and said nothing for a while.
+At last she closed the window. Beyond the glass, the real ship slowly hid behind Tokyo Tower.
+In the margin of the notebook on the desk, Tamaki wrote one last thing.
+"Next, I'll calculate a size that people can ride in."
+It had nothing to do with the assignment. It was homework only for herself.

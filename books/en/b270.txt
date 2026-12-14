@@ -1,0 +1,63 @@
+■ One: Always the Same Face
+If the Moon is out tonight, look at it for a little while. You should see dark gray patterns on its surface. In some places people see them as eyes, a nose and a mouth, and call it "the face of a man." In others they see a rabbit pounding rice cake. However you see it, the patterns are always arranged the same way.
+Tonight's Moon, the Moon of a year ago, the Moon of a hundred years ago: all of them turn the same side toward the Earth. We have only ever seen half of the Moon. The first time anyone saw its far side was in 1959, when a space probe took a photograph. For all the long ages before that, the far side was seen by no one.
+In this book I will explain, step by step, why this is so, and what lies on the far side. Keep it in a corner of your mind before you look through the telescope on the roof deck. The Moon may look a little different to you afterward.
+■ Two: First, a Common Mistake
+Many people think, "The Moon always shows the same face because it isn't rotating." In fact, that is not correct.
+The Moon does rotate. What is more, the time it takes to rotate and the time it takes to go once around the Earth are almost exactly the same. Both are a little over 27 days. This "exactly equal length" is the secret of the unchanging face.
+Let us think of a familiar example. Walk around a round table, always facing its center. By the time you have gone once around the table, your body has also turned exactly once. You keep your face toward the table the whole time, yet to someone looking from the wall of the room, you have turned all the way around.
+The Moon and the Earth are in the same relationship. From the Earth, the Moon always shows the same side; from space, the Moon turns once in about 27 days.
+What would happen if the Moon did not rotate? As it traveled around the Earth, it would show us all of itself, front and back, one side after another. We would have known its far side long ago.
+■ Three: Why Exactly Equal?
+It is hard to believe that the lengths of rotation and orbit matched by chance. There is a reason: tidal force, which is a difference in pull.
+The Earth pulls on the Moon. But the strength of the pull changes a little with distance. The side of the Moon nearer the Earth is pulled strongly, the far side more weakly. This difference stretches the Moon very slightly toward the Earth. The Moon is not a perfect sphere; it is stretched a tiny bit toward the Earth, like a rugby ball.
+Now, what happens if that stretched part drifts away from the direction of the Earth? The Earth pulls on the Moon as if to set it right again. If the Moon spins too fast, a brake is applied. If it spins too slowly, it is sped up.
+Over hundreds of millions of years, this action adjusted the Moon's rotation little by little. Finally it settled at the point where the side facing the Earth stayed fixed. This state is called "tidal locking."
+The Moon is thought to have rotated much faster at first. Over a long time the Earth's pull slowly reduced its spin until it matched the length of its orbit.
+Nor is this phenomenon unique to the Moon. Many of the large moons of Jupiter and Saturn likewise always show the same face to their planets. The same thing is happening all over the solar system.
+■ Four: The Moon Nods and Shakes Its Head a Little
+Having read this far, you may be wondering, "Then is the near side completely fixed?" In fact, not quite.
+The Moon travels around the Earth not in a perfect circle but in a slightly elliptical orbit. It moves faster when it is near the Earth and slower when it is far. Its rotation, however, is almost constant. So a small mismatch arises between orbit and rotation, and from the Earth the Moon appears to shake its head slightly.
+This is called "libration."
+In addition, the axis of the Moon's rotation is slightly tilted. Because of this, the Moon also seems to sway up and down, as if nodding.
+Thanks to these motions, the part of the Moon we can see from the Earth is actually more than half. Taken all together, about 59 percent of the Moon's surface can be seen from the Earth at one time or another. The remaining 41 percent or so, which cannot be seen from anywhere, is the true far side.
+If you look closely at the edge of the Moon through a telescope, the terrain at the rim changes a little from day to day. Places usually hidden peek out just a little. So even the full Moon is not exactly the same face every time.
+■ Five: What Is on the Far Side?
+So what did the far side look like in the photographs of 1959?
+People had imagined scenery much like the near side. But what appeared in the pictures was a completely different world.
+The near side has many dark, flat patterns. These are called "seas." Of course, they are not seas of water. People long ago thought the dark areas were seas and named them so. In reality they are flat plains of basalt, formed when lava flowed out and hardened.
+The far side, however, has almost none of these "seas." Instead, a whitish, rugged land filled with countless craters stretches out. Compared with the near side, it looks like another world altogether.
+Why are they so different? The reason is still not fully understood. But there are several leading ideas.
+One is a difference in the thickness of the Moon's crust. The crust of the far side is thought to be thicker than that of the near side. When the crust is thick, magma from inside has a harder time reaching the surface, and flat seas of lava form less easily.
+Another concerns an imbalance of heat from the time the Moon formed. When the Moon was young, the Earth was still hot and must have glowed red with heat. The near side, receiving that heat directly, would have been warmer than the far side. The idea is that this difference in temperature produced the difference in crust thickness.
+Either way, the front and back of the Moon have walked different paths since the day they were born.
+■ Six: Not a "Dark" Side
+The far side is sometimes called the "dark side." But this is a somewhat misleading expression. It is not dark; it is simply unseen.
+The far side of the Moon also has day and night. Because the Moon rotates in about 27 days, sunlight falls on the far side too. At new Moon we cannot see the Moon at all, but at that very time the far side is lit by the Sun and having its day.
+In other words, the new Moon is the day when the far side is bright. What we see is the near side, which is unlit.
+The Moon waxes and wanes not because its shape changes. Only the angle from which we, on the Earth, see the sunlit part changes. The Moon receives light as it shifts its position a little each day.
+Thinking this way, beyond the "always the same face," night and day turn just as properly. Unseen by anyone, morning comes there too, and then evening.
+■ Seven: The Unseen Side and Radio Waves
+That the far side cannot be seen was also a big problem for communication.
+Radio waves from the Earth cannot reach the far side directly, because the Moon itself stands in the way. A probe landing on the far side therefore needs another satellite to relay the signal. In 2019 a Chinese probe succeeded in landing on the far side. For that mission, a relay satellite was placed above the far side to connect the communications.
+On the other hand, the far side has an interesting advantage. Artificial radio waves from the Earth are blocked by the body of the Moon and hardly get in at all.
+For a radio telescope, noise from the cities of the Earth is a great enemy. On the far side, that noise is shut out. It is a very quiet place from which to listen to the faint radio waves arriving from deep space. Plans to place a radio telescope on the far side have been discussed many times.
+The unseen side is also the best place for listening to the universe. Not being seen becomes, just as it is, a strength.
+■ Eight: The Moon Slowly Drifts Away
+Let me tell you one more thing about the Moon. Even now, it is moving slowly away from the Earth.
+Measurements using lasers show its speed to be about 3.8 centimeters a year, about as fast as a fingernail grows.
+The reason is related to the tidal force we met earlier. The Earth's oceans are pulled up by the Moon, and that bulge is dragged a little by the Earth's rotation, so it shifts ahead of the Moon. This shifted bulge pulls the Moon forward, and the Moon is pushed little by little into a higher orbit. In return, the Earth's rotation is slowing down by tiny amounts.
+That means the length of a day is also growing, very slowly.
+In the far future, a day may come when the Moon's rotation and orbit change further. But that is billions of years away. The Moon we look up at will likely keep the same face for a good while yet.
+■ Nine: Before You Look Through the Telescope
+Let me sum up what we have covered.
+The Moon rotates. But because the length of its rotation equals the length of its orbit, the same side always faces the Earth. This is no coincidence; it is the result of tidal forces bringing the Moon's rotation into step over a long time.
+The near side and the far side differ greatly in terrain. The near side has many plains of lava, while the far side is a whitish land of overlapping craters. The reasons are still being worked out.
+And because the Moon sways as if shaking its head, about 59 percent of its whole surface can be seen from the Earth.
+Now, here is a little advice on how to enjoy looking through the telescope on the roof deck.
+If the Moon is out, first check the overall pattern with your naked eye. Then, with the telescope, look for the border between the dark "seas" and the bright highlands.
+The most interesting is a Moon that is partway to full. At the boundary between the lit part and the shadowed part there is a line called the "terminator." Close to that line the Sun shines at a low angle, so the rims of craters cast long shadows and the surface looks three-dimensional. At full Moon the shadows vanish and it looks flat, but around the half Moon, the bumps of mountains and hollows stand out sharply.
+Next, turn your eyes to the edge of the Moon. On days when it is easy to see from the Earth, the rim of the far side, usually hidden, shows itself just a little. That may be a place you have never seen before.
+And please remember: on the side exactly opposite the one you are looking at, sunlight is falling right now, shadows are stretching, and morning and evening are coming, unseen by anyone.
+Perhaps it is because it keeps an unseen half that the Moon always looks a little mysterious.
+Now, climb the staircase and go up to the roof. The telescope is waiting for you.

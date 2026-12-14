@@ -1,0 +1,81 @@
+■ One: In the Sky After Rain
+Suppose it is evening, just after the rain has stopped, and a rainbow hangs low in the sky.
+Most people look up at that rainbow and think of it as "shaped like a bridge." It rises from the ground, draws an arc high in the sky, and comes down to the ground again. The rainbows in picture books are usually like that, too.
+But as the title of this book says, a rainbow is really round. What we see is only a small part of the upper side of a round ring. The lower half is simply hidden by the ground.
+How can we say such a thing? I will explain it step by step. I will use no difficult formulas. Light, drops of water, and the eyes of the person looking: with these three, the whole story connects.
+■ Two: Light Is a Gathering of Colors
+Let us begin with light.
+Sunlight looks whitish, but in fact it is a mixture of lights of many colors: red, orange, yellow, green, blue, indigo, and violet. We say a rainbow has seven colors, but the boundaries between the colors are not really sharp. From red to violet, the colors flow smoothly into one another. We count seven only because we have the habit of counting that way. In some countries people count six colors, or five.
+The difference in color is a difference in the length of the light's waves. Red light has long waves, and violet light has short waves. This difference in length will matter later.
+Light has a property: when it enters water or glass at a slant, its direction bends a little. This is called "refraction." It is why a straw in a glass of water looks bent.
+And the amount of bending differs slightly from color to color. Violet light bends a lot, and red light bends less. That is why, when white light enters a block of glass (a prism), the colors come out spread side by side.
+■ Three: Inside a Single Drop
+Next, the drops of water.
+In the sky after rain, countless water droplets, too small to see, are floating. They are fine, like the drops of a drizzle. Think of one of them as a small round glass ball.
+Sunlight enters this drop.
+One: when it passes from air into water, the light bends. Here the colors begin to separate.
+Two: it strikes the far wall of the drop and is thrown back. When light hits the water's surface from the inside, the surface can act like a mirror.
+Three: when it leaves the drop, it bends once more. Here the separation of colors grows even larger.
+In this way the light follows a path: "enter, bend, bounce back, exit, bend again." Seen from the direction it came from, the light returns almost backward, but at a slight angle.
+This angle is the most important number.
+Red light comes out most strongly in a direction about forty-two degrees off from the direction the sunlight came from. Violet light comes out at about forty degrees. The angle at which each color returns most strongly differs just a little.
+■ The Number Forty-Two
+Forty-two degrees may not mean much to you. Here is a way to picture it.
+Stand with your back to the sun. The spot at the head of your own shadow is the point exactly opposite the sun. Let us call it the "opposite point." The red edge of a rainbow appears about forty-two degrees away from this opposite point.
+And this relation is the same wherever the drop is. If a drop is at forty-two degrees from the opposite point, its red light reaches your eyes. If it is at forty-one degrees, orange light reaches you. At slightly smaller angles come yellow, then green, and around forty degrees, violet light reaches you.
+In other words, every drop in the sky that lies "forty-two degrees from the opposite point" looks red, and every drop that lies at "forty degrees" looks violet.
+Now, if we gather all the points that are the same forty-two degrees from the opposite point, what shape do they make?
+A set of points at the same distance from a center. That is a circle.
+That is why a rainbow is round.
+A rainbow is not a "thing" fixed in the sky. Wherever the positions of your eye, the sun, and the drops happen to meet the forty-two-degree condition, red light shines and can be seen.
+■ Why You Cannot Touch a Rainbow
+From this we learn some interesting facts about rainbows.
+You cannot get closer to a rainbow, however you try. When you move, the opposite point moves, and the forty-two-degree circle moves too. Even if you run toward the foot of a rainbow, it always appears just as far away.
+Also, each person sees a different rainbow. The person standing next to you has eyes in a slightly different place from yours. So, strictly speaking, the two of you see separate rainbows. When you look up at the same sky and say "How beautiful," each of you is seeing a rainbow that is yours alone.
+The drops that send light to your eyes from within the rainbow are, in fact, constantly being replaced. Raindrops keep falling, so a drop that shone red a moment ago is lower down in the next moment. In its place, another drop from above shines red at the same spot. The rainbow keeps its shape because one drop after another takes over the same role.
+■ Why Only Half Is Visible: The Ground
+Now, if it is a circle, why can we see only about a half circle?
+The reason is the ground.
+The opposite point is near the head of your shadow. When the sun is low in the sky, the opposite point is close to the horizon. If you draw a circle with a radius of forty-two degrees around it, the upper half rises into the sky and the lower half sinks below the ground.
+A rainbow seen with the low sun of evening or morning looks almost like a neat half circle.
+As the sun climbs, the opposite point sinks toward the ground. The center of the circle gets lower, so the part visible in the sky gets smaller. When the sun is higher than forty-two degrees, the whole circle is below the horizon, and no rainbow can be seen at all.
+This is why rainbows are hard to see around midday in summer. The easiest times to find one are morning and evening, when the sun is low.
+■ Seen From a High Place
+So what happens if the ground does not get in the way?
+Have you ever looked down on the clouds from an airplane window? On a clear day, a small round rainbow sometimes appears on the clouds. The shadow of the airplane is in the very middle of the ring.
+This is sometimes compared with a "glory" or the "Brocken spectre," but a rainbow too can sometimes be seen as a complete ring. From a height where you can look down, like a mountaintop or an airplane, the ground does not block your view, and you can see the ring of drops all the way around.
+At the center of the ring is the shadow of the viewer. The opposite point is at the head of the shadow, so this is only natural. A rainbow's ring is always drawn around the person who is looking.
+Try it yourself in a garden or park. Turn the water from a hose into a fine mist and spray it with the sun at your back. A small rainbow appears. When you move the hose and change the angle, the rainbow in the mist changes shape. If you do it well, even the part that should sink below the ground may appear joined into a ring. If the mist reaches down close to the ground, you can see the circle continue at a low position.
+■ The Double Rainbow
+Sometimes a second, fainter rainbow appears outside the first. It is called the "secondary rainbow." The ordinary rainbow is called the "primary rainbow," and so this one is named in contrast.
+The secondary rainbow is made when light bounces twice inside a drop.
+The primary rainbow, as I said, is light that bounces once inside the drop. In the secondary rainbow, the light bounces twice inside the same drop before coming out. Each bounce weakens the light a little, so the secondary rainbow looks fainter.
+And, interestingly, in the secondary rainbow the order of colors is the reverse of the primary. In the primary rainbow, red is outside and violet inside. In the secondary, violet is outside and red inside. After two bounces, the direction is flipped once more.
+The angle of the secondary rainbow is about fifty-one degrees from the opposite point. A larger ring forms a little outside the primary rainbow's forty-two degrees.
+The sky between the two rainbows looks a little darker than its surroundings. This dark band is called "Alexander's dark band." It is because between the primary and secondary rainbows lie the angles at which no light returns from the drops.
+If you find a double rainbow, look for that band first. Between the bright rainbows there is a mysterious darkness.
+■ White Rainbows and Moon Rainbows
+A rainbow is not always seven-colored.
+A rainbow formed in fog is called a "fogbow," and looks almost white. The droplets of fog are so small that the colors cannot separate well; they overlap and make a white band. The vividness of a rainbow's colors changes with the size of the drops. The bigger the drops, the sharper the colors. The large raindrops after a sudden evening shower make a vivid rainbow.
+Moonlight can make a rainbow, too. It is called a "moonbow" or a "night rainbow." On a bright night near the full moon, if rain is falling on the side opposite the moon, a faint one may appear. Moonlight is weak, so to the human eye it looks almost whitish. This is because the eye's ability to sense color weakens in the dark. But if you photograph it with a long exposure, the colors are really there.
+■ Another Way to Make a Rainbow
+A rainbow does not belong only to the sky.
+You can make one inside a room, too.
+Fill a glass with water and set it by a window, tilted a little so the sunlight strikes it. Then a faint rainbow-colored light may appear on the wall or floor beyond the glass. The water in the glass is standing in for the drops.
+If you change the direction the light enters, the position of the rainbow changes as well. After a few tries, you will find the angle at which the rainbow appears most clearly.
+Light shone on the back of a CD or DVD also shows rainbow colors. This works differently from water drops: it is called "diffraction," in which light spreads through extremely fine grooves. But it is similar in that the colors separate according to angle.
+Soap bubbles and thin films of oil also shine in rainbow colors, because light bounces off the front and back of the film and the waves strengthen or weaken one another. Rainbows live in many places, in different forms.
+■ Not Ten and One Quizzes, but Only Three
+Finally, I would like you to think about just three things. The answers are already in this book.
+First. In the morning, when there are rain clouds in the western sky, in which direction will the rainbow appear?
+The sun is in the east. A rainbow forms opposite the sun, so it is in the western sky. The rainbow appears in the direction of the rain clouds.
+Second. In the evening, when rain is falling in the eastern sky, can you see a rainbow?
+The sun is in the west, and the eastern sky is the opposite side. If the setting sun sends its light onto that rain from behind your back, you can see a rainbow.
+Third. Can you pass under a rainbow?
+You cannot. A rainbow is an agreement of angles made by drops. If you try to walk under it, the rainbow goes away with you. It is not running away; your eye's position changes, so the forty-two-degree ring moves along with you.
+■ Standing in the Middle of the Ring
+When I talk about rainbows, I always think the same thing.
+A rainbow is a ring drawn all the way around the person who is looking. The place where you stand is the center of the ring. The person next to you, and the person far away, each has a center of their own.
+In every sky after rain around the world, at this very moment, there are as many rainbows as there are people looking. Not one rainbow is the same as another.
+The next time you find a rainbow, try to imagine the unseen lower half beyond that bridge-like shape. A ring that passes beneath the ground and joins all the way around. And in the middle of it, your own shadow stands.
+That alone will make the familiar rainbow look a little different.

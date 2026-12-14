@@ -1,0 +1,97 @@
+■ One
+The line of lights descending to Haneda forms at the same intervals every night. Yet one plane alone is a minute late.
+I noticed it three weeks ago, on a Thursday. I had turned the telescope on the roof deck to the south and was counting, as usual, the white lights coming down into the darkness at the mouth of the Tama River. Counting is a habit of mine. My job is calibrating inspection instruments, and all day I deal with scales and margins of error. At night, when I see something with no error in it, I feel at ease.
+I stood behind the crescent sofa and put my right eye to the eyepiece. The airship was circling slowly over Tokyo, counterclockwise. After ten p.m., a line like a thread of thin light forms along the southern shore. Each bead on the thread is the light of a landing plane.
+That night, near the middle of the line, there was a place with a slightly wider gap. About a minute later, a plane slipped into it. The gap closed. That was all.
+Only, when I looked in my notebook, I found I had marked the same place the Thursday before.
+■ Two
+I carry a notebook everywhere. It is a small black one with ruled lines, and in it I write down, as numbers, what I see on my travels. As my surname, Kashiwagi, would suggest, I am a man whose only virtue is being meticulous.
+The notebook held my record from two weeks earlier:
+“22:10, landing light, seventh in the line. 22:11, a gap. 22:12, one plane enters the gap.”
+Last week it was a little different.
+“22:09, seventh. 22:10, gap. 22:11, enters.”
+Both show a one-minute delay. But the position of the late plane had shifted by one minute in clock time. Here I began to doubt my own records. A faulty watch, a miscount, an assumption. In calibration work, the first thing you suspect is your own eyes.
+So on the fourth Thursday, before going up to the roof, I had my watch set at the bar on the first floor. On the wall behind the counter hangs the ship's standard clock. The bartender, without pausing in his wiping of a glass, called out the position of the second hand.
+“Forty seconds to go. Three, two, one.”
+I pulled out the crown of my watch and pushed it back in. When I thanked him, he looked up at the row of bottles on the shelf and said:
+“The bottles, too. One of them changes its position every night. Nobody should be touching them, though.”
+I could not tell whether it was a joke. I climbed the stairs.
+■ Three
+It is windy on the roof deck. I put a hand on the back of the sofa and retightened the locking screws on the telescope's legs. The telescope has a brass tube; its magnification is low, but the lens is bright. The lights of planes appear not as points but as tiny crosses.
+To the northeast, the Skytree stood pale blue. In front of it, the Sumida River curved darkly. Tokyo Tower appears on the right or the left depending on the ship's position. This night, the chain of suspension cables of the Rainbow Bridge was faintly visible to the southeast. The dark expanse beyond it was Odaiba, and when I let my gaze travel further south, a single row of light grains lay along the shore alone. Haneda.
+The lights in the line came down one by one.
+One plane, two, three. I counted without moving my lips.
+At 22:08, the seventh came down.
+At 22:09, a gap.
+At 22:10, a gap.
+At 22:11, one plane entered.
+Tonight it looked like two minutes. Or was the spacing of the line narrower than usual? I wrote “two minutes?” in the notebook and doubled the question mark.
+Then I heard footsteps behind me.
+“Are you the one who is always looking through that?”
+■ Four
+I turned around. A woman in a navy work uniform stood there. A small name tag on her chest read “Helm Assistant.” She seemed to be around forty. In her hands she held two paper cups, steaming.
+“In the telescope's reservation book, the same handwriting appears every Thursday.”
+She held one cup out to me. It was warm barley tea.
+“I wasn't suspicious. It's just that someone who always looks in the same direction at the same hour is rare.”
+I told her about the line at Haneda. The one plane that came down late. The way its position shifted every week. How I could not trust my own records. As I talked, I realized that, with a calibrator's habit, I was laying out my own weaknesses first, and I felt a little embarrassed.
+She listened in silence. When I finished, she crouched at the foot of the telescope and peered at a small scale at the base of the brass tube.
+“This telescope drifts a little every night.”
+“Drifts?”
+“It's built so that, along with the ship's circling, the mount turns a few degrees by itself over the course of a night. The direction you think you're watching changes bit by bit. Especially if the locking screws aren't tight.”
+I looked at my hands. Tonight I had retightened them, true. But each week, for the first ten minutes, hadn't I been looking with them loose?
+“Then the one-minute delay is a shift in where I was looking?”
+“That would be the most natural explanation,” she said. “But if that alone explained it, you wouldn't have worried about it for three weeks.”
+She was right. I drank my barley tea in silence.
+■ Five
+The following Thursday I stood on the roof without the telescope. I watched the line at Haneda with the naked eye.
+To the naked eye, the lights are only a string of grains of light. Even so, the one grain that entered late, after a minute's pause, was perfectly clear. I looked at my watch. 22:11.
+It was not drift. I wrote in my notebook the date, the time, and the fact that I had not used the telescope. For the next two days I thought. I applied, just as it was, the order in which I look for the cause of an error in my calibration work: the instrument, the person measuring, the thing measured, the environment. I had just ruled out the instrument and the person. What remained were the thing measured and the environment.
+The thing measured: the line of planes descending to Haneda itself.
+The environment: the motion of the ship I was on.
+The ship circles. Its distance and angle to Haneda change moment by moment. It would be no wonder if the line on the southern shore seemed to stretch and shrink a little. If so, the plane that looked late was not late at all; the ship's motion merely made it look that way.
+To confirm this, the next Thursday I went to see the holographic map on board. It is on the second floor, near the spiral staircase. The city of Tokyo floats there as a model of light. Haneda Airport was drawn at the southern edge as a thin blue line. Beside the line of the runway, small points of light moved. It seemed to be a system that overlays the positions of the ship and the planes in real time.
+As I stood before the map, the helm assistant from the night before came up beside me.
+“The lone detective, I see.”
+“I'm not a detective. I'm someone who counts.”
+“It's the same thing.”
+She held her hand over the map and moved a dial at the lower right with her finger. The points of light of the landing planes formed a line toward the blue strip.
+“Look at this point.”
+In the middle of the line, one point alone was a different color. The other lights were white, but that one was pale orange.
+■ Six
+“This isn't a passenger plane coming in to land,” she said. “At night, Haneda has cargo planes that land at set times, and aircraft for inspection. This orange point is that inspection flight. To check the condition of the runway lights from the air, it comes down behind the line at almost the same time every night.”
+“Mixed into the line, every night?”
+“Yes. Leaving a deliberate one-minute gap. It tails a little behind so as not to disturb the spacing of the scheduled flights. Depending on the day's wind and traffic, the gap varies somewhat.”
+I stared at the number “one minute” in my notebook.
+“Then what I fretted over for three weeks...”
+“Was only one plane, keeping watch over Haneda's runway every night, that happened to enter your telescope. To put it unkindly.”
+She laughed.
+It made sense. Even so, something felt lacking. The numbers were explained, but my three weeks of marking the same position week after week did not fit entirely within that explanation.
+“And the position shifting by a minute each time?”
+“The wind. Depending on the wind, that plane changes its gap in the landing order a little. On Thursday nights, they say, the southwest wind is often strong.”
+I nodded. I wrote it down.
+“One inspection plane. Lands one minute behind, every night.”
+And when I had finished writing, I added one more line.
+“Keeping watch.”
+■ Seven
+That night I went up to the roof one last time.
+I turned the telescope south and tightened the locking screws firmly. In the lens, the line at Haneda became a chain of small crosses.
+The seventh came down.
+A gap opened.
+I held my breath, conscious of the second hand.
+22:11. A single light tinged with pale orange entered the very end of the line, hesitantly yet precisely. Unlike the others, the light beneath its body trailed a little longer. Through the telescope, at the tip of that tail, it blinked twice for an instant.
+It was like a signal.
+Of course it was not. I had only just been told it was an inspection light, for checking the runway lights. Even so, I tapped the telescope's tube once with my finger. A dry sound: tok.
+Behind me, I caught the smell of steam from barley tea.
+“It blinked twice, didn't it.”
+The helm assistant had come to stand beside me without my noticing.
+“You saw?”
+“It's that plane's habit. For years now, at that hour every night, twice. Someone on our ship started saying that one of the pilots must be sending it toward the ship. And at some point it became the custom that whoever has roof duty answers toward Haneda with a hand flashlight, twice.”
+“Answers?”
+“It isn't a rule. It's just that nobody stops it.”
+She took a small flashlight from her pocket, pointed it south, and switched it on twice. The white light became a thin line in the night air and vanished at once.
+Far away, at the tail of the line at Haneda, the orange light blinked once more, briefly, or so it seemed. Through the telescope lens, I could not say for certain it was not an error in my own eyes. But one who counts has no choice but to believe what he has counted.
+I opened my notebook.
+“22:11. The inspection plane. Twice. Twice from here.”
+I wrote that, thought a moment, and added a small line at the end.
+“The one-minute delay is not an error.”
+The wind passed across the back of the sofa. She lent me the flashlight, and for the next Thursday I felt for the position of the switch in my hand.

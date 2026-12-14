@@ -1,0 +1,139 @@
+■ One
+The reversi board in the game room sits on a small round table by the window. Of its sixty-four squares, only the four in the center should have held discs. One morning, after the "Closed" sign had been hung, the librarian, Aya Odagiri, glanced in as she passed and saw a single black disc sitting alone in the lower right corner of the board.
+“Oh?”
+Odagiri stopped. She had heard that the board was empty when the game-room attendant tidied up the night before. Besides, reversi begins with four discs in the center. One disc alone in a corner was not the shape of any game.
+The next morning the disc was white. Same corner, same square. Black to white: exactly one disc had been flipped.
+On the third day it was black again.
+Odagiri stopped straightening the return shelf in the library on the second floor and went down to the bar on the first floor. Mr. Ono was preparing for opening, peeling a lemon rind into thin strips.
+“Have you heard about the board in the game room?”
+“The attendant told me. Some people say it's the work of a ghost.”
+“Do ghosts flip discs?”
+“A very precise ghost. Exactly one disc a night.”
+Mr. Ono laughed, but his hands did not stop peeling. Odagiri put a finger to her chin.
+“One a night. And it's not placed, it's flipped. So where did the first disc come from?”
+“Isn't finding that out the librarian's job?”
+“Forgotten books are my job. A board isn't a book.”
+Even as she said it, her feet were already turning toward the stairs.
+■ Two
+That night Odagiri was let into the game room after closing and photographed the board. Then she asked the young attendant to promise that every morning, first thing, he would photograph it too.
+The young man, who gave his name as Sano, looked after the dart board and the card tables.
+“I didn't touch the board yesterday. When I tidy up, I only put the discs in the box.”
+“Have you counted the discs in the box?”
+“Sixty-four, all there. Black and white.”
+“Sixty-four. Exactly the number of squares on the board.”
+Odagiri looked down at the board. The discs were rounds, black on one side and white on the other, a little heavy in the hand. Flipped over, they looked no different.
+After a week there were seven discs on the board. Each night one was placed on a new square, and the previous nights' discs stayed. Odagiri realized that a disc was placed one night and flipped the next. So someone “placed” one every night, and someone also “flipped” one. Or perhaps one person did both.
+She had spread the photographs across her desk when Mr. Ono came up, his work at the bar finished, carrying two small pots of warm milk tea.
+“A treat. Sweet things for a night detective.”
+“Thank you. Look at this.”
+Odagiri rearranged the seven photographs, not by date but by the positions of the discs. The squares of the board can be labeled with numbers one to eight down the side and letters A to H across. The discs were at B2, D5, A7, G3, H1, C6, E4.
+“There doesn't seem to be a pattern.”
+“No. But with only black and white, you could read them like Braille.”
+“Braille.”
+“Six dots make one character. If you divide the eight columns of the board into vertical pairs...”
+She broke off. Braille is raised dots, and it can be written in two values, black and white. But there were not enough discs to cut into groups of six.
+“It's too early. We need more of them.”
+■ Three
+Two weeks later there were fourteen discs. Comparing the photographs, Odagiri noticed something odd. Every night, the disc placed the previous night had its color flipped. But there was one disc that was not flipped for two nights in a row.
+“Here. The disc at H1.”
+“Not flipped on the ninth and tenth days.”
+Mr. Ono leaned in.
+“Was there anything different about those two nights?”
+“I had the ship's operating log checked. On the ninth and tenth days the game room was booked for evening private parties. Birthday celebrations.”
+“So during the parties, the board wasn't touched.”
+“Which means the person can enter the game room late at night. Not a guest, but someone from the ship. And someone who can't get in on days when there's a booking.”
+She tapped the desk with a finger.
+“And another thing. They always leave a full day between placing a disc and flipping it. They're not in a hurry. They're building the words slowly.”
+“Words.”
+“The blurb says that when you put them back in order, they become a word. I wonder who wrote that.”
+Mr. Ono narrowed his eyes. Odagiri poured warm milk tea from the pot and held the cup in both hands.
+“But how do you arrange them? Not by moving their positions. Maybe you read them in the order they were placed, black as one and white as zero.”
+“Binary.”
+“Reversi has only black and white. Each night, the color placed and the color flipped. You read that sequence in order.”
+On paper Odagiri wrote out the colors of the placed discs by date: black, white, white, black, white, black, black. The flipped colors would be the opposite. Written out, the sequence looked as if it could be cut into groups of eight.
+■ Four
+Eight to a character. That was an old convention of telegraphy. Odagiri pulled a book of code tables from the reference shelf of the library. Among the shelves there were a few old practical books like that.
+The first eight were black, white, white, black, white, black, black, white. Converted into ones and zeros and checked against the table, they gave a single character.
+“Ah.”
+Her voice rose a little. Mr. Ono had looked up from the counter and come halfway up the stairs.
+“Did something come out?”
+“I thought there was no code table for hiragana, but there is one for katakana. The first was ‘ト’.”
+The next eight were ‘モ’. Then ‘ダ’ and ‘チ’.
+On the twenty-eighth day, the word was complete. Odagiri laid the photographs of the board next to her paper and showed Mr. Ono.
+“Tomodachi.”
+“Friend.”
+“But this is only the middle. It goes on. One disc a night, so each night is one-eighth of a character.”
+“That's patient.”
+“Very. Someone means to send one sentence over three months.”
+Mr. Ono watched the board in silence for a while. Then he said quietly, “Ms. Odagiri. The person it's sent to is someone who looks at the board in the game room every night. Sano, perhaps?”
+“If it were for Sano, they could just tell him. This is someone who can't, or won't. Others look at the board too.”
+“A guest from a private party, maybe.”
+“No. Someone who looks at the board every night and notices. Someone they want to notice.”
+Odagiri raised her head.
+“Me. For the past two weeks I've come every morning to take photographs.”
+■ Five
+Odagiri asked Sano who was fiddling with the discs. Surely he had some idea. Sano looked troubled for a while, then gave a small nod.
+“Actually, there is one person I leave the key with after closing. Ms. Sasagawa, who does the night cleaning.”
+Ms. Sasagawa was a woman in her sixties who polished the floors of the game room and the corridors. She worked alone after eleven at night, when no guests were about. Odagiri had heard of her but had never seen her face.
+The next night Odagiri waited at the entrance to the game room. Ms. Sasagawa appeared pushing a cleaning cart. She was a little startled to see Odagiri, and then her shoulders relaxed.
+“So you found out. I was sure no one would notice.”
+“The discs on the board. Is it you?”
+“Yes. One disc between jobs. I knew it was wrong.”
+“It isn't wrong. But why?”
+Ms. Sasagawa sat in the chair in front of the board. She leaned her mop handle against the wall, picked up a disc and set it in her palm.
+“Before I came to this ship, I was a radio operator. At sea. I sent letters by telegraph, all the time. As I grew older, my eyes and hands weren't what they were. I looked for cleaning work on land, and ended up on this ship.”
+“And so the binary code.”
+“An old habit. When I have something to say, I want to turn it into code. You send it without knowing whether it will reach anyone. That was the job.”
+Odagiri nodded quietly.
+“‘Friend,’ it said. To whom?”
+“I can't tell you yet. I meant to send it over three months, and it's only half done.”
+Ms. Sasagawa smiled a little.
+■ Six
+Odagiri did not try to rush through reading the rest. By Ms. Sasagawa's count there were two months still to go. She kept taking the morning photographs. Looking at the board became a small pleasure of her mornings.
+Meanwhile one of the regulars of the game room noticed. He was an elderly guest who looked at the board late at night on his way back from card games. In three days he understood the meaning of the words, and after that he simply became someone who watched the board every night in silence.
+One morning a small origami crane was sitting in the corner of the board. It seemed to be the guest's. Ms. Sasagawa found it and said nothing, and after cleaning she moved it to the windowsill. That was all.
+Odagiri said to Mr. Ono, “Is Ms. Sasagawa waiting for a reply?”
+“Rather than waiting, I think the sending is already half the answer. Telegraph is something you keep tapping even when you don't know if anyone is there.”
+“Yes. But someone is listening.”
+“Knowing that someone is listening is the best part.”
+Mr. Ono said this as he polished a glass. On the shelf at the back of the bar stood many bottles with labels of different colors. Among them was a single empty bottle, standing like an ornament.
+“That bottle?”
+“Someone left it behind long ago. I don't know whose it is. Still, with it standing there, I feel someone might come looking for it.”
+Odagiri smiled. It seemed Mr. Ono, too, was waiting for something.
+■ Seven
+On the last night of the third month, Odagiri asked Sano to let her into the game room after closing. The traces of more than eighty discs were all there in the photographs. Since the actual board holds only sixty-four, Ms. Sasagawa had once cleared the board midway and laid them out again from the beginning.
+On the night the last character was to be placed, Ms. Sasagawa appeared at her usual cleaning time. She was not surprised to see Odagiri. She stood before the board and quietly flipped one black disc.
+“That's the end.”
+“May I read it?”
+“Please.”
+Odagiri compared the photographs with the code table. The first word was “Tomodachi.” Then “ni,” “natte.” And then the last eight.
+“ku,” “re,” “te,” “arigato.”
+That was how it read. Thank you for becoming my friend.
+Odagiri looked at Ms. Sasagawa. She was not looking out the window. Thick curtains were drawn over the windows of the game room and no scenery could be seen. Her eyes on the board, she spoke quietly.
+“These words were the last line I used to tap out every night at sea when I was young. To an operator in the same fleet whose face I never knew. The reply was always the same line. As I grew old and left the ships, I no longer knew where that person was. But when I came to this ship, I learned that there were people who look at the board every night. And so.”
+“And so you sent those words.”
+“Not so much to you as to whoever might listen. I'm sorry, doing this on my own.”
+Odagiri shook her head.
+“It wasn't on your own. It reached me properly.”
+Beyond the curtains, the low sound of the airship's engines went on as always. Ms. Sasagawa put one disc into the box. There was a small click.
+■ Eight
+The next morning the board was empty. The sixty-four discs were back in the box, and only the four in the center lay in the ordinary shape of a game of reversi. The origami crane was on the windowsill, and beside it was a second one.
+While Odagiri was looking at the board, Sano came in.
+“Last night Ms. Sasagawa left this.”
+He held out a small slip of paper. Dots and lines like telegraph code were written on it in pencil.
+“I don't know what it says. She said the librarian would.”
+Odagiri took the slip and decoded it with the code table from the library. It was one short line.
+“Mata yoru ni.”
+See you again at night.
+She folded the paper and put it in her breast pocket. That night, in the game room after closing, the sound of the cleaning cart echoed faintly. The four discs in the center were in their usual shape. But one white disc was turned slightly askew.
+Odagiri looked at it for a while, reached out as if to straighten it with a finger, and stopped. She left it as it was.
+The next morning the disc had returned to its original angle. In its place, one more black disc had been set at the edge of the board.
+■ Nine
+“So it has started again,” Mr. Ono said from behind the bar counter.
+“It has. This time I may not be the one reading.”
+“Meaning?”
+“One disc has been placed. The way it's placed isn't Ms. Sasagawa's habit. A little slanted, too careful.”
+Mr. Ono set down his glass and looked at her.
+“Who placed it?”
+Odagiri did not answer. She wrapped both hands around the pot of milk tea and thought slowly in its warmth. She felt that a night was coming soon when she herself would stand before the board and flip a disc with her own hand.
+The book of code tables was back in its usual place on the library shelf. Tonight Odagiri meant to take it out once more and set it on her own desk.
