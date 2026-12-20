@@ -1,0 +1,81 @@
+{
+  "meta": {},
+  "ja": {
+    "board": {
+      "title": "今夜の一杯",
+      "sub": "カウンターの革のメニューに、ほかの飲み物も載っています",
+      "sections": [
+        {"h": "TONIGHT", "items": [
+          {"icon": "coupe", "name": "夜間飛行", "tag": "この船だけ", "desc": "ジンにすみれのリキュールとレモン。\n窓の外の、夜明け前の空の色。"},
+          {"icon": "cup", "name": "ホット・バタード・ラム", "alt": "Hot Buttered Rum", "desc": "ラムにバターとはちみつ、お湯を注いで。\n冬の夜に温まる一杯。"},
+          {"icon": "highball", "name": "シンデレラ", "alt": "Cinderella", "tag": "お酒なし", "desc": "オレンジ・パイン・レモンのジュースを振って。"}
+        ]}
+      ],
+      "note": "カウンターの瓶とグラスで、じっさいに注いで乾杯できます"
+    },
+    "spreads": [
+      {
+        "left": {"top": true, "title": "メニュー", "sub": "どれも、この船のバーテンダーのおすすめです",
+          "sections": [{"h": "COCKTAILS", "items": [
+            {"icon": "coupe", "name": "夜間飛行", "tag": "この船だけ", "desc": "ジン・すみれのリキュール・レモン。夜明け前の空の色。"},
+            {"icon": "martini", "name": "マティーニ", "alt": "Martini", "desc": "ジンとベルモットだけの、すっきり辛口。オリーブをひとつ。"},
+            {"icon": "rocks", "name": "オールド・ファッションド", "alt": "Old Fashioned", "desc": "ウイスキーに角砂糖とビターズ。オレンジの皮の香り。"},
+            {"icon": "coupe", "name": "サイドカー", "alt": "Sidecar", "desc": "ブランデー・オレンジのリキュール・レモン。昔の旅の味。"},
+            {"icon": "highball", "name": "ジン・トニック", "alt": "Gin & Tonic", "desc": "ジンとトニックウォーター、ライムをしぼって。"}
+          ]}]},
+        "right": {"top": false,
+          "sections": [
+            {"h": "WHISKY & WINE", "items": [
+              {"icon": "bottle", "name": "ウイスキー", "alt": "Whisky", "desc": "ストレート・ロック・水割り・ハイボールで。"},
+              {"icon": "wine", "name": "ワイン", "alt": "Wine", "desc": "赤と白。夜景といっしょにゆっくりと。"}
+            ]},
+            {"h": "NON-ALCOHOL", "items": [
+              {"icon": "highball", "name": "シンデレラ", "alt": "Cinderella", "desc": "オレンジ・パイン・レモンのジュースを振って。"},
+              {"icon": "cup", "name": "ホットチョコレート", "alt": "Hot Chocolate", "desc": "冬の夜に。シナモンをひとふり。"},
+              {"icon": "pot", "name": "紅茶", "alt": "Tea", "desc": "2階のティーセットでも、どうぞ。"}
+            ]}
+          ],
+          "note": "カウンターの瓶とグラスで、じっさいに注いで乾杯できます\nお酒は大人になってから"}
+      }
+    ]
+  },
+  "en": {
+    "board": {
+      "title": "Tonight's Glass",
+      "sub": "More drinks are listed in the leather menus on the counter",
+      "sections": [
+        {"h": "TONIGHT", "items": [
+          {"icon": "coupe", "name": "Night Flight", "tag": "House special", "desc": "Gin, violet liqueur and lemon.\nThe colour of the sky just before dawn."},
+          {"icon": "cup", "name": "Hot Buttered Rum", "desc": "Rum with butter and honey, topped with hot water.\nA warming glass for a winter night."},
+          {"icon": "highball", "name": "Cinderella", "tag": "Alcohol-free", "desc": "Orange, pineapple and lemon juice, shaken."}
+        ]}
+      ],
+      "note": "Use the bottles and glasses on the counter to pour and toast for real"
+    },
+    "spreads": [
+      {
+        "left": {"top": true, "title": "Menu", "sub": "Every one is a favourite of the ship's bartender",
+          "sections": [{"h": "COCKTAILS", "items": [
+            {"icon": "coupe", "name": "Night Flight", "tag": "House special", "desc": "Gin, violet liqueur and lemon. The colour of the pre-dawn sky."},
+            {"icon": "martini", "name": "Martini", "desc": "Just gin and vermouth, crisp and dry. One olive."},
+            {"icon": "rocks", "name": "Old Fashioned", "desc": "Whisky with a sugar cube and bitters. A twist of orange peel."},
+            {"icon": "coupe", "name": "Sidecar", "desc": "Brandy, orange liqueur and lemon. A taste of travel in the old days."},
+            {"icon": "highball", "name": "Gin & Tonic", "desc": "Gin and tonic water with a squeeze of lime."}
+          ]}]},
+        "right": {"top": false,
+          "sections": [
+            {"h": "WHISKY & WINE", "items": [
+              {"icon": "bottle", "name": "Whisky", "desc": "Neat, on the rocks, with water or as a highball."},
+              {"icon": "wine", "name": "Wine", "desc": "Red and white. Take your time with the night view."}
+            ]},
+            {"h": "NON-ALCOHOL", "items": [
+              {"icon": "highball", "name": "Cinderella", "desc": "Orange, pineapple and lemon juice, shaken."},
+              {"icon": "cup", "name": "Hot Chocolate", "desc": "For a winter night, with a pinch of cinnamon."},
+              {"icon": "pot", "name": "Tea", "desc": "Also served at the tea set on deck 2."}
+            ]}
+          ],
+          "note": "Use the bottles and glasses on the counter to pour and toast for real\nPlease drink responsibly"}
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "meta": {"updated": "2026.12.20"},
+  "ja": {
+    "title": "船内だより",
+    "lead": "船のお知らせと、新しくなったところ",
+    "events": [],
+    "events_none": "イベントの予定は、決まったらここでお知らせします。",
+    "news": [
+      {"d": "12.20", "t": "1階に機内誌とバーのメニューを置きました。テーブルの機内誌を押すと読めます"},
+      {"d": "12.20", "t": "ホログラムの名所の札を、ぜんぶ押せるようになりました"},
+      {"d": "12.16", "t": "読める本は、ページを押してめくれるようになりました"},
+      {"d": "12.15", "t": "船の中の文字が、11の言語になりました"},
+      {"d": "12.14", "t": "読める本に、暗い画面(ダークモード)を足しました"}
+    ]
+  },
+  "en": {
+    "title": "Ship's Notices",
+    "lead": "News from the ship, and what's new on board",
+    "events": [],
+    "events_none": "Upcoming events will be posted here once they are scheduled.",
+    "news": [
+      {"d": "12.20", "t": "An in-flight magazine and a bar menu are now on deck 1. Tap a magazine on the tables to read it."},
+      {"d": "12.20", "t": "Every landmark label on the hologram can now be tapped."},
+      {"d": "12.16", "t": "In the readable books, you can now tap a page to turn it."},
+      {"d": "12.15", "t": "Signs on board now come in 11 languages."},
+      {"d": "12.14", "t": "The readable books gained a dark mode."}
+    ]
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "meta": {"issue": "2026-winter"},
+  "ja": {
+    "spreads": [
+      {
+        "left": {"type": "cover", "image": "spots/sumida_river.jpg", "masthead": "機内誌", "issue": "WINTER\n2026–27\nNo.1",
+          "headline": "冬の東京、\n灯りをたどる夜間飛行",
+          "lines": [{"n": "03", "t": "冬の夜、隅田川の上を"}, {"n": "04", "t": "窓から探す名所 8"}, {"n": "06", "t": "船の歩き方"}, {"n": "07", "t": "バーテンダーのひとこと"}]},
+        "right": {"type": "toc", "title": "ようこそ、\nノクターンへ",
+          "items": [{"n": "03", "t": "冬の夜、隅田川の上を"}, {"n": "04", "t": "窓から探す名所 8"}, {"n": "06", "t": "船の歩き方"}, {"n": "07", "t": "バーテンダーのひとこと"}],
+          "greeting": {"h": "船長より", "t": "本日はご搭乗ありがとうございます。この船は、夕方から夜おそくまで、東京の空をゆっくり回っています。窓ぎわの席で、灯りの一つひとつを見つけてみてください。どうぞ、ごゆっくり。", "sig": "ノクターン 船長"}}
+      },
+      {
+        "left": {"type": "photo", "image": "spots/sumida_river.jpg", "caption": "いくつもの橋が、川に光の帯を落とす"},
+        "right": {"type": "text", "kick": "FEATURE", "title": "冬の夜、\n隅田川の上を",
+          "lead": "冬の東京は、空気が澄んで、遠くの灯りまでくっきり見えます。",
+          "body": [
+            "船が東へ向かうと、足もとに隅田川があらわれます。川にかかる橋は、それぞれ色のちがう光で照らされていて、上から見ると、光の帯がいくつも並んでいるように見えます。",
+            "川をゆく屋形船の灯りは、ゆっくり動く小さな点です。窓に顔を近づけて、橋と橋のあいだを数えてみてください。",
+            {"h": "見るなら", "t": "1階の窓ぎわか、ガラスの床の上がおすすめです。ホログラムの地図で川の名前を押すと、名所の本が開きます。"}
+          ]}
+      },
+      {
+        "left": {"type": "grid", "kick": "LANDMARKS", "title": "窓から探す名所 8",
+          "items": [
+            {"image": "spots/tokyo_tower.jpg", "name": "東京タワー", "t": "高さ333m。夜は赤い鉄の塔が\nあたたかい色に光ります。"},
+            {"image": "spots/rainbow_bridge.jpg", "name": "レインボーブリッジ", "t": "1993年に開通した、\n東京湾の白いつり橋です。"},
+            {"image": "spots/tocho.jpg", "name": "東京都庁", "t": "高さ243m。\n新宿の空に二つの塔が並びます。"},
+            {"image": "spots/gate_bridge.jpg", "name": "東京ゲートブリッジ", "t": "2012年に開通。\n二匹の恐竜が向き合う形です。"}
+          ]},
+        "right": {"type": "grid",
+          "items": [
+            {"image": "spots/haneda.jpg", "name": "羽田空港", "t": "4本の滑走路から、\n夜も飛行機が飛び立ちます。"},
+            {"image": "spots/sensoji.jpg", "name": "浅草寺", "t": "東京でいちばん古いといわれる\nお寺です。"},
+            {"image": "spots/skytree.jpg", "name": "東京スカイツリー", "t": "高さ634m。\n遠くからでもすぐ見つかります。"},
+            {"image": "spots/hamarikyu.jpg", "name": "浜離宮恩賜庭園", "t": "海の水を引き入れた池のある、\n大名の庭です。"}
+          ],
+          "note": "ホログラムの地図や、窓の外の名前の札を押すと、それぞれの名所の本が開きます。"}
+      },
+      {
+        "left": {"type": "floors", "kick": "SHIP GUIDE", "title": "船の歩き方",
+          "items": [
+            {"fl": "ROOF", "name": "屋上", "t": "風を感じる展望デッキ。ソファに座って夜空を。"},
+            {"fl": "DECK 2", "name": "2階", "t": "ビリヤードやボードゲーム、動画のシアター、読める本の書斎。ピアノもあります。"},
+            {"fl": "DECK 1", "name": "1階", "t": "ラウンジとバー。先頭にはホログラムの地図、足もとにはガラスの床。"},
+            {"fl": "BELOW", "name": "展望室", "t": "1階のうしろから下へ。横になって夜景を見られる、静かな部屋です。"}
+          ]},
+        "right": {"type": "text", "kick": "AT THE BAR", "title": "バーテンダーの\nひとこと",
+          "body": [
+            "冬のおすすめは、この船だけの「夜間飛行」。すみれのリキュールが、夜明け前の空のような色を作ります。",
+            "お酒が苦手な方には、オレンジとパインの「シンデレラ」を。カウンターの瓶とグラスで、じっさいに注いで乾杯できます。",
+            {"h": "次の号", "t": "春の号では、川ぞいの桜と、春の夜の飛び方をご紹介する予定です。"}
+          ]}
+      }
+    ]
+  },
+  "en": {
+    "spreads": [
+      {
+        "left": {"type": "cover", "image": "spots/sumida_river.jpg", "masthead": "IN-FLIGHT MAGAZINE", "issue": "WINTER\n2026–27\nNo.1",
+          "headline": "Tracing the lights\nof winter Tokyo",
+          "lines": [{"n": "03", "t": "Over the Sumida River on a winter night"}, {"n": "04", "t": "8 landmarks to find from the windows"}, {"n": "06", "t": "Getting around the ship"}, {"n": "07", "t": "A word from the bartender"}]},
+        "right": {"type": "toc", "title": "Welcome\nto Nocturne",
+          "items": [{"n": "03", "t": "Over the Sumida River on a winter night"}, {"n": "04", "t": "8 landmarks to find from the windows"}, {"n": "06", "t": "Getting around the ship"}, {"n": "07", "t": "A word from the bartender"}],
+          "greeting": {"h": "From the Captain", "t": "Thank you for flying with us today. From evening until late at night, this ship slowly circles the skies over Tokyo. Take a window seat and see how many lights you can find. Please enjoy your flight.", "sig": "Captain, Nocturne"}}
+      },
+      {
+        "left": {"type": "photo", "image": "spots/sumida_river.jpg", "caption": "Bridge after bridge casts bands of light on the river"},
+        "right": {"type": "text", "kick": "FEATURE", "title": "Over the Sumida River\non a winter night",
+          "lead": "In winter the air over Tokyo is clear, and even distant lights look sharp.",
+          "body": [
+            "As the ship heads east, the Sumida River appears below. Each bridge is lit in its own colour, so from above they look like a row of glowing bands.",
+            "The lanterns of the houseboats on the river are small points of light, drifting slowly. Lean close to the window and count the boats between the bridges.",
+            {"h": "Best seats", "t": "Try the windows on deck 1, or stand on the glass floor. Tap the river on the hologram map to open its page in the landmark book."}
+          ]}
+      },
+      {
+        "left": {"type": "grid", "kick": "LANDMARKS", "title": "8 landmarks to find",
+          "items": [
+            {"image": "spots/tokyo_tower.jpg", "name": "Tokyo Tower", "t": "333 m tall. At night the red\nsteel tower glows a warm colour."},
+            {"image": "spots/rainbow_bridge.jpg", "name": "Rainbow Bridge", "t": "A white suspension bridge\nacross Tokyo Bay, opened in 1993."},
+            {"image": "spots/tocho.jpg", "name": "Tokyo Metropolitan Government", "t": "243 m tall. Twin towers\nin the sky over Shinjuku."},
+            {"image": "spots/gate_bridge.jpg", "name": "Tokyo Gate Bridge", "t": "Opened in 2012, shaped like\ntwo dinosaurs facing each other."}
+          ]},
+        "right": {"type": "grid",
+          "items": [
+            {"image": "spots/haneda.jpg", "name": "Haneda Airport", "t": "Planes take off from its\nfour runways, even at night."},
+            {"image": "spots/sensoji.jpg", "name": "Senso-ji", "t": "Said to be the oldest\ntemple in Tokyo."},
+            {"image": "spots/skytree.jpg", "name": "Tokyo Skytree", "t": "634 m tall, easy to spot\neven from far away."},
+            {"image": "spots/hamarikyu.jpg", "name": "Hama-rikyu Gardens", "t": "A feudal lord's garden with\na pond fed by seawater."}
+          ],
+          "note": "Tap a label on the hologram map, or a name tag outside the window, to open that landmark's page."}
+      },
+      {
+        "left": {"type": "floors", "kick": "SHIP GUIDE", "title": "Getting around",
+          "items": [
+            {"fl": "ROOF", "name": "Roof deck", "t": "An open-air deck. Sit on the sofas under the night sky."},
+            {"fl": "DECK 2", "name": "Deck 2", "t": "Billiards, board games, a video theatre and a study full of books to read. There is a piano, too."},
+            {"fl": "DECK 1", "name": "Deck 1", "t": "The lounge and the bar. The hologram map at the bow, and a glass floor under your feet."},
+            {"fl": "BELOW", "name": "Observation room", "t": "Down from the back of deck 1: a quiet room where you can lie down and watch the night view."}
+          ]},
+        "right": {"type": "text", "kick": "AT THE BAR", "title": "A word from\nthe bartender",
+          "body": [
+            "This winter, try our own Night Flight. The violet liqueur gives it the colour of the sky just before dawn.",
+            "If you'd rather skip the alcohol, have a Cinderella with orange and pineapple. You can pour and toast for real with the bottles and glasses on the counter.",
+            {"h": "Next issue", "t": "The spring issue will feature cherry blossoms along the river and how we fly on spring nights."}
+          ]}
+      }
+    ]
+  }
+}
