@@ -1,0 +1,313 @@
+{
+ "meta": {
+  "updated": "2026.12.20"
+ },
+ "ja": {
+  "title": "船内だより",
+  "lead": "船のお知らせと、新しくなったところ",
+  "events": [],
+  "events_none": "イベントの予定は、決まったらここでお知らせします。",
+  "news": [
+   {
+    "d": "12.20",
+    "t": "1階に機内誌とバーのメニューを置きました。テーブルの機内誌を押すと読めます"
+   },
+   {
+    "d": "12.20",
+    "t": "ホログラムの名所の札を、ぜんぶ押せるようになりました"
+   },
+   {
+    "d": "12.16",
+    "t": "読める本は、ページを押してめくれるようになりました"
+   },
+   {
+    "d": "12.15",
+    "t": "船の中の文字が、11の言語になりました"
+   },
+   {
+    "d": "12.14",
+    "t": "読める本に、暗い画面(ダークモード)を足しました"
+   }
+  ]
+ },
+ "en": {
+  "title": "Ship's Notices",
+  "lead": "News from the ship, and what's new on board",
+  "events": [],
+  "events_none": "Upcoming events will be posted here once they are scheduled.",
+  "news": [
+   {
+    "d": "12.20",
+    "t": "An in-flight magazine and a bar menu are now on deck 1. Tap a magazine on the tables to read it."
+   },
+   {
+    "d": "12.20",
+    "t": "Every landmark label on the hologram can now be tapped."
+   },
+   {
+    "d": "12.16",
+    "t": "In the readable books, you can now tap a page to turn it."
+   },
+   {
+    "d": "12.15",
+    "t": "Signs on board now come in 11 languages."
+   },
+   {
+    "d": "12.14",
+    "t": "The readable books gained a dark mode."
+   }
+  ]
+ },
+ "ko": {
+  "title": "선내 소식",
+  "lead": "배의 소식과 새로워진 점",
+  "events": [],
+  "events_none": "이벤트 일정은 정해지면 이곳에서 알려 드릴게요.",
+  "news": [
+   {
+    "d": "12.20",
+    "t": "1층에 기내지와 바 메뉴를 두었어요. 테이블 위 기내지를 누르면 읽을 수 있어요."
+   },
+   {
+    "d": "12.20",
+    "t": "홀로그램의 명소 표지판을 모두 누를 수 있게 되었어요."
+   },
+   {
+    "d": "12.16",
+    "t": "읽을 수 있는 책은 페이지를 눌러 넘길 수 있게 되었어요."
+   },
+   {
+    "d": "12.15",
+    "t": "배 안의 문구가 11개 언어를 지원해요."
+   },
+   {
+    "d": "12.14",
+    "t": "읽을 수 있는 책에 어두운 화면(다크 모드)을 추가했어요."
+   }
+  ]
+ },
+ "zh-CN": {
+  "title": "船内消息",
+  "lead": "船上的通知与新变化",
+  "events": [],
+  "events_none": "活动日程一旦确定，就会在这里通知大家。",
+  "news": [
+   {
+    "d": "12.20",
+    "t": "1层放上了机内杂志和酒吧酒单，点一下桌上的杂志就能翻阅。"
+   },
+   {
+    "d": "12.20",
+    "t": "全息地图上的景点名牌，现在全部都可以点击了。"
+   },
+   {
+    "d": "12.16",
+    "t": "可读的书籍现在可以点击书页来翻页了。"
+   },
+   {
+    "d": "12.15",
+    "t": "船内的文字已支持11种语言。"
+   },
+   {
+    "d": "12.14",
+    "t": "可读的书籍新增了暗色画面（深色模式）。"
+   }
+  ]
+ },
+ "zh-TW": {
+  "title": "船內消息",
+  "lead": "船上的公告與最新變化",
+  "events": [],
+  "events_none": "活動行程確定後，會在這裡公告通知。",
+  "news": [
+   {
+    "d": "12.20",
+    "t": "1樓放上了機上雜誌和酒吧酒單，點擊桌上的雜誌即可閱讀。"
+   },
+   {
+    "d": "12.20",
+    "t": "全像地圖上的景點名牌，現在全部都可以點擊了。"
+   },
+   {
+    "d": "12.16",
+    "t": "可閱讀的書籍現在可以點擊頁面來翻頁了。"
+   },
+   {
+    "d": "12.15",
+    "t": "船內的文字已支援11種語言。"
+   },
+   {
+    "d": "12.14",
+    "t": "可閱讀的書籍新增了暗色畫面（深色模式）。"
+   }
+  ]
+ },
+ "de": {
+  "title": "Bordnachrichten",
+  "lead": "Neuigkeiten vom Schiff und was es Neues an Bord gibt",
+  "events": [],
+  "events_none": "Sobald Veranstaltungen feststehen, informieren wir Sie hier.",
+  "news": [
+   {
+    "d": "12.20",
+    "t": "Auf Deck 1 liegen jetzt das Bordmagazin und die Barkarte aus. Tippen Sie auf ein Magazin auf den Tischen, um es zu lesen."
+   },
+   {
+    "d": "12.20",
+    "t": "Alle Schilder der Wahrzeichen auf dem Hologramm lassen sich jetzt antippen."
+   },
+   {
+    "d": "12.16",
+    "t": "In den lesbaren Büchern können Sie jetzt auf eine Seite tippen, um umzublättern."
+   },
+   {
+    "d": "12.15",
+    "t": "Die Beschriftungen an Bord sind jetzt in 11 Sprachen verfügbar."
+   },
+   {
+    "d": "12.14",
+    "t": "Die lesbaren Bücher haben jetzt einen Dunkelmodus."
+   }
+  ]
+ },
+ "fr": {
+  "title": "Nouvelles du bord",
+  "lead": "Les nouvelles du navire et les nouveautés à bord",
+  "events": [],
+  "events_none": "Les prochains événements seront annoncés ici dès qu'ils seront programmés.",
+  "news": [
+   {
+    "d": "12.20",
+    "t": "Le magazine de bord et la carte du bar sont désormais disponibles au pont 1. Touchez un magazine sur les tables pour le lire."
+   },
+   {
+    "d": "12.20",
+    "t": "Vous pouvez désormais toucher toutes les étiquettes de lieux sur l'hologramme."
+   },
+   {
+    "d": "12.16",
+    "t": "Dans les livres lisibles, vous pouvez désormais toucher une page pour la tourner."
+   },
+   {
+    "d": "12.15",
+    "t": "Les textes à bord sont désormais disponibles en 11 langues."
+   },
+   {
+    "d": "12.14",
+    "t": "Un mode sombre a été ajouté aux livres lisibles."
+   }
+  ]
+ },
+ "es": {
+  "title": "Avisos de a bordo",
+  "lead": "Noticias de la nave y novedades a bordo",
+  "events": [],
+  "events_none": "Cuando se programen próximos eventos, los anunciaremos aquí.",
+  "news": [
+   {
+    "d": "12.20",
+    "t": "En la cubierta 1 ya hay una revista de a bordo y la carta del bar. Toca una revista en las mesas para leerla."
+   },
+   {
+    "d": "12.20",
+    "t": "Ya se pueden tocar todas las etiquetas de lugares en el holograma."
+   },
+   {
+    "d": "12.16",
+    "t": "En los libros que se pueden leer, ahora puedes tocar una página para pasarla."
+   },
+   {
+    "d": "12.15",
+    "t": "Los textos a bordo ya están disponibles en 11 idiomas."
+   },
+   {
+    "d": "12.14",
+    "t": "Se ha añadido un modo oscuro a los libros que se pueden leer."
+   }
+  ]
+ },
+ "it": {
+  "title": "Avvisi di bordo",
+  "lead": "Novità dalla nave e cosa c'è di nuovo a bordo",
+  "events": [],
+  "events_none": "I prossimi eventi saranno annunciati qui appena definiti.",
+  "news": [
+   {
+    "d": "12.20",
+    "t": "Sul ponte 1 ora trovi la rivista di bordo e il menu del bar. Tocca la rivista sui tavoli per leggerla."
+   },
+   {
+    "d": "12.20",
+    "t": "Ora puoi toccare tutte le targhette dei luoghi sull'ologramma."
+   },
+   {
+    "d": "12.16",
+    "t": "Nei libri leggibili ora puoi toccare una pagina per voltarla."
+   },
+   {
+    "d": "12.15",
+    "t": "I testi a bordo sono ora disponibili in 11 lingue."
+   },
+   {
+    "d": "12.14",
+    "t": "Abbiamo aggiunto la modalità scura ai libri leggibili."
+   }
+  ]
+ },
+ "pt": {
+  "title": "Avisos de Bordo",
+  "lead": "Notícias da nave e novidades a bordo",
+  "events": [],
+  "events_none": "Os próximos eventos serão anunciados aqui assim que forem definidos.",
+  "news": [
+   {
+    "d": "12.20",
+    "t": "A revista de bordo e o cardápio do bar agora estão no convés 1. Toque na revista sobre as mesas para ler."
+   },
+   {
+    "d": "12.20",
+    "t": "Agora é possível tocar em todas as placas de pontos turísticos no holograma."
+   },
+   {
+    "d": "12.16",
+    "t": "Nos livros legíveis, agora você pode tocar na página para virar."
+   },
+   {
+    "d": "12.15",
+    "t": "Os textos a bordo agora estão disponíveis em 11 idiomas."
+   },
+   {
+    "d": "12.14",
+    "t": "Os livros legíveis ganharam um modo escuro."
+   }
+  ]
+ },
+ "pl": {
+  "title": "Wieści z pokładu",
+  "lead": "Wiadomości ze statku i nowości na pokładzie",
+  "events": [],
+  "events_none": "Nadchodzące wydarzenia pojawią się tutaj, gdy tylko zostaną zaplanowane.",
+  "news": [
+   {
+    "d": "12.20",
+    "t": "Na pokładzie 1 pojawiły się magazyn pokładowy i menu baru. Dotknij magazynu na stoliku, aby go przeczytać."
+   },
+   {
+    "d": "12.20",
+    "t": "Wszystkie etykiety miejsc na hologramie można teraz naciskać."
+   },
+   {
+    "d": "12.16",
+    "t": "W książkach do czytania można teraz przewracać strony, dotykając ich."
+   },
+   {
+    "d": "12.15",
+    "t": "Napisy na statku są teraz dostępne w 11 językach."
+   },
+   {
+    "d": "12.14",
+    "t": "Do książek do czytania dodano tryb ciemny."
+   }
+  ]
+ }
+}
