@@ -86,30 +86,32 @@ ${p.sections.map(s => `<div class=sec>${esc(s.h)}</div>${s.items.map(drink).join
 
 // ---------- 機内誌（見開き 2048x1448） ----------
 const MAG_CSS = `<style>
-.page{background:#f3ecdf;color:#2a2119;padding:84px 86px}
-.page.dark{background:#0d1424;color:#efe3c8}
-.kick{font-family:Cinzel,serif;color:#a5782f;font-size:22px;letter-spacing:.32em}
+.page{background:#efe6d6;color:#120c07;padding:84px 86px}
+.page.dark{background:#0d1424;color:#efe3c8;font-weight:400}
+.page:not(.dark){font-weight:700}
+.page:not(.dark) h2{font-weight:700}
+.kick{font-family:Cinzel,serif;color:#6e4a12;font-size:22px;letter-spacing:.32em}
 .dark .kick{color:#d6aa5a}
 h2{font-size:54px;line-height:1.35;margin:14px 0 26px;font-weight:700}
-h3{font-size:34px;margin:0 0 10px;color:#6b4a1f}
+h3{font-size:34px;margin:0 0 10px;color:#4a2e0c}
 .dark h3{color:#f1d396}
 p{font-size:31px;line-height:1.85;margin-bottom:18px;text-align:justify}
-.lead{font-size:34px;line-height:1.7;color:#5b4630;margin-bottom:26px}
+.lead{font-size:34px;line-height:1.7;color:#2a1d10;margin-bottom:26px}
 .dark .lead{color:#d9ccb0}
-.pn{position:absolute;bottom:44px;font-family:"Cormorant Garamond",serif;font-size:26px;color:#9a8466}.L .pn{left:86px}.R .pn{right:86px}
+.pn{position:absolute;bottom:44px;font-family:"Cormorant Garamond",serif;font-size:26px;color:#5a4630}.L .pn{left:86px}.R .pn{right:86px}
 .ph{position:absolute;inset:0;background-size:cover;background-position:center}
 .cap{position:absolute;left:60px;bottom:60px;right:60px;font-size:24px;color:#fff;text-shadow:0 2px 6px #000;line-height:1.5}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:28px 30px;margin-top:10px}
-.gi .im{height:270px;background-size:cover;background-position:center;border:1px solid #c9b48a}
-.gi b{display:block;font-size:31px;margin:10px 0 4px;color:#3a2a17}.gi span{font-size:25px;line-height:1.6;color:#5b4630}
-.toc li{list-style:none;display:flex;gap:22px;font-size:32px;padding:18px 0;border-bottom:1px solid #d6c7a8;line-height:1.4}
-.toc li span{font-family:"Cormorant Garamond",serif;font-size:38px;color:#a5782f;font-weight:600;min-width:64px}
-.sig{margin-top:26px;font-size:26px;color:#6b4a1f;text-align:right}
-.box{border:2px solid #c9a35a;padding:26px 30px;margin-top:16px;background:rgba(201,163,90,.08)}
-.floor{display:flex;gap:22px;padding:26px 0;border-bottom:1px solid #d6c7a8}
-.floor .fl{font-family:Cinzel,serif;font-size:26px;color:#a5782f;min-width:110px;padding-top:4px}
+.gi .im{height:270px;background-size:cover;background-position:center;border:1px solid #9c8458}
+.gi b{display:block;font-size:31px;margin:10px 0 4px;color:#140d06}.gi span{font-size:25px;line-height:1.6;color:#2a1d10}
+.toc li{list-style:none;display:flex;gap:22px;font-size:32px;padding:18px 0;border-bottom:1px solid #a8946c;line-height:1.4}
+.toc li span{font-family:"Cormorant Garamond",serif;font-size:38px;color:#6e4a12;font-weight:700;min-width:64px}
+.sig{margin-top:26px;font-size:26px;color:#4a2e0c;text-align:right}
+.box{border:2px solid #9c7a38;padding:26px 30px;margin-top:16px;background:rgba(201,163,90,.08)}
+.floor{display:flex;gap:22px;padding:26px 0;border-bottom:1px solid #a8946c}
+.floor .fl{font-family:Cinzel,serif;font-size:26px;color:#6e4a12;min-width:110px;padding-top:4px}
 .floor div{font-size:28px;line-height:1.65}
-.floor b{font-size:33px;display:block;color:#3a2a17}
+.floor b{font-size:33px;display:block;color:#140d06}
 </style>`;
 function magCover(d) {
   return `<div class="page dark" style="padding:0"><div class=ph style="background-image:url(${img(d.image)});bottom:348px"></div>
@@ -127,7 +129,7 @@ function magPage(p, side, no) {
   if (p.type === 'photo') return `<div class="half ${side}"><div class=page style="padding:0"><div class=ph style="background-image:url(${img(p.image)})"></div>${p.caption ? `<div class=cap>${br(p.caption)}</div>` : ''}</div></div>`;
   if (p.type === 'toc') inner = `<div class=kick>CONTENTS</div><h2>${br(p.title)}</h2><ul class=toc>${p.items.map(i => `<li><span>${esc(i.n)}</span>${esc(i.t)}</li>`).join('')}</ul>${p.greeting ? `<div class=box><h3>${esc(p.greeting.h)}</h3><p style="margin:0">${br(p.greeting.t)}</p><div class=sig>${esc(p.greeting.sig)}</div></div>` : ''}`;
   if (p.type === 'text') inner = `${p.kick ? `<div class=kick>${esc(p.kick)}</div>` : ''}${p.title ? `<h2>${br(p.title)}</h2>` : ''}${p.lead ? `<div class=lead>${br(p.lead)}</div>` : ''}${(p.body || []).map(b => b.h ? `<h3>${esc(b.h)}</h3><p>${br(b.t)}</p>` : `<p>${br(b)}</p>`).join('')}`;
-  if (p.type === 'grid') inner = `${p.kick ? `<div class=kick>${esc(p.kick)}</div>` : ''}${p.title ? `<h2 style="font-size:46px;margin-bottom:18px">${br(p.title)}</h2>` : ''}<div class=grid>${p.items.map(i => `<div class=gi><div class=im style="background-image:url(${img(i.image)})"></div><b>${esc(i.name)}</b><span>${br(i.t)}</span></div>`).join('')}</div>${p.note ? `<p style="font-size:23px;margin-top:22px;color:#7a6345">${br(p.note)}</p>` : ''}`;
+  if (p.type === 'grid') inner = `${p.kick ? `<div class=kick>${esc(p.kick)}</div>` : ''}${p.title ? `<h2 style="font-size:46px;margin-bottom:18px">${br(p.title)}</h2>` : ''}<div class=grid>${p.items.map(i => `<div class=gi><div class=im style="background-image:url(${img(i.image)})"></div><b>${esc(i.name)}</b><span>${br(i.t)}</span></div>`).join('')}</div>${p.note ? `<p style="font-size:23px;margin-top:22px;color:#3e2e1c">${br(p.note)}</p>` : ''}`;
   if (p.type === 'floors') inner = `${p.kick ? `<div class=kick>${esc(p.kick)}</div>` : ''}<h2>${br(p.title)}</h2>${p.items.map(i => `<div class=floor><span class=fl>${esc(i.fl)}</span><div><b>${esc(i.name)}</b>${br(i.t)}</div></div>`).join('')}`;
   return `<div class="half ${side}"><div class="page${p.dark ? ' dark' : ''}">${inner}${no ? `<div class=pn>${no}</div>` : ''}</div></div>`;
 }
