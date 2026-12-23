@@ -1,0 +1,1941 @@
+{
+ "meta": {
+  "issue": "2026-autumn-hakodate"
+ },
+ "ja": {
+  "spreads": [
+   {
+    "left": {
+     "type": "cover",
+     "image": "art/cover.jpg",
+     "masthead": "機内誌",
+     "issue": "AUTUMN\n2026\nHAKODATE",
+     "headline": "秋の函館、\n灯りをたどる夜間飛行",
+     "lines": [
+      {
+       "n": "03",
+       "t": "秋の夜、二つの海のあいだを"
+      },
+      {
+       "n": "04",
+       "t": "窓から探す名所 8"
+      },
+      {
+       "n": "06",
+       "t": "船の歩き方"
+      },
+      {
+       "n": "07",
+       "t": "バーテンダーのひとこと"
+      }
+     ]
+    },
+    "right": {
+     "type": "toc",
+     "title": "ようこそ、\nノクターンへ",
+     "items": [
+      {
+       "n": "03",
+       "t": "秋の夜、二つの海のあいだを"
+      },
+      {
+       "n": "04",
+       "t": "窓から探す名所 8"
+      },
+      {
+       "n": "06",
+       "t": "船の歩き方"
+      },
+      {
+       "n": "07",
+       "t": "バーテンダーのひとこと"
+      }
+     ],
+     "greeting": {
+      "h": "船長より",
+      "t": "本日はご搭乗ありがとうございます。この船は、夕方から夜おそくまで、函館の空をゆっくり回っています。窓ぎわの席で、灯りの一つひとつを見つけてみてください。どうぞ、ごゆっくり。",
+      "sig": "ノクターン 船長"
+     }
+    }
+   },
+   {
+    "left": {
+     "type": "photo",
+     "image": "art/feature.jpg",
+     "caption": "二つの海にはさまれた、細長い灯りの街"
+    },
+    "right": {
+     "type": "text",
+     "kick": "FEATURE",
+     "title": "秋の夜、\n二つの海のあいだを",
+     "lead": "函館の街は、右も左も海です。",
+     "body": [
+      "函館山のふもとから、街は細くくびれて、その先で大きく広がります。夜になると、暗い海のあいだに、灯りだけが砂時計のような形で浮かび上がります。",
+      "沖に見える白く強い光は、イカ釣り船の「漁火」です。夜がふけると、空から白いものが降りてくるかもしれません。",
+      {
+       "h": "見るなら",
+       "t": "片方の窓に街、もう片方の窓に海が見えます。ときどき席を立って、反対の窓ものぞいてみてください。1階のガラスの床もおすすめです。"
+      }
+     ]
+    }
+   },
+   {
+    "left": {
+     "type": "grid",
+     "kick": "LANDMARKS",
+     "title": "窓から探す名所 8",
+     "items": [
+      {
+       "image": "art/k001.jpg",
+       "name": "函館山",
+       "t": "高さ334m。\n街と海を見下ろす山です。"
+      },
+      {
+       "image": "art/k003.jpg",
+       "name": "五稜郭",
+       "t": "1864年にほぼ完成。\n星の形をした城のあとです。"
+      },
+      {
+       "image": "art/k004.jpg",
+       "name": "五稜郭タワー",
+       "t": "高さ107m。\n星の形を見下ろす塔です。"
+      },
+      {
+       "image": "art/k006.jpg",
+       "name": "金森赤レンガ倉庫",
+       "t": "港に並ぶ赤れんがの倉庫。\n1909年に建て直されました。"
+      }
+     ]
+    },
+    "right": {
+     "type": "grid",
+     "items": [
+      {
+       "image": "art/k010.jpg",
+       "name": "八幡坂",
+       "t": "港へまっすぐ下る、\n石だたみの坂です。"
+      },
+      {
+       "image": "art/k007.jpg",
+       "name": "函館ハリストス正教会",
+       "t": "1916年に建てられた、\n白い壁と緑の屋根の教会です。"
+      },
+      {
+       "image": "art/k018.jpg",
+       "name": "摩周丸",
+       "t": "1988年まで青森と函館を\n結んだ、昔の連絡船です。"
+      },
+      {
+       "image": "art/k040.jpg",
+       "name": "漁火",
+       "t": "海に浮かぶ、\nイカ釣り船の強い光です。"
+      }
+     ],
+     "note": "ホログラムの地図を見ると、いま、どの名所の近くを飛んでいるかが分かります。"
+    }
+   },
+   {
+    "left": {
+     "type": "floors",
+     "kick": "SHIP GUIDE",
+     "title": "船の歩き方",
+     "items": [
+      {
+       "fl": "ROOF",
+       "name": "屋上",
+       "t": "風を感じる展望デッキ。ソファに座って夜空を。"
+      },
+      {
+       "fl": "DECK 2",
+       "name": "2階",
+       "t": "ビリヤードやボードゲーム、動画のシアター、読める本の書斎。ピアノもあります。"
+      },
+      {
+       "fl": "DECK 1",
+       "name": "1階",
+       "t": "ラウンジとバー。先頭にはホログラムの地図、足もとにはガラスの床。"
+      },
+      {
+       "fl": "BELOW",
+       "name": "展望室",
+       "t": "1階のうしろから下へ。横になって夜景を見られる、静かな部屋です。"
+      }
+     ]
+    },
+    "right": {
+     "type": "text",
+     "kick": "AT THE BAR",
+     "title": "バーテンダーの\nひとこと",
+     "body": [
+      "今夜のおすすめは「漁火」。ウイスキーとジンジャーに、レモンをひとしぼり。暗い海に浮かぶ、船の灯りの色です。",
+      "お酒が苦手な方には、北海道の青い実で作る「ハスカップ・ソーダ」を。カウンターの瓶とグラスで、じっさいに注いで乾杯できます。",
+      {
+       "h": "次の号",
+       "t": "冬の号では、雪の坂道と、寒い夜の温かい飲み物をご紹介する予定です。"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "en": {
+  "spreads": [
+   {
+    "left": {
+     "type": "cover",
+     "image": "art/cover.jpg",
+     "masthead": "IN-FLIGHT MAGAZINE",
+     "issue": "AUTUMN\n2026\nHAKODATE",
+     "headline": "Tracing the lights\nof autumn Hakodate",
+     "lines": [
+      {
+       "n": "03",
+       "t": "Between two seas on an autumn night"
+      },
+      {
+       "n": "04",
+       "t": "8 landmarks to find from the windows"
+      },
+      {
+       "n": "06",
+       "t": "Getting around the ship"
+      },
+      {
+       "n": "07",
+       "t": "A word from the bartender"
+      }
+     ]
+    },
+    "right": {
+     "type": "toc",
+     "title": "Welcome\nto Nocturne",
+     "items": [
+      {
+       "n": "03",
+       "t": "Between two seas on an autumn night"
+      },
+      {
+       "n": "04",
+       "t": "8 landmarks to find from the windows"
+      },
+      {
+       "n": "06",
+       "t": "Getting around the ship"
+      },
+      {
+       "n": "07",
+       "t": "A word from the bartender"
+      }
+     ],
+     "greeting": {
+      "h": "From the Captain",
+      "t": "Thank you for flying with us today. From evening until late at night, this ship slowly circles the skies over Hakodate. Take a window seat and see how many lights you can find. Please enjoy your flight.",
+      "sig": "Captain, Nocturne"
+     }
+    }
+   },
+   {
+    "left": {
+     "type": "photo",
+     "image": "art/feature.jpg",
+     "caption": "A narrow city of lights between two seas"
+    },
+    "right": {
+     "type": "text",
+     "kick": "FEATURE",
+     "title": "Between two seas\non an autumn night",
+     "lead": "In Hakodate, there is sea on both sides of the city.",
+     "body": [
+      "From the foot of Mt. Hakodate the city narrows to a slim waist, then opens out wide. At night only its lights show between the dark waters, in the shape of an hourglass.",
+      "The strong white lights offshore are isaribi, the lamps of squid boats. As the night grows late, something white may start to fall from the sky.",
+      {
+       "h": "Best seats",
+       "t": "One side has the city, the other the sea. Leave your seat now and then to look out of the opposite window. The glass floor on deck 1 is lovely, too."
+      }
+     ]
+    }
+   },
+   {
+    "left": {
+     "type": "grid",
+     "kick": "LANDMARKS",
+     "title": "8 landmarks to find",
+     "items": [
+      {
+       "image": "art/k001.jpg",
+       "name": "Mt. Hakodate",
+       "t": "334 m tall, looking down\non the city and the sea."
+      },
+      {
+       "image": "art/k003.jpg",
+       "name": "Goryokaku",
+       "t": "The remains of a star-shaped\nfort, mostly finished in 1864."
+      },
+      {
+       "image": "art/k004.jpg",
+       "name": "Goryokaku Tower",
+       "t": "107 m tall. A tower for\nlooking down on the star."
+      },
+      {
+       "image": "art/k006.jpg",
+       "name": "Kanemori Red Brick Warehouse",
+       "t": "Brick warehouses on the\nharbour, rebuilt in 1909."
+      }
+     ]
+    },
+    "right": {
+     "type": "grid",
+     "items": [
+      {
+       "image": "art/k010.jpg",
+       "name": "Hachiman-zaka",
+       "t": "A stone-paved slope running\nstraight down to the port."
+      },
+      {
+       "image": "art/k007.jpg",
+       "name": "Hakodate Orthodox Church",
+       "t": "White walls and a green roof,\nbuilt in 1916."
+      },
+      {
+       "image": "art/k018.jpg",
+       "name": "Mashu Maru",
+       "t": "A ferry that linked Aomori\nand Hakodate until 1988."
+      },
+      {
+       "image": "art/k040.jpg",
+       "name": "Isaribi",
+       "t": "The strong lamps of squid\nboats out at sea."
+      }
+     ],
+     "note": "The hologram map shows which landmarks the ship is passing right now."
+    }
+   },
+   {
+    "left": {
+     "type": "floors",
+     "kick": "SHIP GUIDE",
+     "title": "Getting around",
+     "items": [
+      {
+       "fl": "ROOF",
+       "name": "Roof deck",
+       "t": "An open-air deck. Sit on the sofas under the night sky."
+      },
+      {
+       "fl": "DECK 2",
+       "name": "Deck 2",
+       "t": "Billiards, board games, a video theatre and a study full of books to read. There is a piano, too."
+      },
+      {
+       "fl": "DECK 1",
+       "name": "Deck 1",
+       "t": "The lounge and the bar. The hologram map at the bow, and a glass floor under your feet."
+      },
+      {
+       "fl": "BELOW",
+       "name": "Observation room",
+       "t": "Down from the back of deck 1: a quiet room where you can lie down and watch the night view."
+      }
+     ]
+    },
+    "right": {
+     "type": "text",
+     "kick": "AT THE BAR",
+     "title": "A word from\nthe bartender",
+     "body": [
+      "Tonight, try the Isaribi: whisky and ginger with a squeeze of lemon, the colour of boat lamps on a dark sea.",
+      "If you'd rather skip the alcohol, have a Haskap Soda, made with a blue berry from Hokkaido. You can pour and toast for real with the bottles and glasses on the counter.",
+      {
+       "h": "Next issue",
+       "t": "The winter issue will feature snowy slopes and warm drinks for cold nights."
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "ko": {
+  "spreads": [
+   {
+    "left": {
+     "type": "cover",
+     "image": "art/cover.jpg",
+     "masthead": "기내지",
+     "issue": "AUTUMN\n2026\nHAKODATE",
+     "headline": "가을의 하코다테,\n불빛을 따라가는 야간 비행",
+     "lines": [
+      {
+       "n": "03",
+       "t": "가을밤, 두 바다 사이를"
+      },
+      {
+       "n": "04",
+       "t": "창밖으로 찾는 명소 8곳"
+      },
+      {
+       "n": "06",
+       "t": "배 둘러보기"
+      },
+      {
+       "n": "07",
+       "t": "바텐더의 한마디"
+      }
+     ]
+    },
+    "right": {
+     "type": "toc",
+     "title": "Nocturne에\n오신 것을 환영합니다",
+     "items": [
+      {
+       "n": "03",
+       "t": "가을밤, 두 바다 사이를"
+      },
+      {
+       "n": "04",
+       "t": "창밖으로 찾는 명소 8곳"
+      },
+      {
+       "n": "06",
+       "t": "배 둘러보기"
+      },
+      {
+       "n": "07",
+       "t": "바텐더의 한마디"
+      }
+     ],
+     "greeting": {
+      "h": "선장의 인사",
+      "t": "오늘 탑승해 주셔서 감사합니다. 이 배는 저녁부터 밤늦게까지 하코다테의 하늘을 천천히 돌고 있습니다. 창가 자리에서 불빛을 하나하나 찾아보세요. 편안한 시간 보내시기 바랍니다.",
+      "sig": "Nocturne 선장"
+     }
+    }
+   },
+   {
+    "left": {
+     "type": "photo",
+     "image": "art/feature.jpg",
+     "caption": "두 바다 사이에 놓인 좁고 긴 불빛의 도시"
+    },
+    "right": {
+     "type": "text",
+     "kick": "FEATURE",
+     "title": "가을밤,\n두 바다 사이를",
+     "lead": "하코다테는 오른쪽도 왼쪽도 바다입니다.",
+     "body": [
+      "하코다테산 기슭에서 도시는 잘록하게 좁아졌다가 그 너머로 넓게 펼쳐집니다. 밤이 되면 어두운 바다 사이에 불빛만이 모래시계 모양으로 떠오릅니다.",
+      "먼바다의 희고 강한 빛은 오징어잡이 배의 불빛 ‘이사리비’입니다. 밤이 깊어지면 하늘에서 하얀 것이 내려올지도 모릅니다.",
+      {
+       "h": "추천 자리",
+       "t": "한쪽 창에는 도시가, 다른 쪽 창에는 바다가 보입니다. 가끔 자리에서 일어나 반대편 창도 내다보세요. 1층의 유리 바닥도 추천합니다."
+      }
+     ]
+    }
+   },
+   {
+    "left": {
+     "type": "grid",
+     "kick": "LANDMARKS",
+     "title": "창밖으로 찾는 명소 8곳",
+     "items": [
+      {
+       "image": "art/k001.jpg",
+       "name": "하코다테산",
+       "t": "높이 334m.\n도시와 바다를 내려다봅니다."
+      },
+      {
+       "image": "art/k003.jpg",
+       "name": "고료카쿠",
+       "t": "1864년에 거의 완성된\n별 모양의 성터입니다."
+      },
+      {
+       "image": "art/k004.jpg",
+       "name": "고료카쿠 타워",
+       "t": "높이 107m.\n별 모양을 내려다보는 탑입니다."
+      },
+      {
+       "image": "art/k006.jpg",
+       "name": "가네모리 붉은 벽돌 창고",
+       "t": "항구에 늘어선 벽돌 창고.\n1909년에 다시 지었습니다."
+      }
+     ]
+    },
+    "right": {
+     "type": "grid",
+     "items": [
+      {
+       "image": "art/k010.jpg",
+       "name": "하치만자카",
+       "t": "항구로 곧게 내려가는\n돌길 언덕입니다."
+      },
+      {
+       "image": "art/k007.jpg",
+       "name": "하코다테 하리스토스 정교회",
+       "t": "1916년에 지은 흰 벽과\n초록 지붕의 교회입니다."
+      },
+      {
+       "image": "art/k018.jpg",
+       "name": "마슈마루",
+       "t": "1988년까지 아오모리와\n하코다테를 이은 연락선입니다."
+      },
+      {
+       "image": "art/k040.jpg",
+       "name": "이사리비",
+       "t": "바다에 떠 있는\n오징어잡이 배의 강한 불빛."
+      }
+     ],
+     "note": "홀로그램 지도를 보면 지금 어느 명소 근처를 날고 있는지 알 수 있습니다."
+    }
+   },
+   {
+    "left": {
+     "type": "floors",
+     "kick": "SHIP GUIDE",
+     "title": "배 둘러보기",
+     "items": [
+      {
+       "fl": "ROOF",
+       "name": "옥상",
+       "t": "바람을 느낄 수 있는 전망 데크. 소파에 앉아 밤하늘을."
+      },
+      {
+       "fl": "DECK 2",
+       "name": "2층",
+       "t": "당구와 보드게임, 영상 시어터, 읽을 수 있는 책이 놓인 서재. 피아노도 있어요."
+      },
+      {
+       "fl": "DECK 1",
+       "name": "1층",
+       "t": "라운지와 바. 앞쪽에는 홀로그램 지도, 발아래에는 유리 바닥이 있어요."
+      },
+      {
+       "fl": "BELOW",
+       "name": "전망실",
+       "t": "1층 뒤쪽에서 아래로. 누워서 야경을 감상할 수 있는 조용한 공간이에요."
+      }
+     ]
+    },
+    "right": {
+     "type": "text",
+     "kick": "AT THE BAR",
+     "title": "바텐더의\n한마디",
+     "body": [
+      "오늘 밤의 추천은 ‘이사리비’. 위스키와 진저에 레몬을 살짝. 어두운 바다에 떠 있는 배의 불빛 색입니다.",
+      "술을 못 드시는 분께는 홋카이도의 파란 열매로 만든 ‘하스카프 소다’를. 카운터의 병과 잔으로 실제로 따라 건배할 수 있습니다.",
+      {
+       "h": "다음 호",
+       "t": "겨울호에서는 눈 덮인 언덕길과 추운 밤의 따뜻한 음료를 소개할 예정입니다."
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "zh-CN": {
+  "spreads": [
+   {
+    "left": {
+     "type": "cover",
+     "image": "art/cover.jpg",
+     "masthead": "机内杂志",
+     "issue": "AUTUMN\n2026\nHAKODATE",
+     "headline": "秋日函馆，\n追寻灯火的夜间飞行",
+     "lines": [
+      {
+       "n": "03",
+       "t": "秋夜，飞过两片海之间"
+      },
+      {
+       "n": "04",
+       "t": "从窗边寻找8处名胜"
+      },
+      {
+       "n": "06",
+       "t": "船内漫步指南"
+      },
+      {
+       "n": "07",
+       "t": "调酒师寄语"
+      }
+     ]
+    },
+    "right": {
+     "type": "toc",
+     "title": "欢迎登上\nNocturne",
+     "items": [
+      {
+       "n": "03",
+       "t": "秋夜，飞过两片海之间"
+      },
+      {
+       "n": "04",
+       "t": "从窗边寻找8处名胜"
+      },
+      {
+       "n": "06",
+       "t": "船内漫步指南"
+      },
+      {
+       "n": "07",
+       "t": "调酒师寄语"
+      }
+     ],
+     "greeting": {
+      "h": "船长寄语",
+      "t": "感谢您今天的搭乘。本船从傍晚到深夜，在函馆的上空缓缓盘旋。请坐到窗边，找一找每一盏灯火。祝您旅途愉快。",
+      "sig": "Nocturne 船长"
+     }
+    }
+   },
+   {
+    "left": {
+     "type": "photo",
+     "image": "art/feature.jpg",
+     "caption": "夹在两片海之间的细长灯火之城"
+    },
+    "right": {
+     "type": "text",
+     "kick": "FEATURE",
+     "title": "秋夜，\n飞过两片海之间",
+     "lead": "函馆的街区，左右两边都是海。",
+     "body": [
+      "从函馆山脚下开始，城市收成细细的腰，再向前方铺展开来。入夜后，黑暗的海面之间只有灯火浮现，形状宛如沙漏。",
+      "远处海上又白又亮的光，是捕鱿鱼船的“渔火”。夜深之后，也许会有白色的东西从天空飘落。",
+      {
+       "h": "推荐位置",
+       "t": "一边的窗外是城市，另一边是大海。不妨偶尔起身，也看看对面的窗外。1层的玻璃地板也很推荐。"
+      }
+     ]
+    }
+   },
+   {
+    "left": {
+     "type": "grid",
+     "kick": "LANDMARKS",
+     "title": "从窗边寻找8处名胜",
+     "items": [
+      {
+       "image": "art/k001.jpg",
+       "name": "函馆山",
+       "t": "高334米，\n俯瞰城市与大海。"
+      },
+      {
+       "image": "art/k003.jpg",
+       "name": "五棱郭",
+       "t": "1864年大致完成的\n星形城郭遗址。"
+      },
+      {
+       "image": "art/k004.jpg",
+       "name": "五棱郭塔",
+       "t": "高107米，\n可以俯瞰星形的塔。"
+      },
+      {
+       "image": "art/k006.jpg",
+       "name": "金森红砖仓库",
+       "t": "港口边的红砖仓库，\n1909年重建。"
+      }
+     ]
+    },
+    "right": {
+     "type": "grid",
+     "items": [
+      {
+       "image": "art/k010.jpg",
+       "name": "八幡坂",
+       "t": "笔直通向港口的\n石板坡道。"
+      },
+      {
+       "image": "art/k007.jpg",
+       "name": "函馆哈里斯托斯东正教会",
+       "t": "1916年建成，\n白墙绿顶的教堂。"
+      },
+      {
+       "image": "art/k018.jpg",
+       "name": "摩周丸",
+       "t": "直到1988年连接青森与\n函馆的渡轮。"
+      },
+      {
+       "image": "art/k040.jpg",
+       "name": "渔火",
+       "t": "漂在海上的\n捕鱿鱼船的强光。"
+      }
+     ],
+     "note": "看一看全息地图，就能知道现在正飞过哪处名胜附近。"
+    }
+   },
+   {
+    "left": {
+     "type": "floors",
+     "kick": "SHIP GUIDE",
+     "title": "船内漫步指南",
+     "items": [
+      {
+       "fl": "ROOF",
+       "name": "屋顶",
+       "t": "可以感受微风的观景甲板。坐在沙发上仰望夜空。"
+      },
+      {
+       "fl": "DECK 2",
+       "name": "2层",
+       "t": "台球、桌游、视频影院，还有可翻阅书籍的书房。这里也摆着钢琴。"
+      },
+      {
+       "fl": "DECK 1",
+       "name": "1层",
+       "t": "休息厅与酒吧。船头设有全息地图，脚下是玻璃地板。"
+      },
+      {
+       "fl": "BELOW",
+       "name": "观景室",
+       "t": "从1层后方往下走。可以躺着欣赏夜景的安静房间。"
+      }
+     ]
+    },
+    "right": {
+     "type": "text",
+     "kick": "AT THE BAR",
+     "title": "调酒师\n寄语",
+     "body": [
+      "今晚推荐“渔火”。威士忌加姜汁汽水，再挤一点柠檬。那是漂在黑暗海面上的船灯的颜色。",
+      "不喝酒的客人，请试试用北海道蓝色浆果做的“蓝靛果苏打”。可以用吧台上的酒瓶和酒杯，真的倒酒干杯。",
+      {
+       "h": "下期预告",
+       "t": "冬季号将介绍雪中的坡道，以及寒夜里的热饮。"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "zh-TW": {
+  "spreads": [
+   {
+    "left": {
+     "type": "cover",
+     "image": "art/cover.jpg",
+     "masthead": "機上雜誌",
+     "issue": "AUTUMN\n2026\nHAKODATE",
+     "headline": "秋日函館，\n追尋燈火的夜間飛行",
+     "lines": [
+      {
+       "n": "03",
+       "t": "秋夜，飛過兩片海之間"
+      },
+      {
+       "n": "04",
+       "t": "從窗邊尋找8處名勝"
+      },
+      {
+       "n": "06",
+       "t": "船內漫步指南"
+      },
+      {
+       "n": "07",
+       "t": "調酒師小語"
+      }
+     ]
+    },
+    "right": {
+     "type": "toc",
+     "title": "歡迎登上\nNocturne",
+     "items": [
+      {
+       "n": "03",
+       "t": "秋夜，飛過兩片海之間"
+      },
+      {
+       "n": "04",
+       "t": "從窗邊尋找8處名勝"
+      },
+      {
+       "n": "06",
+       "t": "船內漫步指南"
+      },
+      {
+       "n": "07",
+       "t": "調酒師小語"
+      }
+     ],
+     "greeting": {
+      "h": "船長的話",
+      "t": "感謝您今天的搭乘。本船從傍晚到深夜，在函館的上空緩緩盤旋。請坐到窗邊，找一找每一盞燈火。祝您旅途愉快。",
+      "sig": "Nocturne 船長"
+     }
+    }
+   },
+   {
+    "left": {
+     "type": "photo",
+     "image": "art/feature.jpg",
+     "caption": "夾在兩片海之間的細長燈火之城"
+    },
+    "right": {
+     "type": "text",
+     "kick": "FEATURE",
+     "title": "秋夜，\n飛過兩片海之間",
+     "lead": "函館的街區，左右兩邊都是海。",
+     "body": [
+      "從函館山腳下開始，城市收成細細的腰，再向前方鋪展開來。入夜後，黑暗的海面之間只有燈火浮現，形狀宛如沙漏。",
+      "遠處海上又白又亮的光，是捕魷魚船的「漁火」。夜深之後，也許會有白色的東西從天空飄落。",
+      {
+       "h": "推薦座位",
+       "t": "一邊的窗外是城市，另一邊是大海。不妨偶爾起身，也看看對面的窗外。1樓的玻璃地板也很推薦。"
+      }
+     ]
+    }
+   },
+   {
+    "left": {
+     "type": "grid",
+     "kick": "LANDMARKS",
+     "title": "從窗邊尋找8處名勝",
+     "items": [
+      {
+       "image": "art/k001.jpg",
+       "name": "函館山",
+       "t": "高334公尺，\n俯瞰城市與大海。"
+      },
+      {
+       "image": "art/k003.jpg",
+       "name": "五稜郭",
+       "t": "1864年大致完成的\n星形城郭遺址。"
+      },
+      {
+       "image": "art/k004.jpg",
+       "name": "五稜郭塔",
+       "t": "高107公尺，\n可以俯瞰星形的塔。"
+      },
+      {
+       "image": "art/k006.jpg",
+       "name": "金森紅磚倉庫",
+       "t": "港口邊的紅磚倉庫，\n1909年重建。"
+      }
+     ]
+    },
+    "right": {
+     "type": "grid",
+     "items": [
+      {
+       "image": "art/k010.jpg",
+       "name": "八幡坂",
+       "t": "筆直通向港口的\n石板坡道。"
+      },
+      {
+       "image": "art/k007.jpg",
+       "name": "函館哈里斯托斯東正教會",
+       "t": "1916年建成，\n白牆綠頂的教堂。"
+      },
+      {
+       "image": "art/k018.jpg",
+       "name": "摩周丸",
+       "t": "直到1988年連接青森與\n函館的渡輪。"
+      },
+      {
+       "image": "art/k040.jpg",
+       "name": "漁火",
+       "t": "漂在海上的\n捕魷魚船的強光。"
+      }
+     ],
+     "note": "看一看全息地圖，就能知道現在正飛過哪處名勝附近。"
+    }
+   },
+   {
+    "left": {
+     "type": "floors",
+     "kick": "SHIP GUIDE",
+     "title": "船內漫步指南",
+     "items": [
+      {
+       "fl": "ROOF",
+       "name": "屋頂",
+       "t": "能感受微風的觀景甲板。坐在沙發上仰望夜空。"
+      },
+      {
+       "fl": "DECK 2",
+       "name": "2樓",
+       "t": "撞球、桌遊、影音劇院，還有可以閱讀書籍的書房。這裡也擺著鋼琴。"
+      },
+      {
+       "fl": "DECK 1",
+       "name": "1樓",
+       "t": "交誼廳與酒吧。船頭有全像地圖，腳下是玻璃地板。"
+      },
+      {
+       "fl": "BELOW",
+       "name": "展望室",
+       "t": "從1樓後方往下走。可以躺著欣賞夜景的安靜空間。"
+      }
+     ]
+    },
+    "right": {
+     "type": "text",
+     "kick": "AT THE BAR",
+     "title": "調酒師\n小語",
+     "body": [
+      "今晚推薦「漁火」。威士忌加薑汁汽水，再擠一點檸檬。那是漂在黑暗海面上的船燈的顏色。",
+      "不喝酒的客人，請試試用北海道藍色漿果做的「藍靛果蘇打」。可以用吧台上的酒瓶和酒杯，真的倒酒乾杯。",
+      {
+       "h": "下期預告",
+       "t": "冬季號將介紹雪中的坡道，以及寒夜裡的熱飲。"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "de": {
+  "spreads": [
+   {
+    "left": {
+     "type": "cover",
+     "image": "art/cover.jpg",
+     "masthead": "BORDMAGAZIN",
+     "issue": "AUTUMN\n2026\nHAKODATE",
+     "headline": "Den Lichtern\ndes herbstlichen\nHakodate nach",
+     "lines": [
+      {
+       "n": "03",
+       "t": "Zwischen zwei Meeren in einer Herbstnacht"
+      },
+      {
+       "n": "04",
+       "t": "8 Wahrzeichen vor dem Fenster"
+      },
+      {
+       "n": "06",
+       "t": "Unterwegs an Bord"
+      },
+      {
+       "n": "07",
+       "t": "Ein Wort vom Barkeeper"
+      }
+     ]
+    },
+    "right": {
+     "type": "toc",
+     "title": "Willkommen\nauf der Nocturne",
+     "items": [
+      {
+       "n": "03",
+       "t": "Zwischen zwei Meeren in einer Herbstnacht"
+      },
+      {
+       "n": "04",
+       "t": "8 Wahrzeichen vor dem Fenster"
+      },
+      {
+       "n": "06",
+       "t": "Unterwegs an Bord"
+      },
+      {
+       "n": "07",
+       "t": "Ein Wort vom Barkeeper"
+      }
+     ],
+     "greeting": {
+      "h": "Vom Kapitän",
+      "t": "Danke, dass Sie heute mit uns fliegen. Vom Abend bis spät in die Nacht kreist dieses Schiff langsam am Himmel über Hakodate. Nehmen Sie am Fenster Platz und entdecken Sie Licht für Licht. Wir wünschen einen angenehmen Flug.",
+      "sig": "Kapitän der Nocturne"
+     }
+    }
+   },
+   {
+    "left": {
+     "type": "photo",
+     "image": "art/feature.jpg",
+     "caption": "Eine schmale Stadt aus Lichtern zwischen zwei Meeren"
+    },
+    "right": {
+     "type": "text",
+     "kick": "FEATURE",
+     "title": "Zwischen zwei Meeren\nin einer Herbstnacht",
+     "lead": "In Hakodate liegt auf beiden Seiten der Stadt das Meer.",
+     "body": [
+      "Am Fuß des Hakodate-Bergs ist die Stadt schmal wie eine Taille, dahinter öffnet sie sich weit. Nachts leuchten nur ihre Lichter zwischen dem dunklen Wasser, in Form einer Sanduhr.",
+      "Die hellen weißen Lichter vor der Küste sind Isaribi, die Lampen der Tintenfischboote. Spät in der Nacht fällt vielleicht etwas Weißes vom Himmel.",
+      {
+       "h": "Die besten Plätze",
+       "t": "Auf einer Seite liegt die Stadt, auf der anderen das Meer. Stehen Sie ab und zu auf und schauen Sie aus dem Fenster gegenüber. Auch der Glasboden auf Deck 1 lohnt sich."
+      }
+     ]
+    }
+   },
+   {
+    "left": {
+     "type": "grid",
+     "kick": "LANDMARKS",
+     "title": "8 Wahrzeichen vor dem Fenster",
+     "items": [
+      {
+       "image": "art/k001.jpg",
+       "name": "Hakodate-Berg",
+       "t": "334 m hoch, mit Blick auf\nStadt und Meer."
+      },
+      {
+       "image": "art/k003.jpg",
+       "name": "Goryokaku",
+       "t": "Sternförmige Festung,\n1864 größtenteils fertig."
+      },
+      {
+       "image": "art/k004.jpg",
+       "name": "Goryokaku-Turm",
+       "t": "107 m hoch, mit Blick\nauf den Stern."
+      },
+      {
+       "image": "art/k006.jpg",
+       "name": "Kanemori-Speicher",
+       "t": "Backsteinspeicher am Hafen,\n1909 neu gebaut."
+      }
+     ]
+    },
+    "right": {
+     "type": "grid",
+     "items": [
+      {
+       "image": "art/k010.jpg",
+       "name": "Hachiman-zaka",
+       "t": "Gepflasterte Straße, die gerade\nzum Hafen hinabführt."
+      },
+      {
+       "image": "art/k007.jpg",
+       "name": "Orthodoxe Kirche",
+       "t": "Weiße Wände, grünes Dach,\nerbaut 1916."
+      },
+      {
+       "image": "art/k018.jpg",
+       "name": "Mashu Maru",
+       "t": "Fähre zwischen Aomori und\nHakodate, bis 1988."
+      },
+      {
+       "image": "art/k040.jpg",
+       "name": "Isaribi",
+       "t": "Die hellen Lampen der\nTintenfischboote auf See."
+      }
+     ],
+     "note": "Die Hologrammkarte zeigt, an welchen Orten das Schiff gerade vorbeifliegt."
+    }
+   },
+   {
+    "left": {
+     "type": "floors",
+     "kick": "SHIP GUIDE",
+     "title": "Unterwegs an Bord",
+     "items": [
+      {
+       "fl": "ROOF",
+       "name": "Dachdeck",
+       "t": "Eine offene Aussichtsplattform im Wind. Machen Sie es sich auf den Sofas unter dem Nachthimmel bequem."
+      },
+      {
+       "fl": "DECK 2",
+       "name": "Deck 2",
+       "t": "Billard, Brettspiele, ein Videokino und ein Lesezimmer mit Büchern. Auch ein Klavier gibt es hier."
+      },
+      {
+       "fl": "DECK 1",
+       "name": "Deck 1",
+       "t": "Lounge und Bar. Am Bug steht die Hologrammkarte, unter Ihren Füßen liegt der Glasboden."
+      },
+      {
+       "fl": "BELOW",
+       "name": "Aussichtsraum",
+       "t": "Vom hinteren Teil von Deck 1 nach unten. Ein ruhiger Raum, in dem Sie im Liegen die Nachtansicht genießen können."
+      }
+     ]
+    },
+    "right": {
+     "type": "text",
+     "kick": "AT THE BAR",
+     "title": "Ein Wort vom\nBarkeeper",
+     "body": [
+      "Heute empfehlen wir den Isaribi: Whisky und Ginger Ale mit einem Spritzer Zitrone, in der Farbe der Bootslampen auf dunkler See.",
+      "Ohne Alkohol gibt es die Haskap-Limonade aus einer blauen Beere von Hokkaido. Mit den Flaschen und Gläsern auf der Theke können Sie wirklich einschenken und anstoßen.",
+      {
+       "h": "Nächste Ausgabe",
+       "t": "Die Winterausgabe zeigt verschneite Hangstraßen und warme Getränke für kalte Nächte."
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "fr": {
+  "spreads": [
+   {
+    "left": {
+     "type": "cover",
+     "image": "art/cover.jpg",
+     "masthead": "MAGAZINE DE BORD",
+     "issue": "AUTUMN\n2026\nHAKODATE",
+     "headline": "Sur la trace des lumières\nde Hakodate en automne",
+     "lines": [
+      {
+       "n": "03",
+       "t": "Entre deux mers, une nuit d'automne"
+      },
+      {
+       "n": "04",
+       "t": "8 lieux à chercher par la fenêtre"
+      },
+      {
+       "n": "06",
+       "t": "Découvrir le navire"
+      },
+      {
+       "n": "07",
+       "t": "Un mot du barman"
+      }
+     ]
+    },
+    "right": {
+     "type": "toc",
+     "title": "Bienvenue\nà bord du Nocturne",
+     "items": [
+      {
+       "n": "03",
+       "t": "Entre deux mers, une nuit d'automne"
+      },
+      {
+       "n": "04",
+       "t": "8 lieux à chercher par la fenêtre"
+      },
+      {
+       "n": "06",
+       "t": "Découvrir le navire"
+      },
+      {
+       "n": "07",
+       "t": "Un mot du barman"
+      }
+     ],
+     "greeting": {
+      "h": "Mot du capitaine",
+      "t": "Merci de voler avec nous aujourd'hui. Du soir jusque tard dans la nuit, ce vaisseau tourne lentement dans le ciel de Hakodate. Installez-vous près d'une fenêtre et cherchez chaque lumière. Bon voyage.",
+      "sig": "Le capitaine du Nocturne"
+     }
+    }
+   },
+   {
+    "left": {
+     "type": "photo",
+     "image": "art/feature.jpg",
+     "caption": "Une étroite ville de lumières entre deux mers"
+    },
+    "right": {
+     "type": "text",
+     "kick": "FEATURE",
+     "title": "Entre deux mers,\nune nuit d'automne",
+     "lead": "À Hakodate, la mer borde la ville des deux côtés.",
+     "body": [
+      "Au pied du mont Hakodate, la ville se resserre comme une taille fine, puis s'ouvre largement. La nuit, seules ses lumières apparaissent entre les eaux sombres, en forme de sablier.",
+      "Les fortes lumières blanches au large sont les isaribi, les lampes des bateaux de pêche au calmar. Tard dans la nuit, quelque chose de blanc tombera peut-être du ciel.",
+      {
+       "h": "D'où observer",
+       "t": "D'un côté la ville, de l'autre la mer. Levez-vous de temps en temps pour regarder par la fenêtre d'en face. Le sol de verre du pont 1 vaut aussi le détour."
+      }
+     ]
+    }
+   },
+   {
+    "left": {
+     "type": "grid",
+     "kick": "LANDMARKS",
+     "title": "8 lieux à chercher",
+     "items": [
+      {
+       "image": "art/k001.jpg",
+       "name": "Mont Hakodate",
+       "t": "334 m, avec vue sur\nla ville et la mer."
+      },
+      {
+       "image": "art/k003.jpg",
+       "name": "Goryokaku",
+       "t": "Fort en forme d'étoile,\npresque achevé en 1864."
+      },
+      {
+       "image": "art/k004.jpg",
+       "name": "Tour Goryokaku",
+       "t": "107 m de haut, pour\nadmirer l'étoile."
+      },
+      {
+       "image": "art/k006.jpg",
+       "name": "Entrepôts Kanemori",
+       "t": "Entrepôts en brique du port,\nreconstruits en 1909."
+      }
+     ]
+    },
+    "right": {
+     "type": "grid",
+     "items": [
+      {
+       "image": "art/k010.jpg",
+       "name": "Hachiman-zaka",
+       "t": "Une rue pavée qui descend\ntout droit vers le port."
+      },
+      {
+       "image": "art/k007.jpg",
+       "name": "Église orthodoxe",
+       "t": "Murs blancs et toit vert,\nconstruite en 1916."
+      },
+      {
+       "image": "art/k018.jpg",
+       "name": "Mashu Maru",
+       "t": "Ferry entre Aomori et\nHakodate jusqu'en 1988."
+      },
+      {
+       "image": "art/k040.jpg",
+       "name": "Isaribi",
+       "t": "Les fortes lampes des\nbateaux de pêche au calmar."
+      }
+     ],
+     "note": "La carte holographique montre près de quels lieux le vaisseau passe en ce moment."
+    }
+   },
+   {
+    "left": {
+     "type": "floors",
+     "kick": "SHIP GUIDE",
+     "title": "Découvrir le navire",
+     "items": [
+      {
+       "fl": "ROOF",
+       "name": "Pont supérieur",
+       "t": "Une terrasse panoramique au grand air. Installez-vous sur les canapés sous le ciel étoilé."
+      },
+      {
+       "fl": "DECK 2",
+       "name": "Pont 2",
+       "t": "Billard, jeux de société, salle de projection et cabinet de lecture rempli de livres. Il y a aussi un piano."
+      },
+      {
+       "fl": "DECK 1",
+       "name": "Pont 1",
+       "t": "Le salon et le bar. La carte holographique à la proue, et un sol de verre sous vos pieds."
+      },
+      {
+       "fl": "BELOW",
+       "name": "Salle d'observation",
+       "t": "En descendant à l'arrière du pont 1. Une pièce calme où s'allonger pour admirer la vue nocturne."
+      }
+     ]
+    },
+    "right": {
+     "type": "text",
+     "kick": "AT THE BAR",
+     "title": "Un mot\ndu barman",
+     "body": [
+      "Ce soir, goûtez l'Isaribi : whisky, ginger ale et un trait de citron, la couleur des lampes de bateaux sur la mer sombre.",
+      "Sans alcool, essayez le soda au haskap, une baie bleue de Hokkaido. Avec les bouteilles et les verres du comptoir, vous pouvez vraiment servir et trinquer.",
+      {
+       "h": "Prochain numéro",
+       "t": "Le numéro d'hiver présentera les rues en pente sous la neige et des boissons chaudes pour les nuits froides."
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "es": {
+  "spreads": [
+   {
+    "left": {
+     "type": "cover",
+     "image": "art/cover.jpg",
+     "masthead": "REVISTA DE A BORDO",
+     "issue": "AUTUMN\n2026\nHAKODATE",
+     "headline": "Tras las luces\nde Hakodate en otoño",
+     "lines": [
+      {
+       "n": "03",
+       "t": "Entre dos mares, una noche de otoño"
+      },
+      {
+       "n": "04",
+       "t": "8 lugares que buscar desde la ventana"
+      },
+      {
+       "n": "06",
+       "t": "Cómo recorrer la nave"
+      },
+      {
+       "n": "07",
+       "t": "Unas palabras del barman"
+      }
+     ]
+    },
+    "right": {
+     "type": "toc",
+     "title": "Bienvenidos\nal Nocturne",
+     "items": [
+      {
+       "n": "03",
+       "t": "Entre dos mares, una noche de otoño"
+      },
+      {
+       "n": "04",
+       "t": "8 lugares que buscar desde la ventana"
+      },
+      {
+       "n": "06",
+       "t": "Cómo recorrer la nave"
+      },
+      {
+       "n": "07",
+       "t": "Unas palabras del barman"
+      }
+     ],
+     "greeting": {
+      "h": "Del capitán",
+      "t": "Gracias por volar hoy con nosotros. Desde el atardecer hasta bien entrada la noche, esta nave gira despacio por el cielo de Hakodate. Siéntese junto a la ventana y descubra cada luz. Disfrute del vuelo.",
+      "sig": "Capitán del Nocturne"
+     }
+    }
+   },
+   {
+    "left": {
+     "type": "photo",
+     "image": "art/feature.jpg",
+     "caption": "Una estrecha ciudad de luces entre dos mares"
+    },
+    "right": {
+     "type": "text",
+     "kick": "FEATURE",
+     "title": "Entre dos mares,\nuna noche de otoño",
+     "lead": "En Hakodate hay mar a ambos lados de la ciudad.",
+     "body": [
+      "Al pie del monte Hakodate la ciudad se estrecha como una cintura y luego se abre. De noche solo se ven sus luces entre las aguas oscuras, con forma de reloj de arena.",
+      "Las fuertes luces blancas mar adentro son los isaribi, las lámparas de los barcos calamareros. Entrada la noche, quizá empiece a caer algo blanco del cielo.",
+      {
+       "h": "Desde dónde mirar",
+       "t": "A un lado está la ciudad; al otro, el mar. Levántese de vez en cuando y mire por la ventana de enfrente. El suelo de cristal de la cubierta 1 también merece la pena."
+      }
+     ]
+    }
+   },
+   {
+    "left": {
+     "type": "grid",
+     "kick": "LANDMARKS",
+     "title": "8 lugares que buscar",
+     "items": [
+      {
+       "image": "art/k001.jpg",
+       "name": "Monte Hakodate",
+       "t": "334 m, con vistas a\nla ciudad y al mar."
+      },
+      {
+       "image": "art/k003.jpg",
+       "name": "Goryokaku",
+       "t": "Fuerte en forma de estrella,\ncasi acabado en 1864."
+      },
+      {
+       "image": "art/k004.jpg",
+       "name": "Torre Goryokaku",
+       "t": "107 m de altura, para\nver la estrella."
+      },
+      {
+       "image": "art/k006.jpg",
+       "name": "Almacenes Kanemori",
+       "t": "Almacenes de ladrillo del\npuerto, rehechos en 1909."
+      }
+     ]
+    },
+    "right": {
+     "type": "grid",
+     "items": [
+      {
+       "image": "art/k010.jpg",
+       "name": "Hachiman-zaka",
+       "t": "Una cuesta empedrada que\nbaja recta hasta el puerto."
+      },
+      {
+       "image": "art/k007.jpg",
+       "name": "Iglesia ortodoxa",
+       "t": "Muros blancos y tejado verde,\nconstruida en 1916."
+      },
+      {
+       "image": "art/k018.jpg",
+       "name": "Mashu Maru",
+       "t": "Ferri entre Aomori y\nHakodate hasta 1988."
+      },
+      {
+       "image": "art/k040.jpg",
+       "name": "Isaribi",
+       "t": "Las fuertes lámparas de los\nbarcos calamareros."
+      }
+     ],
+     "note": "El mapa holográfico muestra junto a qué lugares pasa la nave en este momento."
+    }
+   },
+   {
+    "left": {
+     "type": "floors",
+     "kick": "SHIP GUIDE",
+     "title": "Cómo recorrer la nave",
+     "items": [
+      {
+       "fl": "ROOF",
+       "name": "Cubierta superior",
+       "t": "Un mirador al aire libre donde sentir la brisa. Siéntate en los sofás bajo el cielo nocturno."
+      },
+      {
+       "fl": "DECK 2",
+       "name": "Cubierta 2",
+       "t": "Billar, juegos de mesa, sala de cine y un estudio con libros para leer. También hay un piano."
+      },
+      {
+       "fl": "DECK 1",
+       "name": "Cubierta 1",
+       "t": "El salón y el bar. En la proa está el mapa holográfico y bajo tus pies, el suelo de cristal."
+      },
+      {
+       "fl": "BELOW",
+       "name": "Sala de observación",
+       "t": "Bajando desde la parte trasera de la cubierta 1. Una sala tranquila donde recostarse a contemplar la noche."
+      }
+     ]
+    },
+    "right": {
+     "type": "text",
+     "kick": "AT THE BAR",
+     "title": "Unas palabras\ndel barman",
+     "body": [
+      "Esta noche, pruebe el Isaribi: whisky y ginger ale con un toque de limón, del color de las lámparas de los barcos en el mar oscuro.",
+      "Sin alcohol, pruebe la soda de haskap, una baya azul de Hokkaido. Con las botellas y copas de la barra puede servir y brindar de verdad.",
+      {
+       "h": "Próximo número",
+       "t": "El número de invierno presentará cuestas nevadas y bebidas calientes para las noches frías."
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "it": {
+  "spreads": [
+   {
+    "left": {
+     "type": "cover",
+     "image": "art/cover.jpg",
+     "masthead": "RIVISTA DI BORDO",
+     "issue": "AUTUMN\n2026\nHAKODATE",
+     "headline": "Sulle tracce delle luci\ndi Hakodate in autunno",
+     "lines": [
+      {
+       "n": "03",
+       "t": "Tra due mari, in una notte d'autunno"
+      },
+      {
+       "n": "04",
+       "t": "8 luoghi da cercare dai finestrini"
+      },
+      {
+       "n": "06",
+       "t": "Come orientarsi a bordo"
+      },
+      {
+       "n": "07",
+       "t": "Due parole dal barista"
+      }
+     ]
+    },
+    "right": {
+     "type": "toc",
+     "title": "Benvenuti\nsu Nocturne",
+     "items": [
+      {
+       "n": "03",
+       "t": "Tra due mari, in una notte d'autunno"
+      },
+      {
+       "n": "04",
+       "t": "8 luoghi da cercare dai finestrini"
+      },
+      {
+       "n": "06",
+       "t": "Come orientarsi a bordo"
+      },
+      {
+       "n": "07",
+       "t": "Due parole dal barista"
+      }
+     ],
+     "greeting": {
+      "h": "Dal Capitano",
+      "t": "Grazie per aver scelto di volare con noi oggi. Dalla sera fino a tarda notte, questa nave gira lentamente nel cielo di Hakodate. Sedetevi accanto al finestrino e scoprite le luci una a una. Buon viaggio.",
+      "sig": "Il Capitano, Nocturne"
+     }
+    }
+   },
+   {
+    "left": {
+     "type": "photo",
+     "image": "art/feature.jpg",
+     "caption": "Una stretta città di luci tra due mari"
+    },
+    "right": {
+     "type": "text",
+     "kick": "FEATURE",
+     "title": "Tra due mari,\nin una notte d'autunno",
+     "lead": "A Hakodate c'è il mare su entrambi i lati della città.",
+     "body": [
+      "Ai piedi del monte Hakodate la città si stringe come una vita sottile, poi si apre. Di notte, tra le acque scure, si vedono solo le sue luci, a forma di clessidra.",
+      "Le forti luci bianche al largo sono gli isaribi, le lampade delle barche per la pesca dei calamari. A notte fonda, forse qualcosa di bianco scenderà dal cielo.",
+      {
+       "h": "I posti migliori",
+       "t": "Da una parte c'è la città, dall'altra il mare. Ogni tanto alzatevi e guardate dal finestrino opposto. Vale la pena anche il pavimento di vetro del ponte 1."
+      }
+     ]
+    }
+   },
+   {
+    "left": {
+     "type": "grid",
+     "kick": "LANDMARKS",
+     "title": "8 luoghi da cercare",
+     "items": [
+      {
+       "image": "art/k001.jpg",
+       "name": "Monte Hakodate",
+       "t": "334 m, con vista\nsulla città e sul mare."
+      },
+      {
+       "image": "art/k003.jpg",
+       "name": "Goryokaku",
+       "t": "Forte a forma di stella,\nquasi finito nel 1864."
+      },
+      {
+       "image": "art/k004.jpg",
+       "name": "Torre Goryokaku",
+       "t": "Alta 107 m, per\nammirare la stella."
+      },
+      {
+       "image": "art/k006.jpg",
+       "name": "Magazzini Kanemori",
+       "t": "Magazzini in mattoni del\nporto, ricostruiti nel 1909."
+      }
+     ]
+    },
+    "right": {
+     "type": "grid",
+     "items": [
+      {
+       "image": "art/k010.jpg",
+       "name": "Hachiman-zaka",
+       "t": "Una strada lastricata che\nscende dritta al porto."
+      },
+      {
+       "image": "art/k007.jpg",
+       "name": "Chiesa ortodossa",
+       "t": "Muri bianchi e tetto verde,\ncostruita nel 1916."
+      },
+      {
+       "image": "art/k018.jpg",
+       "name": "Mashu Maru",
+       "t": "Traghetto tra Aomori e\nHakodate fino al 1988."
+      },
+      {
+       "image": "art/k040.jpg",
+       "name": "Isaribi",
+       "t": "Le forti lampade delle\nbarche per i calamari."
+      }
+     ],
+     "note": "La mappa olografica mostra vicino a quali luoghi sta passando la nave."
+    }
+   },
+   {
+    "left": {
+     "type": "floors",
+     "kick": "SHIP GUIDE",
+     "title": "Come orientarsi",
+     "items": [
+      {
+       "fl": "ROOF",
+       "name": "Ponte scoperto",
+       "t": "Una terrazza all'aperto per sentire la brezza. Siediti sui divani sotto il cielo notturno."
+      },
+      {
+       "fl": "DECK 2",
+       "name": "Ponte 2",
+       "t": "Biliardo, giochi da tavolo, cinema e uno studio con libri da leggere. C'è anche un pianoforte."
+      },
+      {
+       "fl": "DECK 1",
+       "name": "Ponte 1",
+       "t": "Lounge e bar. A prua la mappa olografica, sotto i piedi il pavimento di vetro."
+      },
+      {
+       "fl": "BELOW",
+       "name": "Sala panoramica",
+       "t": "Si scende dal retro del ponte 1: una sala tranquilla dove sdraiarsi a guardare la notte."
+      }
+     ]
+    },
+    "right": {
+     "type": "text",
+     "kick": "AT THE BAR",
+     "title": "Due parole\ndal barista",
+     "body": [
+      "Stasera provate l'Isaribi: whisky e ginger ale con una spruzzata di limone, il colore delle lampade delle barche sul mare scuro.",
+      "Senza alcol, provate la soda all'haskap, una bacca blu dell'Hokkaido. Con le bottiglie e i bicchieri del bancone potete davvero versare e brindare.",
+      {
+       "h": "Nel prossimo numero",
+       "t": "Il numero invernale presenterà le strade in salita innevate e le bevande calde per le notti fredde."
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "pt": {
+  "spreads": [
+   {
+    "left": {
+     "type": "cover",
+     "image": "art/cover.jpg",
+     "masthead": "REVISTA DE BORDO",
+     "issue": "AUTUMN\n2026\nHAKODATE",
+     "headline": "Seguindo as luzes\nde Hakodate no outono",
+     "lines": [
+      {
+       "n": "03",
+       "t": "Entre dois mares, numa noite de outono"
+      },
+      {
+       "n": "04",
+       "t": "8 pontos turísticos para ver das janelas"
+      },
+      {
+       "n": "06",
+       "t": "Como explorar a nave"
+      },
+      {
+       "n": "07",
+       "t": "Uma palavra do bartender"
+      }
+     ]
+    },
+    "right": {
+     "type": "toc",
+     "title": "Bem-vindo\nao Nocturne",
+     "items": [
+      {
+       "n": "03",
+       "t": "Entre dois mares, numa noite de outono"
+      },
+      {
+       "n": "04",
+       "t": "8 pontos turísticos para ver das janelas"
+      },
+      {
+       "n": "06",
+       "t": "Como explorar a nave"
+      },
+      {
+       "n": "07",
+       "t": "Uma palavra do bartender"
+      }
+     ],
+     "greeting": {
+      "h": "Do Capitão",
+      "t": "Obrigado por voar conosco hoje. Do anoitecer até tarde da noite, esta nave circula lentamente pelo céu de Hakodate. Sente-se junto à janela e descubra cada luz. Boa viagem.",
+      "sig": "Capitão, Nocturne"
+     }
+    }
+   },
+   {
+    "left": {
+     "type": "photo",
+     "image": "art/feature.jpg",
+     "caption": "Uma estreita cidade de luzes entre dois mares"
+    },
+    "right": {
+     "type": "text",
+     "kick": "FEATURE",
+     "title": "Entre dois mares,\nnuma noite de outono",
+     "lead": "Em Hakodate, há mar dos dois lados da cidade.",
+     "body": [
+      "Ao pé do monte Hakodate, a cidade se estreita como uma cintura e depois se abre. À noite, só as suas luzes aparecem entre as águas escuras, em forma de ampulheta.",
+      "As fortes luzes brancas ao largo são os isaribi, as lâmpadas dos barcos de pesca de lula. Mais tarde, talvez algo branco comece a cair do céu.",
+      {
+       "h": "Melhores lugares",
+       "t": "De um lado está a cidade; do outro, o mar. Levante-se de vez em quando e olhe pela janela oposta. O piso de vidro do convés 1 também vale a visita."
+      }
+     ]
+    }
+   },
+   {
+    "left": {
+     "type": "grid",
+     "kick": "LANDMARKS",
+     "title": "8 pontos para encontrar",
+     "items": [
+      {
+       "image": "art/k001.jpg",
+       "name": "Monte Hakodate",
+       "t": "334 m, com vista para\na cidade e o mar."
+      },
+      {
+       "image": "art/k003.jpg",
+       "name": "Goryokaku",
+       "t": "Forte em forma de estrela,\nquase pronto em 1864."
+      },
+      {
+       "image": "art/k004.jpg",
+       "name": "Torre Goryokaku",
+       "t": "107 m de altura, para\nver a estrela."
+      },
+      {
+       "image": "art/k006.jpg",
+       "name": "Armazéns Kanemori",
+       "t": "Armazéns de tijolo do porto,\nreconstruídos em 1909."
+      }
+     ]
+    },
+    "right": {
+     "type": "grid",
+     "items": [
+      {
+       "image": "art/k010.jpg",
+       "name": "Hachiman-zaka",
+       "t": "Uma ladeira de pedra que\ndesce reto até o porto."
+      },
+      {
+       "image": "art/k007.jpg",
+       "name": "Igreja Ortodoxa",
+       "t": "Paredes brancas e telhado\nverde, construída em 1916."
+      },
+      {
+       "image": "art/k018.jpg",
+       "name": "Mashu Maru",
+       "t": "Balsa entre Aomori e\nHakodate até 1988."
+      },
+      {
+       "image": "art/k040.jpg",
+       "name": "Isaribi",
+       "t": "As fortes lâmpadas dos\nbarcos de pesca de lula."
+      }
+     ],
+     "note": "O mapa holográfico mostra perto de quais lugares a nave está passando agora."
+    }
+   },
+   {
+    "left": {
+     "type": "floors",
+     "kick": "SHIP GUIDE",
+     "title": "Como explorar a nave",
+     "items": [
+      {
+       "fl": "ROOF",
+       "name": "Terraço",
+       "t": "Um convés aberto para sentir o vento. Sente-se nos sofás sob o céu noturno."
+      },
+      {
+       "fl": "DECK 2",
+       "name": "Convés 2",
+       "t": "Bilhar, jogos de tabuleiro, cinema e um escritório com livros para ler. Há também um piano."
+      },
+      {
+       "fl": "DECK 1",
+       "name": "Convés 1",
+       "t": "Lounge e bar. Na proa fica o mapa holográfico e, sob os pés, o piso de vidro."
+      },
+      {
+       "fl": "BELOW",
+       "name": "Sala de observação",
+       "t": "Descendo pelos fundos do convés 1: uma sala tranquila para se deitar e admirar a vista noturna."
+      }
+     ]
+    },
+    "right": {
+     "type": "text",
+     "kick": "AT THE BAR",
+     "title": "Uma palavra\ndo bartender",
+     "body": [
+      "Esta noite, experimente o Isaribi: uísque e ginger ale com um toque de limão, da cor das lâmpadas dos barcos no mar escuro.",
+      "Sem álcool, experimente a soda de haskap, uma baga azul de Hokkaido. Com as garrafas e os copos do balcão, você pode servir e brindar de verdade.",
+      {
+       "h": "Próxima edição",
+       "t": "A edição de inverno trará ladeiras com neve e bebidas quentes para as noites frias."
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "pl": {
+  "spreads": [
+   {
+    "left": {
+     "type": "cover",
+     "image": "art/cover.jpg",
+     "masthead": "MAGAZYN POKŁADOWY",
+     "issue": "AUTUMN\n2026\nHAKODATE",
+     "headline": "Śladem świateł\njesiennego Hakodate",
+     "lines": [
+      {
+       "n": "03",
+       "t": "Między dwoma morzami w jesienną noc"
+      },
+      {
+       "n": "04",
+       "t": "8 miejsc do wypatrzenia z okien"
+      },
+      {
+       "n": "06",
+       "t": "Jak poruszać się po statku"
+      },
+      {
+       "n": "07",
+       "t": "Słowo od barmana"
+      }
+     ]
+    },
+    "right": {
+     "type": "toc",
+     "title": "Witamy\nna Nocturne",
+     "items": [
+      {
+       "n": "03",
+       "t": "Między dwoma morzami w jesienną noc"
+      },
+      {
+       "n": "04",
+       "t": "8 miejsc do wypatrzenia z okien"
+      },
+      {
+       "n": "06",
+       "t": "Jak poruszać się po statku"
+      },
+      {
+       "n": "07",
+       "t": "Słowo od barmana"
+      }
+     ],
+     "greeting": {
+      "h": "Od Kapitana",
+      "t": "Dziękujemy za wspólny lot. Od wieczora do późnej nocy ten statek powoli krąży po niebie nad Hakodate. Proszę usiąść przy oknie i odszukać każde światło. Życzymy miłego lotu.",
+      "sig": "Kapitan, Nocturne"
+     }
+    }
+   },
+   {
+    "left": {
+     "type": "photo",
+     "image": "art/feature.jpg",
+     "caption": "Wąskie miasto świateł między dwoma morzami"
+    },
+    "right": {
+     "type": "text",
+     "kick": "FEATURE",
+     "title": "Między dwoma morzami\nw jesienną noc",
+     "lead": "W Hakodate morze jest po obu stronach miasta.",
+     "body": [
+      "U stóp góry Hakodate miasto zwęża się jak talia, a dalej szeroko się rozchodzi. Nocą między ciemnymi wodami widać tylko jego światła, w kształcie klepsydry.",
+      "Mocne białe światła na morzu to isaribi, lampy łodzi do połowu kałamarnic. Późną nocą z nieba może zacząć padać coś białego.",
+      {
+       "h": "Gdzie najlepiej patrzeć",
+       "t": "Po jednej stronie jest miasto, po drugiej morze. Warto czasem wstać i wyjrzeć przez okno naprzeciwko. Polecamy też szklaną podłogę na pokładzie 1."
+      }
+     ]
+    }
+   },
+   {
+    "left": {
+     "type": "grid",
+     "kick": "LANDMARKS",
+     "title": "8 miejsc do wypatrzenia",
+     "items": [
+      {
+       "image": "art/k001.jpg",
+       "name": "Góra Hakodate",
+       "t": "334 m wysokości, z widokiem\nna miasto i morze."
+      },
+      {
+       "image": "art/k003.jpg",
+       "name": "Goryokaku",
+       "t": "Fort w kształcie gwiazdy,\nprawie ukończony w 1864 r."
+      },
+      {
+       "image": "art/k004.jpg",
+       "name": "Wieża Goryokaku",
+       "t": "107 m wysokości,\nz widokiem na gwiazdę."
+      },
+      {
+       "image": "art/k006.jpg",
+       "name": "Magazyny Kanemori",
+       "t": "Ceglane magazyny w porcie,\nodbudowane w 1909 r."
+      }
+     ]
+    },
+    "right": {
+     "type": "grid",
+     "items": [
+      {
+       "image": "art/k010.jpg",
+       "name": "Hachiman-zaka",
+       "t": "Brukowana ulica prosto\nw dół do portu."
+      },
+      {
+       "image": "art/k007.jpg",
+       "name": "Cerkiew prawosławna",
+       "t": "Białe ściany i zielony dach,\nzbudowana w 1916 r."
+      },
+      {
+       "image": "art/k018.jpg",
+       "name": "Mashu Maru",
+       "t": "Prom między Aomori\na Hakodate do 1988 r."
+      },
+      {
+       "image": "art/k040.jpg",
+       "name": "Isaribi",
+       "t": "Mocne lampy łodzi do\npołowu kałamarnic."
+      }
+     ],
+     "note": "Mapa holograficzna pokazuje, obok jakich miejsc statek właśnie przelatuje."
+    }
+   },
+   {
+    "left": {
+     "type": "floors",
+     "kick": "SHIP GUIDE",
+     "title": "Jak poruszać się po statku",
+     "items": [
+      {
+       "fl": "ROOF",
+       "name": "Taras na dachu",
+       "t": "Otwarty pokład widokowy, gdzie czuć wiatr. Usiądź na sofach pod nocnym niebem."
+      },
+      {
+       "fl": "DECK 2",
+       "name": "Pokład 2",
+       "t": "Bilard, gry planszowe, sala kinowa i gabinet z książkami do czytania. Jest tu także pianino."
+      },
+      {
+       "fl": "DECK 1",
+       "name": "Pokład 1",
+       "t": "Salon i bar. Na dziobie holograficzna mapa, a pod stopami szklana podłoga."
+      },
+      {
+       "fl": "BELOW",
+       "name": "Sala widokowa",
+       "t": "Zejście z tyłu pokładu 1. Ciche pomieszczenie, w którym można się położyć i podziwiać nocną panoramę."
+      }
+     ]
+    },
+    "right": {
+     "type": "text",
+     "kick": "AT THE BAR",
+     "title": "Słowo\nod barmana",
+     "body": [
+      "Dziś polecamy Isaribi: whisky z ginger ale i odrobiną cytryny, w kolorze lamp łodzi na ciemnym morzu.",
+      "Bez alkoholu polecamy sodę haskap z niebieskiej jagody z Hokkaido. Butelkami i kieliszkami z baru można naprawdę nalać i wznieść toast.",
+      {
+       "h": "W następnym numerze",
+       "t": "Zimowy numer pokaże ośnieżone strome ulice i ciepłe napoje na zimne noce."
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

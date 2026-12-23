@@ -1,0 +1,1364 @@
+{
+ "meta": {},
+ "ja": {
+  "board": {
+   "title": "今夜の一杯",
+   "sub": "カウンターの革のメニューに、ほかの飲み物も載っています",
+   "sections": [
+    {
+     "h": "TONIGHT",
+     "items": [
+      {
+       "icon": "highball",
+       "name": "漁火",
+       "alt": "Isaribi",
+       "tag": "この船だけ",
+       "desc": "ウイスキーとジンジャー、レモンをひとしぼり。\n暗い海に浮かぶ、船の灯りの色。"
+      },
+      {
+       "icon": "cup",
+       "name": "ホット・バタード・ラム",
+       "alt": "Hot Buttered Rum",
+       "desc": "ラムにバターとはちみつ、お湯を注いで。\n冬の夜に温まる一杯。"
+      },
+      {
+       "icon": "highball",
+       "name": "ハスカップ・ソーダ",
+       "alt": "Haskap Soda",
+       "desc": "北海道の青い実の、甘ずっぱいソーダ。",
+       "tag": "お酒なし"
+      }
+     ]
+    }
+   ],
+   "note": "カウンターの瓶とグラスで、じっさいに注いで乾杯できます"
+  },
+  "spreads": [
+   {
+    "left": {
+     "top": true,
+     "title": "メニュー",
+     "sub": "どれも、この船のバーテンダーのおすすめです",
+     "sections": [
+      {
+       "h": "COCKTAILS",
+       "items": [
+        {
+         "icon": "coupe",
+         "name": "夜間飛行",
+         "tag": "この船だけ",
+         "desc": "ジン・すみれのリキュール・レモン。夜明け前の空の色。"
+        },
+        {
+         "icon": "highball",
+         "name": "漁火",
+         "alt": "Isaribi",
+         "tag": "この船だけ",
+         "desc": "ウイスキー・ジンジャー・レモン。海に浮かぶ船の灯りの色。"
+        },
+        {
+         "icon": "martini",
+         "name": "マティーニ",
+         "alt": "Martini",
+         "desc": "ジンとベルモットだけの、すっきり辛口。オリーブをひとつ。"
+        },
+        {
+         "icon": "rocks",
+         "name": "オールド・ファッションド",
+         "alt": "Old Fashioned",
+         "desc": "ウイスキーに角砂糖とビターズ。オレンジの皮の香り。"
+        },
+        {
+         "icon": "highball",
+         "name": "ジン・トニック",
+         "alt": "Gin & Tonic",
+         "desc": "ジンとトニックウォーター、ライムをしぼって。"
+        }
+       ]
+      }
+     ]
+    },
+    "right": {
+     "top": false,
+     "sections": [
+      {
+       "h": "WHISKY & WINE",
+       "items": [
+        {
+         "icon": "bottle",
+         "name": "ウイスキー",
+         "alt": "Whisky",
+         "desc": "ストレート・ロック・水割り・ハイボールで。"
+        },
+        {
+         "icon": "wine",
+         "name": "ワイン",
+         "alt": "Wine",
+         "desc": "赤と白。夜景といっしょにゆっくりと。"
+        }
+       ]
+      },
+      {
+       "h": "NON-ALCOHOL",
+       "items": [
+        {
+         "icon": "highball",
+         "name": "ハスカップ・ソーダ",
+         "alt": "Haskap Soda",
+         "desc": "北海道の青い実の、甘ずっぱいソーダ。"
+        },
+        {
+         "icon": "cup",
+         "name": "ホットチョコレート",
+         "alt": "Hot Chocolate",
+         "desc": "冬の夜に。シナモンをひとふり。"
+        },
+        {
+         "icon": "pot",
+         "name": "紅茶",
+         "alt": "Tea",
+         "desc": "2階のティーセットでも、どうぞ。"
+        }
+       ]
+      }
+     ],
+     "note": "カウンターの瓶とグラスで、じっさいに注いで乾杯できます\nお酒は大人になってから"
+    }
+   }
+  ]
+ },
+ "en": {
+  "board": {
+   "title": "Tonight's Glass",
+   "sub": "More drinks are listed in the leather menus on the counter",
+   "sections": [
+    {
+     "h": "TONIGHT",
+     "items": [
+      {
+       "icon": "highball",
+       "name": "Isaribi",
+       "tag": "House special",
+       "desc": "Whisky and ginger with a squeeze of lemon.\nThe colour of boat lamps on a dark sea."
+      },
+      {
+       "icon": "cup",
+       "name": "Hot Buttered Rum",
+       "desc": "Rum with butter and honey, topped with hot water.\nA warming glass for a winter night."
+      },
+      {
+       "icon": "highball",
+       "name": "Haskap Soda",
+       "desc": "A sweet and tart soda made with a blue berry from Hokkaido.",
+       "tag": "Alcohol-free"
+      }
+     ]
+    }
+   ],
+   "note": "Use the bottles and glasses on the counter to pour and toast for real"
+  },
+  "spreads": [
+   {
+    "left": {
+     "top": true,
+     "title": "Menu",
+     "sub": "Every one is a favourite of the ship's bartender",
+     "sections": [
+      {
+       "h": "COCKTAILS",
+       "items": [
+        {
+         "icon": "coupe",
+         "name": "Night Flight",
+         "tag": "House special",
+         "desc": "Gin, violet liqueur and lemon. The colour of the pre-dawn sky."
+        },
+        {
+         "icon": "highball",
+         "name": "Isaribi",
+         "tag": "House special",
+         "desc": "Whisky, ginger and lemon. The colour of boat lamps at sea."
+        },
+        {
+         "icon": "martini",
+         "name": "Martini",
+         "desc": "Just gin and vermouth, crisp and dry. One olive."
+        },
+        {
+         "icon": "rocks",
+         "name": "Old Fashioned",
+         "desc": "Whisky with a sugar cube and bitters. A twist of orange peel."
+        },
+        {
+         "icon": "highball",
+         "name": "Gin & Tonic",
+         "desc": "Gin and tonic water with a squeeze of lime."
+        }
+       ]
+      }
+     ]
+    },
+    "right": {
+     "top": false,
+     "sections": [
+      {
+       "h": "WHISKY & WINE",
+       "items": [
+        {
+         "icon": "bottle",
+         "name": "Whisky",
+         "desc": "Neat, on the rocks, with water or as a highball."
+        },
+        {
+         "icon": "wine",
+         "name": "Wine",
+         "desc": "Red and white. Take your time with the night view."
+        }
+       ]
+      },
+      {
+       "h": "NON-ALCOHOL",
+       "items": [
+        {
+         "icon": "highball",
+         "name": "Haskap Soda",
+         "desc": "A sweet and tart soda made with a blue berry from Hokkaido."
+        },
+        {
+         "icon": "cup",
+         "name": "Hot Chocolate",
+         "desc": "For a winter night, with a pinch of cinnamon."
+        },
+        {
+         "icon": "pot",
+         "name": "Tea",
+         "desc": "Also served at the tea set on deck 2."
+        }
+       ]
+      }
+     ],
+     "note": "Use the bottles and glasses on the counter to pour and toast for real\nPlease drink responsibly"
+    }
+   }
+  ]
+ },
+ "ko": {
+  "board": {
+   "title": "오늘 밤의 한 잔",
+   "sub": "카운터의 가죽 메뉴에 다른 음료도 실려 있어요",
+   "sections": [
+    {
+     "h": "TONIGHT",
+     "items": [
+      {
+       "icon": "highball",
+       "name": "이사리비",
+       "alt": "Isaribi",
+       "tag": "이 배 한정",
+       "desc": "위스키와 진저에 레몬을 살짝.\n어두운 바다에 떠 있는 배의 불빛 색."
+      },
+      {
+       "icon": "cup",
+       "name": "핫 버터드 럼",
+       "alt": "Hot Buttered Rum",
+       "desc": "럼에 버터와 꿀, 뜨거운 물을 부어.\n겨울밤을 녹여 주는 따뜻한 한 잔."
+      },
+      {
+       "icon": "highball",
+       "name": "하스카프 소다",
+       "alt": "Haskap Soda",
+       "desc": "홋카이도의 파란 열매로 만든 새콤달콤한 소다.",
+       "tag": "논알코올"
+      }
+     ]
+    }
+   ],
+   "note": "카운터의 병과 잔으로 직접 따라 건배할 수 있어요"
+  },
+  "spreads": [
+   {
+    "left": {
+     "top": true,
+     "title": "메뉴",
+     "sub": "모두 이 배의 바텐더가 추천하는 음료예요",
+     "sections": [
+      {
+       "h": "COCKTAILS",
+       "items": [
+        {
+         "icon": "coupe",
+         "name": "야간비행",
+         "tag": "이 배 한정",
+         "desc": "진·제비꽃 리큐어·레몬. 동트기 전 하늘의 색."
+        },
+        {
+         "icon": "highball",
+         "name": "이사리비",
+         "alt": "Isaribi",
+         "tag": "이 배 한정",
+         "desc": "위스키·진저·레몬. 바다에 뜬 배의 불빛 색."
+        },
+        {
+         "icon": "martini",
+         "name": "마티니",
+         "alt": "Martini",
+         "desc": "진과 베르무트만으로 깔끔하고 드라이하게. 올리브 하나."
+        },
+        {
+         "icon": "rocks",
+         "name": "올드 패션드",
+         "alt": "Old Fashioned",
+         "desc": "위스키에 각설탕과 비터스. 오렌지 껍질의 향기."
+        },
+        {
+         "icon": "highball",
+         "name": "진 토닉",
+         "alt": "Gin & Tonic",
+         "desc": "진과 토닉워터에 라임을 짜 넣어."
+        }
+       ]
+      }
+     ]
+    },
+    "right": {
+     "top": false,
+     "sections": [
+      {
+       "h": "WHISKY & WINE",
+       "items": [
+        {
+         "icon": "bottle",
+         "name": "위스키",
+         "alt": "Whisky",
+         "desc": "스트레이트·온더록·물과 함께·하이볼로."
+        },
+        {
+         "icon": "wine",
+         "name": "와인",
+         "alt": "Wine",
+         "desc": "레드와 화이트. 야경과 함께 천천히."
+        }
+       ]
+      },
+      {
+       "h": "NON-ALCOHOL",
+       "items": [
+        {
+         "icon": "highball",
+         "name": "하스카프 소다",
+         "alt": "Haskap Soda",
+         "desc": "홋카이도의 파란 열매로 만든 새콤달콤한 소다."
+        },
+        {
+         "icon": "cup",
+         "name": "핫초코",
+         "alt": "Hot Chocolate",
+         "desc": "겨울밤에 어울리게 시나몬을 살짝."
+        },
+        {
+         "icon": "pot",
+         "name": "홍차",
+         "alt": "Tea",
+         "desc": "2층 티 세트에서도 즐겨 보세요."
+        }
+       ]
+      }
+     ],
+     "note": "카운터의 병과 잔으로 직접 따라 건배할 수 있어요\n음주는 성인이 된 후에"
+    }
+   }
+  ]
+ },
+ "zh-CN": {
+  "board": {
+   "title": "今夜一杯",
+   "sub": "吧台的皮质酒单上，还列有更多饮品",
+   "sections": [
+    {
+     "h": "TONIGHT",
+     "items": [
+      {
+       "icon": "highball",
+       "name": "渔火",
+       "alt": "Isaribi",
+       "tag": "本船限定",
+       "desc": "威士忌加姜汁汽水，再挤一点柠檬。\n黑暗海面上船灯的颜色。"
+      },
+      {
+       "icon": "cup",
+       "name": "热黄油朗姆酒",
+       "alt": "Hot Buttered Rum",
+       "desc": "朗姆酒加入黄油、蜂蜜，冲入热水。\n冬夜里暖身的一杯。"
+      },
+      {
+       "icon": "highball",
+       "name": "蓝靛果苏打",
+       "alt": "Haskap Soda",
+       "desc": "用北海道蓝色浆果做的酸甜苏打。",
+       "tag": "无酒精"
+      }
+     ]
+    }
+   ],
+   "note": "可以用吧台上的酒瓶和酒杯，亲手斟酒干杯"
+  },
+  "spreads": [
+   {
+    "left": {
+     "top": true,
+     "title": "酒水单",
+     "sub": "每一款都是本船调酒师的拿手推荐",
+     "sections": [
+      {
+       "h": "COCKTAILS",
+       "items": [
+        {
+         "icon": "coupe",
+         "name": "夜间飞行",
+         "tag": "本船限定",
+         "desc": "金酒、紫罗兰利口酒与柠檬。黎明前夜空的色彩。"
+        },
+        {
+         "icon": "highball",
+         "name": "渔火",
+         "alt": "Isaribi",
+         "tag": "本船限定",
+         "desc": "威士忌、姜汁汽水、柠檬。海上船灯的颜色。"
+        },
+        {
+         "icon": "martini",
+         "name": "马提尼",
+         "alt": "Martini",
+         "desc": "仅以金酒和味美思调制，清爽干烈。点缀一颗橄榄。"
+        },
+        {
+         "icon": "rocks",
+         "name": "古典鸡尾酒",
+         "alt": "Old Fashioned",
+         "desc": "威士忌加入方糖与苦精，散发橙皮清香。"
+        },
+        {
+         "icon": "highball",
+         "name": "金汤力",
+         "alt": "Gin & Tonic",
+         "desc": "金酒配汤力水，挤入新鲜青柠汁。"
+        }
+       ]
+      }
+     ]
+    },
+    "right": {
+     "top": false,
+     "sections": [
+      {
+       "h": "WHISKY & WINE",
+       "items": [
+        {
+         "icon": "bottle",
+         "name": "威士忌",
+         "alt": "Whisky",
+         "desc": "可选纯饮、加冰、兑水或嗨棒。"
+        },
+        {
+         "icon": "wine",
+         "name": "葡萄酒",
+         "alt": "Wine",
+         "desc": "红、白两种。伴着夜景慢慢品尝。"
+        }
+       ]
+      },
+      {
+       "h": "NON-ALCOHOL",
+       "items": [
+        {
+         "icon": "highball",
+         "name": "蓝靛果苏打",
+         "alt": "Haskap Soda",
+         "desc": "用北海道蓝色浆果做的酸甜苏打。"
+        },
+        {
+         "icon": "cup",
+         "name": "热巧克力",
+         "alt": "Hot Chocolate",
+         "desc": "冬夜佳饮，轻撒一撮肉桂粉。"
+        },
+        {
+         "icon": "pot",
+         "name": "红茶",
+         "alt": "Tea",
+         "desc": "2层的茶具处也可享用。"
+        }
+       ]
+      }
+     ],
+     "note": "可以用吧台上的酒瓶和酒杯，亲手斟酒干杯\n未成年人请勿饮酒"
+    }
+   }
+  ]
+ },
+ "zh-TW": {
+  "board": {
+   "title": "今夜一杯",
+   "sub": "吧台的皮革酒單上，還有更多飲品可供選擇",
+   "sections": [
+    {
+     "h": "TONIGHT",
+     "items": [
+      {
+       "icon": "highball",
+       "name": "漁火",
+       "alt": "Isaribi",
+       "tag": "本船限定",
+       "desc": "威士忌加薑汁汽水，再擠一點檸檬。\n黑暗海面上船燈的顏色。"
+      },
+      {
+       "icon": "cup",
+       "name": "熱奶油蘭姆酒",
+       "alt": "Hot Buttered Rum",
+       "desc": "蘭姆酒加入奶油與蜂蜜，沖入熱水。\n在冬夜裡暖身的一杯。"
+      },
+      {
+       "icon": "highball",
+       "name": "藍靛果蘇打",
+       "alt": "Haskap Soda",
+       "desc": "用北海道藍色漿果做的酸甜蘇打。",
+       "tag": "無酒精"
+      }
+     ]
+    }
+   ],
+   "note": "可以使用吧台上的酒瓶與酒杯，親手斟酒乾杯"
+  },
+  "spreads": [
+   {
+    "left": {
+     "top": true,
+     "title": "酒單",
+     "sub": "每一款都是本船調酒師的私房推薦",
+     "sections": [
+      {
+       "h": "COCKTAILS",
+       "items": [
+        {
+         "icon": "coupe",
+         "name": "夜間飛行",
+         "tag": "本船限定",
+         "desc": "琴酒、紫羅蘭利口酒與檸檬。黎明前夜空的色彩。"
+        },
+        {
+         "icon": "highball",
+         "name": "漁火",
+         "alt": "Isaribi",
+         "tag": "本船限定",
+         "desc": "威士忌、薑汁汽水、檸檬。海上船燈的顏色。"
+        },
+        {
+         "icon": "martini",
+         "name": "馬丁尼",
+         "alt": "Martini",
+         "desc": "僅以琴酒與苦艾酒調製，俐落微辛。點綴一顆橄欖。"
+        },
+        {
+         "icon": "rocks",
+         "name": "古典雞尾酒",
+         "alt": "Old Fashioned",
+         "desc": "威士忌加入方糖與苦精，散發橙皮清香。"
+        },
+        {
+         "icon": "highball",
+         "name": "琴通寧",
+         "alt": "Gin & Tonic",
+         "desc": "琴酒加通寧水，擠上新鮮萊姆。"
+        }
+       ]
+      }
+     ]
+    },
+    "right": {
+     "top": false,
+     "sections": [
+      {
+       "h": "WHISKY & WINE",
+       "items": [
+        {
+         "icon": "bottle",
+         "name": "威士忌",
+         "alt": "Whisky",
+         "desc": "純飲、加冰、兌水或嗨棒皆宜。"
+        },
+        {
+         "icon": "wine",
+         "name": "葡萄酒",
+         "alt": "Wine",
+         "desc": "紅酒與白酒。伴著夜景慢慢品嚐。"
+        }
+       ]
+      },
+      {
+       "h": "NON-ALCOHOL",
+       "items": [
+        {
+         "icon": "highball",
+         "name": "藍靛果蘇打",
+         "alt": "Haskap Soda",
+         "desc": "用北海道藍色漿果做的酸甜蘇打。"
+        },
+        {
+         "icon": "cup",
+         "name": "熱巧克力",
+         "alt": "Hot Chocolate",
+         "desc": "獻給冬夜，輕灑一抹肉桂粉。"
+        },
+        {
+         "icon": "pot",
+         "name": "紅茶",
+         "alt": "Tea",
+         "desc": "2樓的茶具區也能享用。"
+        }
+       ]
+      }
+     ],
+     "note": "可以使用吧台上的酒瓶與酒杯，親手斟酒乾杯\n未成年請勿飲酒"
+    }
+   }
+  ]
+ },
+ "de": {
+  "board": {
+   "title": "Heute Abend im Glas",
+   "sub": "Weitere Getränke finden Sie in den Lederkarten auf dem Tresen",
+   "sections": [
+    {
+     "h": "TONIGHT",
+     "items": [
+      {
+       "icon": "highball",
+       "name": "Isaribi",
+       "tag": "Nur an Bord",
+       "desc": "Whisky und Ginger Ale mit etwas Zitrone.\nDie Farbe der Bootslampen auf dunkler See."
+      },
+      {
+       "icon": "cup",
+       "name": "Hot Buttered Rum",
+       "alt": "",
+       "desc": "Rum mit Butter und Honig, mit heißem Wasser aufgegossen.\nEin wärmendes Glas für eine Winternacht."
+      },
+      {
+       "icon": "highball",
+       "name": "Haskap-Limonade",
+       "desc": "Süß-säuerlich, aus einer blauen Beere von Hokkaido.",
+       "tag": "Alkoholfrei"
+      }
+     ]
+    }
+   ],
+   "note": "Mit den Flaschen und Gläsern auf dem Tresen können Sie wirklich einschenken und anstoßen"
+  },
+  "spreads": [
+   {
+    "left": {
+     "top": true,
+     "title": "Barkarte",
+     "sub": "Jedes Getränk ist eine Empfehlung unseres Barkeepers",
+     "sections": [
+      {
+       "h": "COCKTAILS",
+       "items": [
+        {
+         "icon": "coupe",
+         "name": "Nachtflug",
+         "tag": "Nur an Bord",
+         "desc": "Gin, Veilchenlikör und Zitrone. Die Farbe des Himmels vor der Dämmerung."
+        },
+        {
+         "icon": "highball",
+         "name": "Isaribi",
+         "tag": "Nur an Bord",
+         "desc": "Whisky, Ginger Ale, Zitrone. Die Farbe der Bootslampen."
+        },
+        {
+         "icon": "martini",
+         "name": "Martini",
+         "alt": "",
+         "desc": "Nur Gin und Wermut, klar und trocken. Mit einer Olive."
+        },
+        {
+         "icon": "rocks",
+         "name": "Old Fashioned",
+         "alt": "",
+         "desc": "Whisky mit einem Stück Würfelzucker und Bitters. Ein Hauch Orangenschale."
+        },
+        {
+         "icon": "highball",
+         "name": "Gin & Tonic",
+         "alt": "",
+         "desc": "Gin und Tonic Water mit einem Spritzer Limette."
+        }
+       ]
+      }
+     ]
+    },
+    "right": {
+     "top": false,
+     "sections": [
+      {
+       "h": "WHISKY & WINE",
+       "items": [
+        {
+         "icon": "bottle",
+         "name": "Whisky",
+         "alt": "",
+         "desc": "Pur, auf Eis, mit Wasser oder als Highball."
+        },
+        {
+         "icon": "wine",
+         "name": "Wein",
+         "alt": "Wine",
+         "desc": "Rot und Weiß. Zum langsamen Genießen mit Blick auf die Lichter."
+        }
+       ]
+      },
+      {
+       "h": "NON-ALCOHOL",
+       "items": [
+        {
+         "icon": "highball",
+         "name": "Haskap-Limonade",
+         "desc": "Süß-säuerlich, aus einer blauen Beere von Hokkaido."
+        },
+        {
+         "icon": "cup",
+         "name": "Heiße Schokolade",
+         "alt": "Hot Chocolate",
+         "desc": "Für eine Winternacht. Mit einer Prise Zimt."
+        },
+        {
+         "icon": "pot",
+         "name": "Tee",
+         "alt": "Tea",
+         "desc": "Auch am Teeservice auf Deck 2."
+        }
+       ]
+      }
+     ],
+     "note": "Mit den Flaschen und Gläsern auf dem Tresen können Sie wirklich einschenken und anstoßen\nBitte genießen Sie Alkohol verantwortungsbewusst"
+    }
+   }
+  ]
+ },
+ "fr": {
+  "board": {
+   "title": "Le verre de ce soir",
+   "sub": "D'autres boissons figurent sur les cartes en cuir du comptoir",
+   "sections": [
+    {
+     "h": "TONIGHT",
+     "items": [
+      {
+       "icon": "highball",
+       "name": "Isaribi",
+       "tag": "Exclusivité du bord",
+       "desc": "Whisky, ginger ale et un trait de citron.\nLa couleur des lampes sur la mer sombre."
+      },
+      {
+       "icon": "cup",
+       "name": "Hot Buttered Rum",
+       "alt": "",
+       "desc": "Rhum, beurre et miel, allongés d'eau chaude.\nUn verre réconfortant pour une nuit d'hiver."
+      },
+      {
+       "icon": "highball",
+       "name": "Soda au haskap",
+       "desc": "Doux et acidulé, à la baie bleue de Hokkaido.",
+       "tag": "Sans alcool"
+      }
+     ]
+    }
+   ],
+   "note": "Vous pouvez vraiment servir et trinquer avec les bouteilles et les verres du comptoir"
+  },
+  "spreads": [
+   {
+    "left": {
+     "top": true,
+     "title": "Carte",
+     "sub": "Chaque boisson est une recommandation du barman du bord",
+     "sections": [
+      {
+       "h": "COCKTAILS",
+       "items": [
+        {
+         "icon": "coupe",
+         "name": "Vol de nuit",
+         "tag": "Exclusivité du bord",
+         "desc": "Gin, liqueur de violette et citron. La couleur du ciel avant l'aube."
+        },
+        {
+         "icon": "highball",
+         "name": "Isaribi",
+         "tag": "Exclusivité du bord",
+         "desc": "Whisky, ginger ale, citron. La couleur des lampes en mer."
+        },
+        {
+         "icon": "martini",
+         "name": "Martini",
+         "alt": "",
+         "desc": "Juste du gin et du vermouth, vif et sec. Une olive."
+        },
+        {
+         "icon": "rocks",
+         "name": "Old Fashioned",
+         "alt": "",
+         "desc": "Whisky, un morceau de sucre et des bitters. Un zeste d'orange."
+        },
+        {
+         "icon": "highball",
+         "name": "Gin & Tonic",
+         "alt": "",
+         "desc": "Gin et eau tonique, avec un filet de citron vert."
+        }
+       ]
+      }
+     ]
+    },
+    "right": {
+     "top": false,
+     "sections": [
+      {
+       "h": "WHISKY & WINE",
+       "items": [
+        {
+         "icon": "bottle",
+         "name": "Whisky",
+         "alt": "",
+         "desc": "Sec, sur glace, allongé d'eau ou en highball."
+        },
+        {
+         "icon": "wine",
+         "name": "Vin",
+         "alt": "Wine",
+         "desc": "Rouge et blanc. À savourer lentement face aux lumières de la nuit."
+        }
+       ]
+      },
+      {
+       "h": "NON-ALCOHOL",
+       "items": [
+        {
+         "icon": "highball",
+         "name": "Soda au haskap",
+         "desc": "Doux et acidulé, à la baie bleue de Hokkaido."
+        },
+        {
+         "icon": "cup",
+         "name": "Chocolat chaud",
+         "alt": "Hot Chocolate",
+         "desc": "Pour une nuit d'hiver, avec une pincée de cannelle."
+        },
+        {
+         "icon": "pot",
+         "name": "Thé",
+         "alt": "Tea",
+         "desc": "Également servi au service à thé du pont 2."
+        }
+       ]
+      }
+     ],
+     "note": "Vous pouvez vraiment servir et trinquer avec les bouteilles et les verres du comptoir\nÀ consommer avec modération"
+    }
+   }
+  ]
+ },
+ "es": {
+  "board": {
+   "title": "La copa de esta noche",
+   "sub": "Encontrarás más bebidas en las cartas de cuero de la barra",
+   "sections": [
+    {
+     "h": "TONIGHT",
+     "items": [
+      {
+       "icon": "highball",
+       "name": "Isaribi",
+       "tag": "Exclusivo de la nave",
+       "desc": "Whisky y ginger ale con un toque de limón.\nEl color de las lámparas en el mar oscuro."
+      },
+      {
+       "icon": "cup",
+       "name": "Hot Buttered Rum",
+       "alt": "",
+       "desc": "Ron con mantequilla y miel, completado con agua caliente.\nUna copa reconfortante para una noche de invierno."
+      },
+      {
+       "icon": "highball",
+       "name": "Soda de haskap",
+       "desc": "Agridulce, con una baya azul de Hokkaido.",
+       "tag": "Sin alcohol"
+      }
+     ]
+    }
+   ],
+   "note": "Puedes servir y brindar de verdad con las botellas y copas de la barra"
+  },
+  "spreads": [
+   {
+    "left": {
+     "top": true,
+     "title": "Carta",
+     "sub": "Cada bebida es una recomendación del barman de la nave",
+     "sections": [
+      {
+       "h": "COCKTAILS",
+       "items": [
+        {
+         "icon": "coupe",
+         "name": "Vuelo nocturno",
+         "tag": "Exclusivo de la nave",
+         "desc": "Ginebra, licor de violeta y limón. El color del cielo antes del amanecer."
+        },
+        {
+         "icon": "highball",
+         "name": "Isaribi",
+         "tag": "Exclusivo de la nave",
+         "desc": "Whisky, ginger ale y limón. El color de las lámparas en el mar."
+        },
+        {
+         "icon": "martini",
+         "name": "Martini",
+         "alt": "",
+         "desc": "Solo ginebra y vermut, limpio y seco. Con una aceituna."
+        },
+        {
+         "icon": "rocks",
+         "name": "Old Fashioned",
+         "alt": "",
+         "desc": "Whisky con un terrón de azúcar y bíter. Con aroma a piel de naranja."
+        },
+        {
+         "icon": "highball",
+         "name": "Gin & Tonic",
+         "alt": "",
+         "desc": "Ginebra y agua tónica, con un toque de lima."
+        }
+       ]
+      }
+     ]
+    },
+    "right": {
+     "top": false,
+     "sections": [
+      {
+       "h": "WHISKY & WINE",
+       "items": [
+        {
+         "icon": "bottle",
+         "name": "Whisky",
+         "alt": "",
+         "desc": "Solo, con hielo, con agua o en highball."
+        },
+        {
+         "icon": "wine",
+         "name": "Vino",
+         "alt": "Wine",
+         "desc": "Tinto y blanco. Para disfrutar sin prisa con la vista nocturna."
+        }
+       ]
+      },
+      {
+       "h": "NON-ALCOHOL",
+       "items": [
+        {
+         "icon": "highball",
+         "name": "Soda de haskap",
+         "desc": "Agridulce, con una baya azul de Hokkaido."
+        },
+        {
+         "icon": "cup",
+         "name": "Chocolate caliente",
+         "alt": "Hot Chocolate",
+         "desc": "Para una noche de invierno. Con una pizca de canela."
+        },
+        {
+         "icon": "pot",
+         "name": "Té",
+         "alt": "Tea",
+         "desc": "También disponible en el juego de té de la cubierta 2."
+        }
+       ]
+      }
+     ],
+     "note": "Puedes servir y brindar de verdad con las botellas y copas de la barra\nDisfruta con moderación"
+    }
+   }
+  ]
+ },
+ "it": {
+  "board": {
+   "title": "Il drink di stasera",
+   "sub": "Altri drink sono nel menu in pelle sul bancone",
+   "sections": [
+    {
+     "h": "TONIGHT",
+     "items": [
+      {
+       "icon": "highball",
+       "name": "Isaribi",
+       "tag": "Esclusiva di bordo",
+       "desc": "Whisky e ginger ale con un po' di limone.\nIl colore delle lampade sul mare scuro."
+      },
+      {
+       "icon": "cup",
+       "name": "Hot Buttered Rum",
+       "alt": "",
+       "desc": "Rum con burro, miele e acqua calda.\nUn drink che scalda le notti d'inverno."
+      },
+      {
+       "icon": "highball",
+       "name": "Soda all'haskap",
+       "desc": "Agrodolce, con una bacca blu dell'Hokkaido.",
+       "tag": "Analcolico"
+      }
+     ]
+    }
+   ],
+   "note": "Con le bottiglie e i bicchieri sul bancone puoi versare e brindare davvero"
+  },
+  "spreads": [
+   {
+    "left": {
+     "top": true,
+     "title": "Menu",
+     "sub": "Ogni drink è consigliato dal barista di bordo",
+     "sections": [
+      {
+       "h": "COCKTAILS",
+       "items": [
+        {
+         "icon": "coupe",
+         "name": "Volo notturno",
+         "tag": "Esclusiva di bordo",
+         "desc": "Gin, liquore alla violetta e limone. Il colore del cielo prima dell'alba."
+        },
+        {
+         "icon": "highball",
+         "name": "Isaribi",
+         "tag": "Esclusiva di bordo",
+         "desc": "Whisky, ginger ale e limone. Il colore delle lampade in mare."
+        },
+        {
+         "icon": "martini",
+         "name": "Martini",
+         "alt": "",
+         "desc": "Solo gin e vermut, fresco e secco. Con un'oliva."
+        },
+        {
+         "icon": "rocks",
+         "name": "Old Fashioned",
+         "alt": "",
+         "desc": "Whisky con una zolletta di zucchero e bitter. Profumo di scorza d'arancia."
+        },
+        {
+         "icon": "highball",
+         "name": "Gin Tonic",
+         "alt": "Gin & Tonic",
+         "desc": "Gin e acqua tonica, con una spruzzata di lime."
+        }
+       ]
+      }
+     ]
+    },
+    "right": {
+     "top": false,
+     "sections": [
+      {
+       "h": "WHISKY & WINE",
+       "items": [
+        {
+         "icon": "bottle",
+         "name": "Whisky",
+         "alt": "",
+         "desc": "Liscio, con ghiaccio, con acqua o highball."
+        },
+        {
+         "icon": "wine",
+         "name": "Vino",
+         "alt": "Wine",
+         "desc": "Rosso o bianco. Da gustare con calma davanti alla vista notturna."
+        }
+       ]
+      },
+      {
+       "h": "NON-ALCOHOL",
+       "items": [
+        {
+         "icon": "highball",
+         "name": "Soda all'haskap",
+         "desc": "Agrodolce, con una bacca blu dell'Hokkaido."
+        },
+        {
+         "icon": "cup",
+         "name": "Cioccolata calda",
+         "alt": "Hot Chocolate",
+         "desc": "Per una notte d'inverno, con un pizzico di cannella."
+        },
+        {
+         "icon": "pot",
+         "name": "Tè",
+         "alt": "Tea",
+         "desc": "Disponibile anche con il servizio da tè al ponte 2."
+        }
+       ]
+      }
+     ],
+     "note": "Con le bottiglie e i bicchieri sul bancone puoi versare e brindare davvero\nBevi responsabilmente"
+    }
+   }
+  ]
+ },
+ "pt": {
+  "board": {
+   "title": "A Taça desta Noite",
+   "sub": "Outras bebidas estão no cardápio de couro sobre o balcão",
+   "sections": [
+    {
+     "h": "TONIGHT",
+     "items": [
+      {
+       "icon": "highball",
+       "name": "Isaribi",
+       "tag": "Exclusivo da nave",
+       "desc": "Uísque e ginger ale com um toque de limão.\nA cor das lâmpadas no mar escuro."
+      },
+      {
+       "icon": "cup",
+       "name": "Hot Buttered Rum",
+       "alt": "",
+       "desc": "Rum com manteiga, mel e água quente.\nUma bebida aconchegante para noites de inverno."
+      },
+      {
+       "icon": "highball",
+       "name": "Soda de haskap",
+       "desc": "Agridoce, com uma baga azul de Hokkaido.",
+       "tag": "Sem álcool"
+      }
+     ]
+    }
+   ],
+   "note": "Você pode usar as garrafas e taças no balcão para servir e brindar de verdade"
+  },
+  "spreads": [
+   {
+    "left": {
+     "top": true,
+     "title": "Cardápio",
+     "sub": "Cada bebida é uma recomendação do nosso bartender",
+     "sections": [
+      {
+       "h": "COCKTAILS",
+       "items": [
+        {
+         "icon": "coupe",
+         "name": "Voo Noturno",
+         "tag": "Exclusivo da nave",
+         "desc": "Gin, licor de violeta e limão. A cor do céu antes do amanhecer."
+        },
+        {
+         "icon": "highball",
+         "name": "Isaribi",
+         "tag": "Exclusivo da nave",
+         "desc": "Uísque, ginger ale e limão. A cor das lâmpadas no mar."
+        },
+        {
+         "icon": "martini",
+         "name": "Martini",
+         "alt": "",
+         "desc": "Apenas gin e vermute, seco e refrescante. Com uma azeitona."
+        },
+        {
+         "icon": "rocks",
+         "name": "Old Fashioned",
+         "alt": "",
+         "desc": "Whisky com torrão de açúcar e bitters. Aroma de casca de laranja."
+        },
+        {
+         "icon": "highball",
+         "name": "Gin Tônica",
+         "alt": "Gin & Tonic",
+         "desc": "Gin e água tônica, com um toque de limão."
+        }
+       ]
+      }
+     ]
+    },
+    "right": {
+     "top": false,
+     "sections": [
+      {
+       "h": "WHISKY & WINE",
+       "items": [
+        {
+         "icon": "bottle",
+         "name": "Whisky",
+         "alt": "",
+         "desc": "Puro, com gelo, com água ou em highball."
+        },
+        {
+         "icon": "wine",
+         "name": "Vinho",
+         "alt": "Wine",
+         "desc": "Tinto ou branco. Para apreciar sem pressa com a vista noturna."
+        }
+       ]
+      },
+      {
+       "h": "NON-ALCOHOL",
+       "items": [
+        {
+         "icon": "highball",
+         "name": "Soda de haskap",
+         "desc": "Agridoce, com uma baga azul de Hokkaido."
+        },
+        {
+         "icon": "cup",
+         "name": "Chocolate Quente",
+         "alt": "Hot Chocolate",
+         "desc": "Para uma noite de inverno, com uma pitada de canela."
+        },
+        {
+         "icon": "pot",
+         "name": "Chá",
+         "alt": "Tea",
+         "desc": "Também servido no jogo de chá do convés 2."
+        }
+       ]
+      }
+     ],
+     "note": "Você pode usar as garrafas e taças no balcão para servir e brindar de verdade\nBeba com moderação"
+    }
+   }
+  ]
+ },
+ "pl": {
+  "board": {
+   "title": "Drink na dziś wieczór",
+   "sub": "Więcej napojów znajdziesz w skórzanym menu na barze",
+   "sections": [
+    {
+     "h": "TONIGHT",
+     "items": [
+      {
+       "icon": "highball",
+       "name": "Isaribi",
+       "tag": "Tylko na tym statku",
+       "desc": "Whisky z ginger ale i odrobiną cytryny.\nKolor lamp łodzi na ciemnym morzu."
+      },
+      {
+       "icon": "cup",
+       "name": "Hot Buttered Rum",
+       "alt": "",
+       "desc": "Rum z masłem, miodem i gorącą wodą.\nRozgrzewający drink na zimową noc."
+      },
+      {
+       "icon": "highball",
+       "name": "Soda haskap",
+       "desc": "Słodko-kwaśna, z niebieskiej jagody z Hokkaido.",
+       "tag": "Bez alkoholu"
+      }
+     ]
+    }
+   ],
+   "note": "Z butelek i szklanek na barze możesz naprawdę nalewać i wznosić toasty"
+  },
+  "spreads": [
+   {
+    "left": {
+     "top": true,
+     "title": "Menu",
+     "sub": "Każdy z nich poleca nasz pokładowy barman",
+     "sections": [
+      {
+       "h": "COCKTAILS",
+       "items": [
+        {
+         "icon": "coupe",
+         "name": "Nocny lot",
+         "tag": "Tylko na tym statku",
+         "desc": "Gin, likier fiołkowy i cytryna. Kolor nieba tuż przed świtem."
+        },
+        {
+         "icon": "highball",
+         "name": "Isaribi",
+         "tag": "Tylko na tym statku",
+         "desc": "Whisky, ginger ale, cytryna. Kolor lamp na morzu."
+        },
+        {
+         "icon": "martini",
+         "name": "Martini",
+         "alt": "",
+         "desc": "Tylko gin i wermut, wytrawne i rześkie. Z jedną oliwką."
+        },
+        {
+         "icon": "rocks",
+         "name": "Old Fashioned",
+         "alt": "",
+         "desc": "Whisky z kostką cukru i bittersem. Z nutą skórki pomarańczowej."
+        },
+        {
+         "icon": "highball",
+         "name": "Gin z tonikiem",
+         "alt": "Gin & Tonic",
+         "desc": "Gin i tonik z odrobiną świeżej limonki."
+        }
+       ]
+      }
+     ]
+    },
+    "right": {
+     "top": false,
+     "sections": [
+      {
+       "h": "WHISKY & WINE",
+       "items": [
+        {
+         "icon": "bottle",
+         "name": "Whisky",
+         "alt": "",
+         "desc": "Bez dodatków, z lodem, z wodą lub jako highball."
+        },
+        {
+         "icon": "wine",
+         "name": "Wino",
+         "alt": "Wine",
+         "desc": "Czerwone i białe. Delektuj się powoli nocnym widokiem."
+        }
+       ]
+      },
+      {
+       "h": "NON-ALCOHOL",
+       "items": [
+        {
+         "icon": "highball",
+         "name": "Soda haskap",
+         "desc": "Słodko-kwaśna, z niebieskiej jagody z Hokkaido."
+        },
+        {
+         "icon": "cup",
+         "name": "Gorąca czekolada",
+         "alt": "Hot Chocolate",
+         "desc": "Na zimową noc, ze szczyptą cynamonu."
+        },
+        {
+         "icon": "pot",
+         "name": "Herbata",
+         "alt": "Tea",
+         "desc": "Podawana także w serwisie do herbaty na pokładzie 2."
+        }
+       ]
+      }
+     ],
+     "note": "Z butelek i szklanek na barze możesz naprawdę nalewać i wznosić toasty\nPij odpowiedzialnie"
+    }
+   }
+  ]
+ }
+}

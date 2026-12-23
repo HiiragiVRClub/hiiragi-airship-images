@@ -1,0 +1,269 @@
+{
+ "meta": {
+  "updated": ""
+ },
+ "ja": {
+  "title": "船内だより",
+  "lead": "船のお知らせと、新しくなったところ",
+  "events": [],
+  "events_none": "イベントの予定は、決まったらここでお知らせします。",
+  "news": [
+   {
+    "d": "NEW",
+    "t": "函館の空を飛びはじめました。夕方から夜おそくまで、街と二つの海の上を回ります"
+   },
+   {
+    "d": "✦",
+    "t": "夜がふけると、雪が降りはじめます。窓の外を見てみてください"
+   },
+   {
+    "d": "✦",
+    "t": "1階に機内誌「秋の函館」とバーのメニューがあります。テーブルの機内誌を押すと読めます"
+   },
+   {
+    "d": "✦",
+    "t": "船の中の文字は、11の言語で読めます"
+   }
+  ]
+ },
+ "en": {
+  "title": "Ship's Notices",
+  "lead": "News from the ship, and what's new on board",
+  "events": [],
+  "events_none": "Upcoming events will be posted here once they are scheduled.",
+  "news": [
+   {
+    "d": "NEW",
+    "t": "We now fly over Hakodate. From evening until late at night, we circle above the city and its two seas"
+   },
+   {
+    "d": "✦",
+    "t": "As the night grows late, snow begins to fall. Take a look out of the windows"
+   },
+   {
+    "d": "✦",
+    "t": "The magazine \"Autumn Hakodate\" and the bar menu are on deck 1. Tap a magazine on a table to read it"
+   },
+   {
+    "d": "✦",
+    "t": "The text around the ship can be read in 11 languages"
+   }
+  ]
+ },
+ "ko": {
+  "title": "선내 소식",
+  "lead": "배의 소식과 새로워진 점",
+  "events": [],
+  "events_none": "이벤트 일정은 정해지면 이곳에서 알려 드릴게요.",
+  "news": [
+   {
+    "d": "NEW",
+    "t": "하코다테의 하늘을 날기 시작했습니다. 저녁부터 밤늦게까지 도시와 두 바다 위를 돕니다"
+   },
+   {
+    "d": "✦",
+    "t": "밤이 깊어지면 눈이 내리기 시작합니다. 창밖을 내다보세요"
+   },
+   {
+    "d": "✦",
+    "t": "1층에 기내지 ‘가을의 하코다테’와 바 메뉴가 있습니다. 테이블의 기내지를 누르면 읽을 수 있습니다"
+   },
+   {
+    "d": "✦",
+    "t": "배 안의 글은 11개 언어로 읽을 수 있습니다"
+   }
+  ]
+ },
+ "zh-CN": {
+  "title": "船内消息",
+  "lead": "船上的通知与新变化",
+  "events": [],
+  "events_none": "活动日程一旦确定，就会在这里通知大家。",
+  "news": [
+   {
+    "d": "NEW",
+    "t": "本船开始在函馆上空飞行。从傍晚到深夜，盘旋在城市与两片海之上"
+   },
+   {
+    "d": "✦",
+    "t": "夜深之后会开始下雪。请看看窗外"
+   },
+   {
+    "d": "✦",
+    "t": "1层备有机上杂志《秋日函馆》和酒吧菜单。点一下桌上的杂志就能阅读"
+   },
+   {
+    "d": "✦",
+    "t": "船内的文字可以用11种语言阅读"
+   }
+  ]
+ },
+ "zh-TW": {
+  "title": "船內消息",
+  "lead": "船上的公告與最新變化",
+  "events": [],
+  "events_none": "活動行程確定後，會在這裡公告通知。",
+  "news": [
+   {
+    "d": "NEW",
+    "t": "本船開始在函館上空飛行。從傍晚到深夜，盤旋在城市與兩片海之上"
+   },
+   {
+    "d": "✦",
+    "t": "夜深之後會開始下雪。請看看窗外"
+   },
+   {
+    "d": "✦",
+    "t": "1樓備有機上雜誌《秋日函館》和酒吧菜單。點一下桌上的雜誌就能閱讀"
+   },
+   {
+    "d": "✦",
+    "t": "船內的文字可以用11種語言閱讀"
+   }
+  ]
+ },
+ "de": {
+  "title": "Bordnachrichten",
+  "lead": "Neuigkeiten vom Schiff und was es Neues an Bord gibt",
+  "events": [],
+  "events_none": "Sobald Veranstaltungen feststehen, informieren wir Sie hier.",
+  "news": [
+   {
+    "d": "NEW",
+    "t": "Wir fliegen jetzt über Hakodate. Vom Abend bis spät in die Nacht kreisen wir über der Stadt und ihren zwei Meeren"
+   },
+   {
+    "d": "✦",
+    "t": "Spät in der Nacht beginnt es zu schneien. Schauen Sie aus dem Fenster"
+   },
+   {
+    "d": "✦",
+    "t": "Auf Deck 1 liegen das Magazin „Hakodate im Herbst“ und die Barkarte. Zum Lesen ein Magazin auf dem Tisch antippen"
+   },
+   {
+    "d": "✦",
+    "t": "Die Texte an Bord gibt es in 11 Sprachen"
+   }
+  ]
+ },
+ "fr": {
+  "title": "Nouvelles du bord",
+  "lead": "Les nouvelles du navire et les nouveautés à bord",
+  "events": [],
+  "events_none": "Les prochains événements seront annoncés ici dès qu'ils seront programmés.",
+  "news": [
+   {
+    "d": "NEW",
+    "t": "Nous volons désormais au-dessus de Hakodate. Du soir jusque tard dans la nuit, nous survolons la ville et ses deux mers"
+   },
+   {
+    "d": "✦",
+    "t": "Tard dans la nuit, la neige commence à tomber. Regardez par les fenêtres"
+   },
+   {
+    "d": "✦",
+    "t": "Le magazine « Hakodate en automne » et la carte du bar sont au pont 1. Touchez un magazine sur une table pour le lire"
+   },
+   {
+    "d": "✦",
+    "t": "Les textes à bord existent en 11 langues"
+   }
+  ]
+ },
+ "es": {
+  "title": "Avisos de a bordo",
+  "lead": "Noticias de la nave y novedades a bordo",
+  "events": [],
+  "events_none": "Cuando se programen próximos eventos, los anunciaremos aquí.",
+  "news": [
+   {
+    "d": "NEW",
+    "t": "Ahora volamos sobre Hakodate. Desde el atardecer hasta bien entrada la noche, giramos sobre la ciudad y sus dos mares"
+   },
+   {
+    "d": "✦",
+    "t": "Entrada la noche empieza a nevar. Mire por las ventanas"
+   },
+   {
+    "d": "✦",
+    "t": "La revista «Hakodate en otoño» y la carta del bar están en la cubierta 1. Toque una revista de la mesa para leerla"
+   },
+   {
+    "d": "✦",
+    "t": "Los textos de a bordo están en 11 idiomas"
+   }
+  ]
+ },
+ "it": {
+  "title": "Avvisi di bordo",
+  "lead": "Novità dalla nave e cosa c'è di nuovo a bordo",
+  "events": [],
+  "events_none": "I prossimi eventi saranno annunciati qui appena definiti.",
+  "news": [
+   {
+    "d": "NEW",
+    "t": "Ora voliamo sopra Hakodate. Dalla sera a tarda notte giriamo sopra la città e i suoi due mari"
+   },
+   {
+    "d": "✦",
+    "t": "A notte fonda comincia a nevicare. Guardate dai finestrini"
+   },
+   {
+    "d": "✦",
+    "t": "La rivista «Hakodate in autunno» e il menu del bar sono sul ponte 1. Toccate una rivista sul tavolo per leggerla"
+   },
+   {
+    "d": "✦",
+    "t": "I testi a bordo sono in 11 lingue"
+   }
+  ]
+ },
+ "pt": {
+  "title": "Avisos de Bordo",
+  "lead": "Notícias da nave e novidades a bordo",
+  "events": [],
+  "events_none": "Os próximos eventos serão anunciados aqui assim que forem definidos.",
+  "news": [
+   {
+    "d": "NEW",
+    "t": "Agora voamos sobre Hakodate. Do anoitecer até tarde da noite, circulamos sobre a cidade e os seus dois mares"
+   },
+   {
+    "d": "✦",
+    "t": "Mais tarde, começa a nevar. Olhe pelas janelas"
+   },
+   {
+    "d": "✦",
+    "t": "A revista “Hakodate no outono” e o menu do bar estão no convés 1. Toque em uma revista na mesa para ler"
+   },
+   {
+    "d": "✦",
+    "t": "Os textos a bordo estão em 11 idiomas"
+   }
+  ]
+ },
+ "pl": {
+  "title": "Wieści z pokładu",
+  "lead": "Wiadomości ze statku i nowości na pokładzie",
+  "events": [],
+  "events_none": "Nadchodzące wydarzenia pojawią się tutaj, gdy tylko zostaną zaplanowane.",
+  "news": [
+   {
+    "d": "NEW",
+    "t": "Latamy teraz nad Hakodate. Od wieczora do późnej nocy krążymy nad miastem i jego dwoma morzami"
+   },
+   {
+    "d": "✦",
+    "t": "Późną nocą zaczyna padać śnieg. Warto wyjrzeć przez okno"
+   },
+   {
+    "d": "✦",
+    "t": "Magazyn „Jesienne Hakodate” i karta baru są na pokładzie 1. Aby czytać, proszę dotknąć magazynu na stole"
+   },
+   {
+    "d": "✦",
+    "t": "Teksty na statku są dostępne w 11 językach"
+   }
+  ]
+ }
+}
