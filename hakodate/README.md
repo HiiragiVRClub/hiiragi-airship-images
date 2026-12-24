@@ -7,6 +7,7 @@ All pictures are original illustrations, not photographs. Please do not rename o
 - `boards/bar/` : bar menu (one page per language)
 - `spots/` : landmark pictures (1024x768 JPEG), opened from the map tags
 - `spots/text/` : landmark descriptions, one TSV file per language (11 languages)
+- `books/` : the library books about Hakodate (5 languages)
 
 ## Landmark pictures
 
@@ -62,3 +63,50 @@ All pictures are original illustrations, not photographs. Please do not rename o
 | `k048.jpg` | Seikan Tunnel |
 
 Pictures are added as they are finished.
+
+## Books
+
+Thirty-five original short books for the ship's library. They are fiction and light non-fiction written for this world; the authors and characters are invented.
+
+- `books/<language>/hNNN.txt` : the text, one paragraph per line, chapter headings start with a square mark. Languages: `ja`, `en`, `ko`, `zh-CN`, `zh-TW`
+- `books/<language>/index.tsv` : id, title, genre, author, number of characters, summary
+
+Only books about Hakodate are kept here. Books that suit any city stay in the shared `books/` folder at the top of this repository.
+
+| Id | Title | Genre |
+| --- | --- | --- |
+| `h001` | The Sand at Jujigai | Tram Stops After the Last Tram, Episode 1 |
+| `h002` | The Lamp at Yunokawa That Won't Go Out | Tram Stops After the Last Tram, Episode 2 |
+| `h003` | The Nights We Tie Bamboo | Tram Stops After the Last Tram, Episode 3 |
+| `h004` | The First Tram in the Snow | Tram Stops After the Last Tram, Episode 4 |
+| `h005` | The Forecast That Failed | The Weather Watchers of the Strait, Episode 1 |
+| `h006` | How Tall Is the Fog | The Weather Watchers of the Strait, Episode 2 |
+| `h007` | The Nine O'Clock Light | The Weather Watchers of the Strait, Episode 3 |
+| `h008` | The Hour of the First Snow | The Weather Watchers of the Strait, Episode 4 |
+| `h009` | The Clear Salt Ramen | Midnight Suppers Over the Strait, Episode 1 |
+| `h010` | Squid Stuffed with Rice | Midnight Suppers Over the Strait, Episode 2 |
+| `h011` | Tofu in Kelp Water | Midnight Suppers Over the Strait, Episode 3 |
+| `h012` | The Night with One Slope Too Many | Ghost Story |
+| `h013` | An Answer in the Fog | Ghost Story |
+| `h014` | The Stop Button | Ghost Story |
+| `h015` | Three Minutes on the Ropeway | Romance |
+| `h016` | Left Window, Right Window | Romance |
+| `h017` | The Ferris Wheel in Hakodate Park | Romance |
+| `h018` | Footprints in the Star | Mystery |
+| `h019` | The Red Brick Warehouse | Mystery |
+| `h020` | The Color Under the Paint | Mystery |
+| `h021` | The Squid Boat and the Moon | Fairy Tale |
+| `h022` | The Swan and the Star-Shaped Fort | Fairy Tale |
+| `h023` | The Acorn That Crossed the Strait | Fairy Tale |
+| `h024` | The Third Chair at the Morning Market | Food |
+| `h025` | Squid at Daybreak | Food |
+| `h026` | Out the Window: Ten Questions on Hakodate | Hakodate Trivia |
+| `h027` | Seven Questions for Goryokaku | Hakodate Trivia |
+| `h028` | Ask the Slopes Their Names | Hakodate Trivia |
+| `h029` | The Ship with Railway Tracks | Hakodate Trivia |
+| `h030` | Why Are the Fishing Lights So White? | Popular Science |
+| `h031` | How the City Got Its Waist | Popular Science |
+| `h032` | Twelve Poems for Two Seas | Prose Poems |
+| `h033` | To the End of the Line | Essay |
+| `h034` | Morning in Yunokawa | Travel |
+| `h035` | The Boy at the Survey Office | Historical Fiction |
