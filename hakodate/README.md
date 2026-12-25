@@ -61,6 +61,18 @@ All pictures are original illustrations, not photographs. Please do not rename o
 | `k046.jpg` | Mt. Esan |
 | `k047.jpg` | Cape Oma |
 | `k048.jpg` | Seikan Tunnel |
+| `k049.jpg` | Hakodate |
+| `k050.jpg` | Shimokita Peninsula |
+| `k051.jpg` | Cape Tappi |
+| `k052.jpg` | Matsumae Peninsula |
+| `k053.jpg` | Esashi |
+| `k054.jpg` | Uchiura Bay |
+| `k055.jpg` | Muroran |
+| `k056.jpg` | Aomori |
+| `k057.jpg` | Mutsu |
+| `k058.jpg` | Mt. Osore |
+| `k059.jpg` | Matsumae |
+| `k060.jpg` | Yakumo |
 
 Pictures are added as they are finished.
 
