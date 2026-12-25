@@ -105,6 +105,25 @@ All pictures are original illustrations, not photographs. Please do not rename o
 | `k078.jpg` | Goryokaku Station |
 | `k079.jpg` | Honcho |
 | `k092.jpg` | Minamikayabe |
+| `k093.jpg` | Hakodate Dock |
+| `k094.jpg` | Hakodate Gokoku Shrine |
+| `k095.jpg` | Old British Consulate |
+| `k096.jpg` | Hakodate Meijikan |
+| `k097.jpg` | Motomachi Park |
+| `k098.jpg` | Yachigashira Hot Spring |
+| `k099.jpg` | Iai Gakuin School |
+| `k100.jpg` | Hakodate Museum of Art |
+| `k101.jpg` | Hakodate Velodrome |
+| `k102.jpg` | Shinoridate Fort Site |
+| `k103.jpg` | Kameda Hachimangu |
+| `k104.jpg` | Hakodate Fishing Port |
+| `k105.jpg` | Wakamatsu Pier |
+| `k106.jpg` | Minatocho Pier |
+| `k107.jpg` | Hakodate Arena |
+| `k108.jpg` | Hakodate City Hall |
+| `k109.jpg` | Hakodate Municipal Hospital |
+| `k110.jpg` | Hokkaido Univ. Fisheries Sciences |
+| `k111.jpg` | Future University Hakodate |
 
 Pictures are added as they are finished.
 
