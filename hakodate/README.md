@@ -86,6 +86,22 @@ All pictures are original illustrations, not photographs. Please do not rename o
 | `k071.jpg` | Mt. Yurappu |
 | `k072.jpg` | Shiraoi |
 | `k073.jpg` | Pacific Ocean |
+| `k074.jpg` | Motomachi |
+| `k075.jpg` | Jujigai |
+| `k076.jpg` | Daimon |
+| `k077.jpg` | Chiyogadai Park |
+| `k080.jpg` | Ferry Terminal |
+| `k081.jpg` | Hakodate Bay |
+| `k082.jpg` | Hakodate Plain |
+| `k083.jpg` | Hokuto |
+| `k084.jpg` | Cape Shiokubi |
+| `k085.jpg` | Kikonai |
+| `k086.jpg` | Shikabe |
+| `k087.jpg` | Mori |
+| `k088.jpg` | Shiriuchi |
+| `k089.jpg` | Fukushima |
+| `k090.jpg` | Mt. Daisengen |
+| `k091.jpg` | Hotokegaura |
 
 Pictures are added as they are finished.
 
