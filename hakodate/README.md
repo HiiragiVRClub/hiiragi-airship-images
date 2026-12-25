@@ -73,6 +73,19 @@ All pictures are original illustrations, not photographs. Please do not rename o
 | `k058.jpg` | Mt. Osore |
 | `k059.jpg` | Matsumae |
 | `k060.jpg` | Yakumo |
+| `k061.jpg` | Noboribetsu |
+| `k062.jpg` | Mt. Usu |
+| `k063.jpg` | Lake Toya |
+| `k064.jpg` | Oshamambe |
+| `k065.jpg` | Mutsu Bay |
+| `k066.jpg` | Tsugaru Peninsula |
+| `k067.jpg` | Natsudomari Peninsula |
+| `k068.jpg` | Cape Shiriya |
+| `k069.jpg` | Okushiri Island |
+| `k070.jpg` | Setana |
+| `k071.jpg` | Mt. Yurappu |
+| `k072.jpg` | Shiraoi |
+| `k073.jpg` | Pacific Ocean |
 
 Pictures are added as they are finished.
 
