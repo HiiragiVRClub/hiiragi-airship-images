@@ -102,6 +102,9 @@ All pictures are original illustrations, not photographs. Please do not rename o
 | `k089.jpg` | Fukushima |
 | `k090.jpg` | Mt. Daisengen |
 | `k091.jpg` | Hotokegaura |
+| `k078.jpg` | Goryokaku Station |
+| `k079.jpg` | Honcho |
+| `k092.jpg` | Minamikayabe |
 
 Pictures are added as they are finished.
 
