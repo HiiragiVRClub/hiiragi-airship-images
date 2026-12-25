@@ -124,6 +124,30 @@ All pictures are original illustrations, not photographs. Please do not rename o
 | `k109.jpg` | Hakodate Municipal Hospital |
 | `k110.jpg` | Hokkaido Univ. Fisheries Sciences |
 | `k111.jpg` | Future University Hakodate |
+| `k112.jpg` | Hakodate La Salle School |
+| `k113.jpg` | Nanaehama Station |
+| `k114.jpg` | Kameda River |
+| `k115.jpg` | Matsukura River |
+| `k116.jpg` | Showa Park |
+| `k117.jpg` | Donan Shiki-no-Mori Park |
+| `k118.jpg` | Yachigashira |
+| `k119.jpg` | Horai-cho |
+| `k120.jpg` | Matsukaze-cho |
+| `k121.jpg` | Bandai-cho |
+| `k122.jpg` | Hitomi-cho |
+| `k123.jpg` | Fukabori-cho |
+| `k124.jpg` | Hiyoshi-cho |
+| `k125.jpg` | Hondori |
+| `k126.jpg` | Tomioka |
+| `k127.jpg` | Kameda |
+| `k128.jpg` | Showa |
+| `k129.jpg` | Mihara |
+| `k130.jpg` | Kamiyama |
+| `k131.jpg` | Akagawa |
+| `k132.jpg` | Ishikawa-cho |
+| `k133.jpg` | Kikyo |
+| `k134.jpg` | Nezaki-cho |
+| `k135.jpg` | Nanae |
 
 Pictures are added as they are finished.
 
