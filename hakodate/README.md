@@ -148,6 +148,14 @@ All pictures are original illustrations, not photographs. Please do not rename o
 | `k133.jpg` | Kikyo |
 | `k134.jpg` | Nezaki-cho |
 | `k135.jpg` | Nanae |
+| `k136.jpg` | Higashiyama |
+| `k137.jpg` | Jinkawa |
+| `k138.jpg` | Hanazono-cho |
+| `k139.jpg` | Kamiyunokawa-cho |
+| `k140.jpg` | Takaoka-cho |
+| `k141.jpg` | Hakodate KOSEN |
+| `k142.jpg` | Hakodate University |
+| `k143.jpg` | Hakodate Football Park |
 
 Pictures are added as they are finished.
 
