@@ -1,0 +1,3 @@
+mag=4
+issue=2026-winter-duluth
+bar=1
